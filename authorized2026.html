@@ -1011,29 +1011,28 @@
         }
 
         /* ==================== TERMINAL HERO (matte black, luminous type) ==================== */
-        .tx-hero{position:relative;overflow:hidden;background:#0b0b0b;color:#f5f5f5;margin:0 0 34px;padding:64px 20px 58px;font-family:'Inter Tight','Lato',Arial,sans-serif;text-align:left;border-bottom:1px solid #1f1f1f}
-        .tx-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 85% -10%,rgba(78,190,150,.20),transparent 60%),radial-gradient(700px 380px at -5% 110%,rgba(71,159,250,.10),transparent 60%);pointer-events:none}
-        .tx-hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 90%);mask-image:linear-gradient(180deg,#000 0%,transparent 90%);pointer-events:none}
-        .tx-hero-line{position:absolute;left:0;right:0;bottom:0;width:100%;height:62%;pointer-events:none;z-index:1}
+        .tx-hero{position:relative;overflow:hidden;background:#fff;color:#0f172a;margin:0 0 34px;padding:64px 20px 58px;font-family:'Inter Tight','Lato',Arial,sans-serif;text-align:center;border-bottom:1px solid #e2e8f0}
+        .tx-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% -20%,rgba(20,184,166,.16),transparent 65%),radial-gradient(600px 320px at 100% 110%,rgba(6,182,212,.08),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(16,185,129,.07),transparent 60%);pointer-events:none}
+        .tx-hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 90%);mask-image:linear-gradient(180deg,#000 0%,transparent 90%);pointer-events:none}
         .tx-hero-inner{position:relative;z-index:2;max-width:1120px;margin:0 auto}
-        .tx-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #2a2a2a;border-radius:99px;background:rgba(25,25,25,.8);font-size:13px;color:#a3a3a3;letter-spacing:.01em}
-        .tx-sep{color:#3f3f3f}
-        .tx-dot{width:8px;height:8px;border-radius:50%;background:#4ebe96;box-shadow:0 0 0 0 rgba(78,190,150,.6);animation:txPulse 2s infinite}
+        .tx-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #e2e8f0;border-radius:99px;background:rgba(255,255,255,.9);font-size:13px;color:#64748b;letter-spacing:.01em;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+        .tx-sep{color:#cbd5e1}
+        .tx-dot{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 0 rgba(78,190,150,.6);animation:txPulse 2s infinite}
         @keyframes txPulse{0%{box-shadow:0 0 0 0 rgba(78,190,150,.55)}70%{box-shadow:0 0 0 9px rgba(78,190,150,0)}100%{box-shadow:0 0 0 0 rgba(78,190,150,0)}}
-        .tx-hero h1{margin:22px 0 16px;font-size:clamp(38px,6.4vw,76px);line-height:1.0;font-weight:500;letter-spacing:-.045em;color:#fafafa;text-align:left}
-        .tx-accent{background:linear-gradient(90deg,#4ebe96,#5eead4 55%,#479ffa);-webkit-background-clip:text;background-clip:text;color:transparent}
-        .tx-sub{max-width:620px;margin:0;font-size:18px;line-height:1.55;color:#a3a3a3;font-weight:400}
-        .tx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:36px 0 30px;background:#232323;border:1px solid #232323;border-radius:16px;overflow:hidden;max-width:880px}
-        .tx-stat{background:rgba(17,17,17,.92);padding:18px 20px;display:flex;flex-direction:column;gap:4px}
-        .tx-num{font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;color:#fafafa;font-variant-numeric:tabular-nums}
-        .tx-lbl{font-size:13px;color:#8a8a8a}
-        .tx-links{display:flex;flex-wrap:wrap;gap:10px}
-        .tx-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #333;background:#161616;color:#f5f5f5;text-decoration:none;font-size:15px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
-        .tx-btn:hover{border-color:#4ebe96;transform:translateY(-1px)}
-        .tx-btn-solid{background:#fafafa;color:#0b0b0b;border-color:#fafafa}
-        .tx-btn-solid:hover{background:#fff;border-color:#fff}
-        .tx-btn-ghost{background:transparent;border-color:transparent;color:#a3a3a3;padding:0 8px}
-        .tx-btn-ghost:hover{color:#fafafa;border-color:transparent}
+        .tx-hero h1{margin:22px 0 16px;font-size:clamp(38px,6.4vw,76px);line-height:1.0;font-weight:500;letter-spacing:-.045em;color:#0f172a;text-align:center}
+        .tx-accent{background:linear-gradient(90deg,#0f766e,#14b8a6 55%,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+        .tx-sub{max-width:620px;margin:0 auto;font-size:18px;line-height:1.55;color:#64748b;font-weight:400}
+        .tx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:36px auto 30px;background:#e2e8f0;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;max-width:880px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+        .tx-stat{background:#fff;padding:18px 20px;display:flex;flex-direction:column;gap:4px;align-items:center}
+        .tx-num{font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;color:#0f172a;font-variant-numeric:tabular-nums}
+        .tx-lbl{font-size:13px;color:#64748b}
+        .tx-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+        .tx-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;text-decoration:none;font-size:15px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
+        .tx-btn:hover{border-color:#14b8a6;transform:translateY(-1px)}
+        .tx-btn-solid{background:#0f766e;color:#fff;border-color:#0f766e}
+        .tx-btn-solid:hover{background:#134e4a;border-color:#134e4a}
+        .tx-btn-ghost{background:transparent;border-color:transparent;color:#64748b;padding:0 8px}
+        .tx-btn-ghost:hover{color:#0f172a;border-color:transparent}
         @media (max-width:768px){
             .tx-hero{padding:40px 18px 36px;margin-bottom:22px}
             .tx-hero h1{margin:18px 0 12px}
@@ -1042,13 +1041,12 @@
             .tx-stat{padding:14px 16px}
             .tx-btn{flex:1 1 100%;justify-content:center}
             .tx-btn-ghost{flex:1 1 100%}
-            .tx-hero-line{height:40%}
         }
 
         /* ==================== TOP PERFORMERS BUTTON ==================== */
-        #topPerfBtn{padding:14px 28px;background:#0b0b0b;color:#fff;border:1px solid #0b0b0b;border-radius:8px;cursor:pointer;font-weight:700;font-size:16px;min-height:48px;font-family:'Lato',Arial,sans-serif;box-shadow:0 4px 12px rgba(0,0,0,.18);transition:all .3s ease;display:inline-flex;align-items:center;gap:8px;text-decoration:none;-webkit-tap-highlight-color:transparent}
+        #topPerfBtn{padding:14px 28px;background:linear-gradient(135deg,#134E4A,#0F766E);color:#fff;border:none;border-radius:8px;cursor:pointer;font-weight:700;font-size:16px;min-height:48px;font-family:'Lato',Arial,sans-serif;box-shadow:0 4px 12px rgba(0,0,0,.18);transition:all .3s ease;display:inline-flex;align-items:center;gap:8px;text-decoration:none;-webkit-tap-highlight-color:transparent}
         #topPerfBtn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
-        #topPerfBtn .tp-dot{width:8px;height:8px;border-radius:50%;background:#4ebe96}
+        #topPerfBtn .tp-dot{width:8px;height:8px;border-radius:50%;background:#5eead4}
         @media (max-width:768px){#topPerfBtn{width:100%;justify-content:center}}
     </style>
 </head>
@@ -1061,15 +1059,6 @@
 
     <!-- ==================== HERO (terminal welcome) ==================== -->
     <section class="tx-hero" aria-label="Welcome">
-        <svg class="tx-hero-line" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true">
-            <defs>
-                <linearGradient id="txLine" x1="0" x2="1"><stop offset="0" stop-color="#4ebe96" stop-opacity="0"/><stop offset=".35" stop-color="#4ebe96" stop-opacity=".55"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
-                <linearGradient id="txFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4ebe96" stop-opacity=".16"/><stop offset="1" stop-color="#4ebe96" stop-opacity="0"/></linearGradient>
-            </defs>
-            <path d="M0 220 L60 212 L120 216 L180 198 L240 204 L300 184 L360 190 L420 168 L480 176 L540 150 L600 158 L660 134 L720 142 L780 116 L840 124 L900 98 L960 106 L1020 78 L1080 84 L1140 58 L1200 46 L1200 260 L0 260 Z" fill="url(#txFill)"/>
-            <path d="M0 220 L60 212 L120 216 L180 198 L240 204 L300 184 L360 190 L420 168 L480 176 L540 150 L600 158 L660 134 L720 142 L780 116 L840 124 L900 98 L960 106 L1020 78 L1080 84 L1140 58 L1200 46" fill="none" stroke="url(#txLine)" stroke-width="2"/>
-            <circle cx="1196" cy="47" r="4" fill="#5eead4"/>
-        </svg>
         <div class="tx-hero-inner">
             <div class="tx-pill"><span class="tx-dot"></span>Terminal live <span class="tx-sep">/</span> <span id="txAsOf">Data refreshes every trading day</span></div>
             <h1>Welcome inside<br>the <span class="tx-accent">PRO Terminal.</span></h1>

@@ -8,50 +8,50 @@
 <link rel="icon" href="favicon.ico">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0b0b0b;--panel:#121212;--panel2:#191919;--line:#242424;--line2:#2e2e2e;--text:#f5f5f5;--muted:#a3a3a3;--dim:#7a7a7a;--green:#4ebe96;--mint:#5eead4;--blue:#479ffa;--red:#f87171}
+:root{--ink:#f8fafc;--panel:#ffffff;--panel2:#f1f5f9;--line:#e2e8f0;--line2:#cbd5e1;--text:#0f172a;--muted:#475569;--dim:#64748b;--green:#0f9f6e;--mint:#14b8a6;--blue:#06b6d4;--red:#dc2626;--teal:#0f766e}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;padding:0;background:var(--ink);color:var(--text);font-family:'Inter Tight',system-ui,-apple-system,Segoe UI,Arial,sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
 a{color:inherit}
-.top{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top-in{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:16px}
 .brand span{color:var(--green)}
 .back{color:var(--muted);text-decoration:none;font-size:14px;border:1px solid var(--line2);border-radius:99px;padding:8px 14px;white-space:nowrap}
 .back:hover{color:var(--text);border-color:var(--green)}
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(800px 380px at 88% -10%,rgba(78,190,150,.22),transparent 60%),radial-gradient(600px 320px at 0% 120%,rgba(71,159,250,.10),transparent 60%);pointer-events:none}
-.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%);pointer-events:none}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#fff;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% -20%,rgba(20,184,166,.16),transparent 65%),radial-gradient(600px 320px at 100% 110%,rgba(6,182,212,.08),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(16,185,129,.07),transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%);pointer-events:none}
 .hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:54px 20px 44px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line2);border-radius:99px;background:rgba(25,25,25,.8);font-size:13px;color:var(--muted)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line2);border-radius:99px;background:rgba(255,255,255,.9);font-size:13px;color:var(--dim);box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,190,150,.55)}70%{box-shadow:0 0 0 9px rgba(78,190,150,0)}100%{box-shadow:0 0 0 0 rgba(78,190,150,0)}}
 h1{margin:20px 0 14px;font-size:clamp(36px,6vw,68px);line-height:1.02;font-weight:500;letter-spacing:-.045em}
-.acc{background:linear-gradient(90deg,var(--green),var(--mint) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{max-width:680px;margin:0;color:var(--muted);font-size:18px;line-height:1.55}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:32px;max-width:780px}
-.stat{background:rgba(17,17,17,.94);padding:18px 20px}
+.acc{background:linear-gradient(90deg,var(--teal),var(--mint) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:680px;margin:0 auto;color:var(--muted);font-size:18px;line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:32px auto 0;max-width:780px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.stat{background:#fff;padding:18px 20px}
 .num{display:block;font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .lbl{font-size:13px;color:var(--dim)}
 .wrap{max-width:1180px;margin:0 auto;padding:30px 20px 70px}
 .note{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:26px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card{box-shadow:0 1px 3px rgba(15,23,42,.05);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
 .card h2{margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:-.01em}
 .card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
-.card.warn{border-color:rgba(250,204,21,.28);background:linear-gradient(180deg,rgba(250,204,21,.06),rgba(18,18,18,1))}
-.card.warn h2{color:#fde68a}
+.card.warn{border-color:#fcd34d;background:#fffbeb}
+.card.warn h2{color:#92400e}
 .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid var(--line2);background:var(--panel);color:var(--muted);border-radius:99px;padding:9px 15px;font:500 14px 'Inter Tight',sans-serif;cursor:pointer;min-height:40px}
 .chip:hover{color:var(--text)}
-.chip.on{background:var(--text);color:var(--ink);border-color:var(--text)}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
 .count{color:var(--dim);font-size:14px}
-.tbl{border:1px solid var(--line);border-radius:16px;overflow-x:auto;background:var(--panel)}
+.tbl{border:1px solid var(--line);border-radius:16px;overflow-x:auto;background:var(--panel);box-shadow:0 1px 3px rgba(15,23,42,.05)}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-th{text-align:left;font-size:12px;font-weight:500;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;padding:13px 10px;border-bottom:1px solid var(--line);background:#101010;cursor:pointer;white-space:nowrap;user-select:none}
+th{text-align:left;font-size:12px;font-weight:500;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;padding:13px 10px;border-bottom:1px solid var(--line);background:#f8fafc;cursor:pointer;white-space:nowrap;user-select:none}
 th.r,td.r{text-align:right}
 th:hover{color:var(--text)}
 th .ar{opacity:.5;margin-left:4px}
-td{padding:13px 10px;border-bottom:1px solid #1c1c1c;font-size:15px;vertical-align:middle;white-space:nowrap}
+td{padding:13px 10px;border-bottom:1px solid #eef2f6;font-size:15px;vertical-align:middle;white-space:nowrap}
 tbody tr{cursor:pointer;transition:background .15s}
 tbody tr:hover{background:var(--panel2)}
 tbody tr:last-child td{border-bottom:none}
@@ -60,12 +60,12 @@ tbody tr:last-child td{border-bottom:none}
 .nm{color:var(--muted);font-size:13px;margin-top:2px;max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .etf{color:var(--text);font-weight:600}
 .voo{color:var(--muted)}
-.edge{display:inline-block;white-space:nowrap;padding:4px 10px;border-radius:99px;background:rgba(78,190,150,.12);color:var(--green);font-weight:600;font-size:14px}
+.edge{display:inline-block;white-space:nowrap;padding:4px 10px;border-radius:99px;background:#ecfdf5;color:var(--green);font-weight:600;font-size:14px}
 .edgebar{display:block;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--green),var(--mint));margin-top:6px;margin-left:auto}
 .dec-no{color:var(--green);font-weight:600}
 .dec-yes{color:var(--red);font-weight:600}
 .yrs{color:var(--muted)}
-.tag{display:inline-block;margin-left:6px;font-size:11px;color:#fde68a;border:1px solid rgba(250,204,21,.3);border-radius:99px;padding:1px 7px;vertical-align:middle}
+.tag{display:inline-block;margin-left:6px;font-size:11px;color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:99px;padding:1px 7px;vertical-align:middle}
 .empty{padding:40px;text-align:center;color:var(--muted)}
 .foot{margin-top:24px;color:var(--dim);font-size:13px;line-height:1.6}
 @media (max-width:860px){
@@ -77,7 +77,7 @@ tbody tr:last-child td{border-bottom:none}
   .sub{font-size:16px}
   thead{display:none}
   table,tbody,tr,td{display:block;width:100%}
-  tbody tr{padding:14px 16px;border-bottom:1px solid #1c1c1c;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
+  tbody tr{padding:14px 16px;border-bottom:1px solid #eef2f6;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
   td{padding:0;border:none;font-size:14px;white-space:normal}
   td.rk{display:none}
   td.c-sym{grid-column:1/2}
@@ -97,7 +97,7 @@ tbody tr:last-child td{border-bottom:none}
 </div></div>
 
 <section class="hero"><div class="hero-in">
-  <div class="pill"><span class="dot"></span>Top performers <span style="color:#3f3f3f">/</span> <span id="asOf">Updated every trading day</span></div>
+  <div class="pill"><span class="dot"></span>Top performers <span style="color:#cbd5e1">/</span> <span id="asOf">Updated every trading day</span></div>
   <h1>These ETFs have all<br><span class="acc">outperformed $VOO.</span></h1>
   <p class="sub">Every fund below has a higher annualized total return than $VOO since its own inception, with dividends reinvested and $VOO measured over the exact same window. The list updates on its own as prices and payouts change.</p>
   <div class="stats">
@@ -187,7 +187,7 @@ function render() {
       <td class="r c-etf etf" data-l="ETF annualized">${pct(x.etf)}</td>
       <td class="r c-voo voo" data-l="$VOO same period">${pct(x.voo)}</td>
       <td class="r c-edge"><span class="edge">+${x.edge.toFixed(1)} pts</span><span class="edgebar" style="width:${Math.max(6, Math.round(90 * x.edge / maxEdge))}px"></span></td>
-      <td class="r c-since yrs" data-l="Since"><span>${fmtDate(x.since)} <span style="color:#555">&middot;</span> ${x.yrs.toFixed(1)} yrs</span></td>
+      <td class="r c-since yrs" data-l="Since"><span>${fmtDate(x.since)} <span style="color:#cbd5e1">&middot;</span> ${x.yrs.toFixed(1)} yrs</span></td>
       <td class="r c-yld" data-l="Yield">${x.yld ? x.yld.toFixed(1) + '%' : '-'}</td>
       <td class="r c-dec ${x.dec === 'NO' ? 'dec-no' : 'dec-yes'}" data-l="Price decay">${esc(x.dec || '-')}</td>
     </tr>`).join('') : '<tr><td colspan="8" class="empty">No funds match this filter right now.</td></tr>';
