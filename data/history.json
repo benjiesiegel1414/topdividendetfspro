@@ -32527,56 +32527,56 @@
     {
       "date": "2026-11-29",
       "yield": 6.8,
-      "totalReturn": null
+      "totalReturn": 33
     }
   ],
   "QQA": [
     {
       "date": "2026-11-29",
       "yield": 10.2,
-      "totalReturn": null
+      "totalReturn": 32
     }
   ],
   "QQQT": [
     {
       "date": "2026-11-29",
       "yield": 20,
-      "totalReturn": null
+      "totalReturn": 25
     }
   ],
   "QYLG": [
     {
       "date": "2026-11-29",
       "yield": 10.8,
-      "totalReturn": null
+      "totalReturn": 102
     }
   ],
   "NBOS": [
     {
       "date": "2026-11-29",
       "yield": 9.1,
-      "totalReturn": null
+      "totalReturn": 36
     }
   ],
   "PAPI": [
     {
       "date": "2026-11-29",
       "yield": 7.3,
-      "totalReturn": null
+      "totalReturn": 44
     }
   ],
   "SPYD": [
     {
       "date": "2026-11-29",
       "yield": 4.2,
-      "totalReturn": null
+      "totalReturn": 175
     }
   ],
   "DJIA": [
     {
       "date": "2026-11-29",
       "yield": 7.4,
-      "totalReturn": null
+      "totalReturn": 41
     }
   ]
 }
