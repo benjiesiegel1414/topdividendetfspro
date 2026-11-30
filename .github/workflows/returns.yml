@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "returns-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/returns.json data/growth.json data/div
+          git add data/returns.json data/growth.json data/div data/vs-voo.json
           if git diff --cached --quiet; then
             echo "No changes."
           else
