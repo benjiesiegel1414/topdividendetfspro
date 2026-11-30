@@ -1011,7 +1011,7 @@
         }
 
         /* ==================== TERMINAL HERO (matte black, luminous type) ==================== */
-        .tx-hero{position:relative;overflow:hidden;background:#fff;color:#0f172a;margin:0 0 34px;padding:64px 20px 58px;font-family:'Inter Tight','Lato',Arial,sans-serif;text-align:center;border-bottom:1px solid #e2e8f0}
+        .tx-hero{position:relative;overflow:hidden;background:#fff;color:#0f172a;margin:0 0 26px;padding:36px 20px 32px;font-family:'Inter Tight','Lato',Arial,sans-serif;text-align:center;border-bottom:1px solid #e2e8f0}
         .tx-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% -20%,rgba(20,184,166,.16),transparent 65%),radial-gradient(600px 320px at 100% 110%,rgba(6,182,212,.08),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(16,185,129,.07),transparent 60%);pointer-events:none}
         .tx-hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 90%);mask-image:linear-gradient(180deg,#000 0%,transparent 90%);pointer-events:none}
         .tx-hero-inner{position:relative;z-index:2;max-width:1120px;margin:0 auto}
@@ -1019,28 +1019,28 @@
         .tx-sep{color:#cbd5e1}
         .tx-dot{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 0 rgba(78,190,150,.6);animation:txPulse 2s infinite}
         @keyframes txPulse{0%{box-shadow:0 0 0 0 rgba(78,190,150,.55)}70%{box-shadow:0 0 0 9px rgba(78,190,150,0)}100%{box-shadow:0 0 0 0 rgba(78,190,150,0)}}
-        .tx-hero h1{margin:22px 0 16px;font-size:clamp(38px,6.4vw,76px);line-height:1.0;font-weight:500;letter-spacing:-.045em;color:#0f172a;text-align:center}
+        .tx-hero h1{margin:14px 0 10px;font-size:clamp(34px,5.2vw,62px);line-height:1.0;font-weight:500;letter-spacing:-.045em;color:#0f172a;text-align:center}
         .tx-accent{background:linear-gradient(90deg,#0f766e,#14b8a6 55%,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
-        .tx-sub{max-width:620px;margin:0 auto;font-size:18px;line-height:1.55;color:#64748b;font-weight:400}
-        .tx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:36px auto 30px;background:#e2e8f0;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;max-width:880px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
-        .tx-stat{background:#fff;padding:18px 20px;display:flex;flex-direction:column;gap:4px;align-items:center}
-        .tx-num{font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;color:#0f172a;font-variant-numeric:tabular-nums}
+        .tx-sub{max-width:640px;margin:0 auto;font-size:17px;line-height:1.5;color:#64748b;font-weight:400}
+        .tx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:22px auto 20px;background:#e2e8f0;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;max-width:880px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+        .tx-stat{background:#fff;padding:12px 18px;display:flex;flex-direction:column;gap:4px;align-items:center}
+        .tx-num{font-size:clamp(24px,2.8vw,32px);font-weight:500;letter-spacing:-.04em;color:#0f172a;font-variant-numeric:tabular-nums}
         .tx-lbl{font-size:13px;color:#64748b}
         .tx-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-        .tx-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;text-decoration:none;font-size:15px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
+        .tx-btn{display:inline-flex;align-items:center;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;text-decoration:none;font-size:15px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
         .tx-btn:hover{border-color:#14b8a6;transform:translateY(-1px)}
         .tx-btn-solid{background:#0f766e;color:#fff;border-color:#0f766e}
         .tx-btn-solid:hover{background:#134e4a;border-color:#134e4a}
-        .tx-btn-ghost{background:transparent;border-color:transparent;color:#64748b;padding:0 8px}
-        .tx-btn-ghost:hover{color:#0f172a;border-color:transparent}
+        .tx-btn-faq{background:#FCD34D;border-color:#F59E0B;color:#78350F;font-weight:600;box-shadow:0 4px 12px rgba(245,158,11,.25)}
+        .tx-btn-faq:hover{background:#FBBF24;border-color:#D97706}
         @media (max-width:768px){
-            .tx-hero{padding:40px 18px 36px;margin-bottom:22px}
-            .tx-hero h1{margin:18px 0 12px}
+            .tx-hero{padding:26px 16px 24px;margin-bottom:18px}
+            .tx-hero h1{margin:12px 0 8px}
             .tx-sub{font-size:16px}
-            .tx-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:26px 0 22px}
-            .tx-stat{padding:14px 16px}
-            .tx-btn{flex:1 1 100%;justify-content:center}
-            .tx-btn-ghost{flex:1 1 100%}
+            .tx-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:18px 0 16px}
+            .tx-stat{padding:10px 12px}
+            .tx-btn{flex:1 1 40%;justify-content:center;padding:0 12px;font-size:14px}
+            .tx-btn-faq{flex-basis:100%}
         }
 
         /* ==================== TOP PERFORMERS BUTTON ==================== */
@@ -1072,7 +1072,7 @@
             <div class="tx-links">
                 <a href="trends.html" class="tx-btn tx-btn-solid">Yield &amp; Return Trends</a>
                 <a href="authorized2026-outperformers.html" target="_blank" rel="noopener" class="tx-btn">ETFs beating $VOO</a>
-                <a href="faq.html" class="tx-btn tx-btn-ghost">How to read the data</a>
+                <a href="authorized2026-faq.html" class="tx-btn tx-btn-faq">Frequently Asked Questions</a>
             </div>
         </div>
     </section>
@@ -1193,6 +1193,7 @@
         <div id="mobileSortBar">
             <span class="filter-label">↕️ Sort By</span>
             <select id="mobileSortSelect">
+                <option value="13-asc" selected>Rating (Best First)</option>
                 <option value="3-desc">Dividend Yield (High → Low)</option>
                 <option value="3-asc">Dividend Yield (Low → High)</option>
                 <option value="0-asc">Symbol (A → Z)</option>
@@ -1206,7 +1207,7 @@
                 <option value="11-desc">Inception Date (Newest First)</option>
                 <option value="11-asc">Inception Date (Oldest First)</option>
                 <option value="12-asc">Payout Frequency (Weekly First)</option>
-                <option value="13-asc">Rating (Best First)</option>
+                <option value="13-desc">Rating (Lowest First)</option>
             </select>
         </div>
 
@@ -1497,7 +1498,7 @@
                 document.getElementById('yieldSliderBlock').style.display = 'none';
             } else {
                 initYieldSlider();
-                sortTable(3, 'desc');
+                sortTable(13, 'asc');
             }
         }
 
@@ -1601,6 +1602,19 @@
                     if (!isNaN(dateA.getTime()) && !isNaN(dateB.getTime())) {
                         return dir === 'asc' ? dateA - dateB : dateB - dateA;
                     }
+                }
+
+                // Rating: A+ first ... F last ('asc' = best first); ties broken by highest yield
+                if (col === 13) {
+                    const R = ['A+','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F'];
+                    const rA = R.indexOf(valA.toUpperCase()), rB = R.indexOf(valB.toUpperCase());
+                    const ia = rA < 0 ? 99 : rA, ib = rB < 0 ? 99 : rB;
+                    if (ia !== ib) {
+                        if (ia === 99) return 1;
+                        if (ib === 99) return -1;
+                        return dir === 'asc' ? ia - ib : ib - ia;
+                    }
+                    return (parseFloat(b.cells[3].textContent) || 0) - (parseFloat(a.cells[3].textContent) || 0);
                 }
 
                 if (col === 12) {
