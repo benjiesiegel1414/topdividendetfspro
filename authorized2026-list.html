@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>ETF Lists | Top Dividend ETFs PRO Terminal</title>
+<link rel="icon" href="favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f8fafc;--panel:#ffffff;--panel2:#f1f5f9;--line:#e2e8f0;--line2:#cbd5e1;--text:#0f172a;--muted:#475569;--dim:#64748b;--green:#0f9f6e;--mint:#14b8a6;--blue:#06b6d4;--red:#dc2626;--teal:#0f766e}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--ink);color:var(--text);font-family:'Inter Tight',system-ui,-apple-system,Segoe UI,Arial,sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:16px}
+.brand span{color:var(--green)}
+.back{color:var(--muted);text-decoration:none;font-size:14px;border:1px solid var(--line2);border-radius:99px;padding:8px 14px;white-space:nowrap}
+.back:hover{color:var(--text);border-color:var(--green)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#fff;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% -20%,rgba(20,184,166,.16),transparent 65%),radial-gradient(600px 320px at 100% 110%,rgba(6,182,212,.08),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(16,185,129,.07),transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%);pointer-events:none}
+.hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:54px 20px 44px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line2);border-radius:99px;background:rgba(255,255,255,.9);font-size:13px;color:var(--dim);box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,190,150,.55)}70%{box-shadow:0 0 0 9px rgba(78,190,150,0)}100%{box-shadow:0 0 0 0 rgba(78,190,150,0)}}
+h1{margin:20px 0 14px;font-size:clamp(36px,6vw,68px);line-height:1.02;font-weight:500;letter-spacing:-.045em}
+.acc{background:linear-gradient(90deg,var(--teal),var(--mint) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:680px;margin:0 auto;color:var(--muted);font-size:18px;line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:32px auto 0;max-width:780px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.stat{background:#fff;padding:18px 20px}
+.num{display:block;font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.lbl{font-size:13px;color:var(--dim)}
+.wrap{max-width:1180px;margin:0 auto;padding:30px 20px 70px}
+.note{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.card{box-shadow:0 1px 3px rgba(15,23,42,.05);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h2{margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.card.warn{border-color:#fcd34d;background:#fffbeb}
+.card.warn h2{color:#92400e}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line2);background:var(--panel);color:var(--muted);border-radius:99px;padding:9px 15px;font:500 14px 'Inter Tight',sans-serif;cursor:pointer;min-height:40px}
+.chip:hover{color:var(--text)}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.count{color:var(--dim);font-size:14px}
+.tbl{border:1px solid var(--line);border-radius:16px;overflow-x:auto;background:var(--panel);box-shadow:0 1px 3px rgba(15,23,42,.05)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:12px;font-weight:500;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;padding:13px 10px;border-bottom:1px solid var(--line);background:#f8fafc;cursor:pointer;white-space:nowrap;user-select:none}
+th.r,td.r{text-align:right}
+th:hover{color:var(--text)}
+th .ar{opacity:.5;margin-left:4px}
+td{padding:13px 10px;border-bottom:1px solid #eef2f6;font-size:15px;vertical-align:middle;white-space:nowrap}
+tbody tr{cursor:pointer;transition:background .15s}
+tbody tr:hover{background:var(--panel2)}
+tbody tr:last-child td{border-bottom:none}
+.rk{color:var(--dim);width:44px}
+.sym{font-weight:600;letter-spacing:-.01em;font-size:16px}
+.nm{color:var(--muted);font-size:13px;margin-top:2px;max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.etf{color:var(--text);font-weight:600}
+.voo{color:var(--muted)}
+.edge{display:inline-block;white-space:nowrap;padding:4px 10px;border-radius:99px;background:#ecfdf5;color:var(--green);font-weight:600;font-size:14px}
+.edgebar{display:block;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--green),var(--mint));margin-top:6px;margin-left:auto}
+.dec-no{color:var(--green);font-weight:600}
+.dec-yes{color:var(--red);font-weight:600}
+.yrs{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;font-size:11px;color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:99px;padding:1px 7px;vertical-align:middle}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+.foot{margin-top:24px;color:var(--dim);font-size:13px;line-height:1.6}
+@media (max-width:860px){
+  .note{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat{padding:14px}
+  .hero-in{padding:38px 18px 32px}
+  .wrap{padding:22px 16px 60px}
+  .sub{font-size:16px}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{padding:14px 16px;border-bottom:1px solid #eef2f6;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
+  td{padding:0;border:none;font-size:14px;white-space:normal}
+  td.rk{display:none}
+  td.c-sym{grid-column:1/2}
+  td.c-edge{grid-column:2/3;grid-row:1/2;text-align:right}
+  td.c-etf,td.c-voo,td.c-since,td.c-yld,td.c-dec{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+  td.c-etf::before,td.c-voo::before,td.c-since::before,td.c-yld::before,td.c-dec::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}
+  .edgebar{display:none}
+  .nm{max-width:60vw}
+}
+@media (max-width:420px){.stat{padding:12px}.num{font-size:24px}.lbl{font-size:12px}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
+.tab{border:1px solid var(--line2);background:#fff;color:var(--muted);text-decoration:none;border-radius:99px;padding:9px 16px;font-size:14.5px;font-weight:500}
+.tab:hover{color:var(--text);border-color:var(--mint)}
+.tab.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.rt{display:inline-block;min-width:34px;text-align:center;font-weight:700;font-size:13.5px;border-radius:8px;padding:3px 8px}
+.rt-a{background:#ecfdf5;color:#047857}.rt-b{background:#ecfeff;color:#0e7490}.rt-c{background:#fffbeb;color:#b45309}.rt-d{background:#fff7ed;color:#c2410c}.rt-f{background:#fef2f2;color:#b91c1c}
+.pos{color:#047857;font-weight:600}.neg{color:#b91c1c;font-weight:600}
+.note1{max-width:760px;margin:0 auto 22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:var(--muted);font-size:14.5px;line-height:1.6;text-align:center}
+@media (max-width:860px){td.c-rt,td.c-tax,td.c-aum,td.c-tr,td.c-1y{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+td.c-rt::before,td.c-tax::before,td.c-aum::before,td.c-tr::before,td.c-1y::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}}
+</style>
+
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <a class="brand" href="authorized2026.html">Top Dividend ETFs <span>PRO</span></a>
+  <a class="back" href="authorized2026.html">&larr; Back to the terminal</a>
+</div></div>
+
+<section class="hero"><div class="hero-in">
+  <div class="pill"><span class="dot"></span><span id="pillTxt">Quick list</span> <span style="color:#cbd5e1">/</span> <span id="asOf">Live data</span></div>
+  <h1 id="h1">ETF Lists</h1>
+  <p class="sub" id="sub"></p>
+  <div class="tabs">
+    <a class="tab" data-l="nodecay" href="?l=nodecay">No Price Decay</a>
+    <a class="tab" data-l="taxa" href="?l=taxa">Tax Grade A</a>
+    <a class="tab" data-l="aum1b" href="?l=aum1b">$1B+ AUM</a>
+    <a class="tab" href="authorized2026-outperformers.html">ETFs beating $VOO</a>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <p class="note1" id="note"></p>
+  <div class="bar">
+    <div class="count" id="count"></div>
+    <div class="count">Click any fund to open its scorecard</div>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr>
+        <th class="rk">#</th>
+        <th data-k="sym">ETF <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="rt">Rating <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="yld">Yield <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="tr">Total return <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="r1y">1Y return <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="aum">AUM <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="tax">Tax grade <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="dec">Price decay <span class="ar">&#8597;</span></th>
+      </tr></thead>
+      <tbody id="body"><tr><td colspan="9" class="empty">Loading live data&hellip;</td></tr></tbody>
+    </table>
+  </div>
+  <p class="foot">Lists update automatically from the same live data as the terminal. Funds are sorted by Rating (best first) unless you click a column. This page is for informational and educational purposes only and is not financial, investment or tax advice.</p>
+</main>
+
+<script>
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTxCiod-Cwry7E6k9Un9dgrM_ANymC36_IO_wLyNj-YDo2KI7mp_1ZzyNBnBGZOxT48QPM8TCwtsmA4/pub?gid=0&single=true&output=csv";
+const LISTS = {
+  nodecay: { pill: 'No price decay', h1: 'ETFs with <span class="acc">no price decay.</span>', sub: 'Every fund whose share price today is at or above where it started at its inception date, so the income has not come at the cost of a shrinking share price.',
+    note: 'Price decay compares the share price today with the price at launch. It does not include dividends, so check total return too for the full picture.', f: x => x.dec === 'NO' },
+  taxa: { pill: 'Tax Grade A', h1: 'The most <span class="acc">tax friendly ETFs.</span>', sub: 'Every fund with a Tax Grade of A: our opinion of the most tax-efficient distributions for someone holding in a regular taxable brokerage account.',
+    note: 'The tax grade is our opinion based on how a fund\'s distributions are typically treated. It is not tax advice, and it matters much less in a Roth IRA or other tax-advantaged account.', f: x => x.tax === 'A' },
+  aum1b: { pill: '$1B+ AUM', h1: 'The <span class="acc">billion-dollar club.</span>', sub: 'Every fund in the terminal with at least $1 billion in assets under management. Bigger funds tend to have more trading volume, tighter spreads and a longer runway.',
+    note: 'AUM is the total value of everything held in the fund. Size alone does not make a fund a good investment, but very small funds carry a higher risk of being closed.', f: x => x.aum >= 1000, sort: 'aum' }
+};
+let key = new URLSearchParams(location.search).get('l'); if (!LISTS[key]) key = 'nodecay';
+const L = LISTS[key];
+document.getElementById('pillTxt').textContent = L.pill;
+document.getElementById('h1').innerHTML = L.h1;
+document.getElementById('sub').textContent = L.sub;
+document.getElementById('note').textContent = L.note;
+document.title = L.pill + ' | Top Dividend ETFs PRO Terminal';
+document.querySelectorAll('.tab[data-l]').forEach(t => t.classList.toggle('on', t.dataset.l === key));
+
+const R = ['A+','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F'];
+let ALL = [], sortK = L.sort || 'rt', sortDir = L.sort ? -1 : 1;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = v => v == null ? '-' : (v > 0 ? '+' : '') + v.toFixed(1) + '%';
+const fmtAum = m => m == null ? '-' : m >= 1e6 ? '$' + (m / 1e6).toFixed(2) + 'T' : m >= 1000 ? '$' + (m / 1000).toFixed(m >= 10000 ? 0 : 1) + 'B' : '$' + Math.round(m) + 'M';
+function aumNum(v) { const m = /([\d.]+)\s*([MBK]?)/i.exec(String(v).replace(/[$,]/g, '')); if (!m) return null; const n = parseFloat(m[1]), u = m[2].toUpperCase(); return u === 'B' ? n * 1000 : u === 'K' ? n / 1000 : n; }
+
+Promise.all([
+  fetch(CSV_URL + '&t=' + Date.now()).then(r => r.text()),
+  fetch('data/returns.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null)
+]).then(([csv, ret]) => {
+  const RET = (ret && ret.funds) || {};
+  if (ret && ret.asOf) { const d = new Date(ret.asOf + 'T12:00:00'); if (!isNaN(d)) document.getElementById('asOf').textContent = 'Updated ' + d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+  ALL = csv.trim().split('\n').slice(1).map(l => l.split(',').map(x => x.trim().replace(/^"|"$/g, ''))).filter(c => c.length >= 12 && c[0]).map(c => ({
+    sym: c[0], name: c[1], yld: parseFloat(c[3]) || 0, tax: (c[4] || '').toUpperCase(), aum: aumNum(c[6]), tr: parseFloat(c[7]), dec: (c[8] || '').toUpperCase(),
+    rt: (c[11] || '').toUpperCase(), r1y: RET[c[0]] && RET[c[0]].r1y != null ? RET[c[0]].r1y : null
+  })).filter(L.f);
+  render();
+}).catch(() => { document.getElementById('body').innerHTML = '<tr><td colspan="9" class="empty">Unable to load the data. Please refresh the page.</td></tr>'; });
+
+function rIdx(r) { const i = R.indexOf(r); return i < 0 ? 99 : i; }
+function render() {
+  const get = { sym: x => x.sym, rt: x => rIdx(x.rt), yld: x => x.yld, tr: x => isNaN(x.tr) ? -1e9 : x.tr, r1y: x => x.r1y == null ? -1e9 : x.r1y, aum: x => x.aum || 0, tax: x => x.tax || 'Z', dec: x => x.dec }[sortK];
+  const rows = ALL.slice().sort((a, b) => { const A = get(a), B = get(b); if (A !== B) return (A > B ? 1 : -1) * sortDir; return b.yld - a.yld; });
+  document.getElementById('count').textContent = rows.length + ' fund' + (rows.length === 1 ? '' : 's');
+  document.getElementById('body').innerHTML = rows.length ? rows.map((x, i) => `
+    <tr data-s="${esc(x.sym)}" title="Open the ${esc(x.sym)} scorecard">
+      <td class="rk">${i + 1}</td>
+      <td class="c-sym"><div class="sym">$${esc(x.sym)}</div><div class="nm">${esc(x.name)}</div></td>
+      <td class="r c-edge c-rtv"><span class="rt rt-${esc((x.rt || 'c')[0].toLowerCase())}">${esc(x.rt || '-')}</span></td>
+      <td class="r c-yld" data-l="Yield">${x.yld ? x.yld.toFixed(1) + '%' : '-'}</td>
+      <td class="r c-tr ${x.tr >= 0 ? 'pos' : 'neg'}" data-l="Total return">${isNaN(x.tr) ? '-' : pct(x.tr)}</td>
+      <td class="r c-1y ${x.r1y == null ? '' : x.r1y >= 0 ? 'pos' : 'neg'}" data-l="1Y return">${x.r1y == null ? 'Under 1 yr' : pct(x.r1y)}</td>
+      <td class="r c-aum" data-l="AUM">${fmtAum(x.aum)}</td>
+      <td class="r c-tax" data-l="Tax grade">${esc(x.tax || '-')}</td>
+      <td class="r c-dec ${x.dec === 'NO' ? 'dec-no' : 'dec-yes'}" data-l="Price decay">${esc(x.dec || '-')}</td>
+    </tr>`).join('') : '<tr><td colspan="9" class="empty">No funds match this list right now.</td></tr>';
+}
+document.getElementById('body').addEventListener('click', e => { const tr = e.target.closest('tr[data-s]'); if (tr) location.href = 'authorized2026-etf.html?t=' + encodeURIComponent(tr.dataset.s); });
+document.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => { const k = th.dataset.k; if (sortK === k) sortDir *= -1; else { sortK = k; sortDir = (k === 'sym' || k === 'rt' || k === 'tax' || k === 'dec') ? 1 : -1; } render(); }));
+</script>
+<script src="pro-search.js" defer></script>
+</body>
+</html>
