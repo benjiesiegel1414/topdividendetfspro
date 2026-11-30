@@ -13,7 +13,7 @@ const DAY = 864e5;
 async function series(sym) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=6y&interval=1d&events=div,split`, { headers: { "user-agent": "Mozilla/5.0" } });
+      const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=max&interval=1d&events=div,split`, { headers: { "user-agent": "Mozilla/5.0" } });
       if (r.ok) {
         const res = (await r.json()).chart?.result?.[0];
         const ts = res?.timestamp || [], adj = res?.indicators?.adjclose?.[0]?.adjclose || [];
@@ -67,14 +67,28 @@ const GROWTH_OUT = path.join(ROOT, "data", "growth.json");
 const prevGrowth = fs.existsSync(GROWTH_OUT) ? JSON.parse(fs.readFileSync(GROWTH_OUT, "utf8")) : {};
 const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : { funds: {} };
 const funds = {}, growth = {}; let ok = 0, failed = [];
+// Since-inception annualized total return vs VOO over the exact same window (dividends reinvested) -> data/vs-voo.json
+const VS_OUT = path.join(ROOT, "data", "vs-voo.json");
+const prevVs = fs.existsSync(VS_OUT) ? JSON.parse(fs.readFileSync(VS_OUT, "utf8")) : { funds: {} };
+const voo = await series("VOO"), vs = {};
+function sinceInception(pts) {
+  if (!voo) return null;
+  const f = pts[0], l = pts[pts.length - 1], yrs = (l[0] - f[0]) / (365.25 * DAY);
+  if (yrs < 1) return null; // annualizing under a year is misleading
+  const v0 = at(voo, f[0]) || voo[0], v1 = voo[voo.length - 1], vyrs = (v1[0] - v0[0]) / (365.25 * DAY);
+  const ann = (g, y) => Math.round((Math.pow(g, 1 / y) - 1) * 1000) / 10, tot = g => Math.round((g - 1) * 1000) / 10;
+  return { since: new Date(f[0]).toISOString().slice(0, 10), yrs: Math.round(yrs * 100) / 100,
+    etf: ann(l[1] / f[1], yrs), voo: ann(v1[1] / v0[1], vyrs), etfTotal: tot(l[1] / f[1]), vooTotal: tot(v1[1] / v0[1]) };
+}
 for (const s of syms) {
   const pts = await series(s);
-  if (!pts) { failed.push(s); if (prev.funds?.[s]) funds[s] = prev.funds[s]; if (prevGrowth[s]) growth[s] = prevGrowth[s]; continue; }
+  if (!pts) { failed.push(s); if (prev.funds?.[s]) funds[s] = prev.funds[s]; if (prevGrowth[s]) growth[s] = prevGrowth[s]; if (prevVs.funds?.[s]) vs[s] = prevVs.funds[s]; continue; }
   funds[s] = { r1y: ret(pts, 1), r3y: ret(pts, 3), r5y: ret(pts, 5), mdd: drawdown(pts),
     px: pts.price != null ? Math.round(pts.price * 100) / 100 : null,
     chg: pts.price != null && pts.prev ? Math.round((pts.price / pts.prev - 1) * 1000) / 10 : null, pxDate: pts.priceDate,
     pxTime: pts.priceTime ? new Date(pts.priceTime).toISOString() : null };
   growth[s] = weekly(pts);
+  const si = sinceInception(pts); if (si) vs[s] = si;
   ok++; await sleep(250);
 }
 // Dividend history for the scorecard: last 2 years of payouts per fund -> data/div/<SYM>.json
@@ -96,6 +110,10 @@ try {
 if (ok < syms.length * 0.8) { console.log(`::error::Only ${ok}/${syms.length} funds fetched; keeping previous returns.json. Failed: ${failed.join(" ")}`); process.exit(1); }
 fs.writeFileSync(OUT, JSON.stringify({ asOf: new Date().toISOString().slice(0, 10), funds }, null, 1));
 fs.writeFileSync(GROWTH_OUT, JSON.stringify(growth));
+if (voo) {
+  fs.writeFileSync(VS_OUT, JSON.stringify({ asOf: new Date().toISOString().slice(0, 10), funds: vs }, null, 1));
+  if (process.env.GITHUB_ACTIONS) { try { execSync("git add data/vs-voo.json", { cwd: ROOT }); } catch (e) { console.log("::warning::could not stage vs-voo.json"); } }
+} else console.log("::warning::VOO series unavailable; vs-voo.json not updated");
 // The workflow only runs `git add data/returns.json`, so stage growth.json here when running in GitHub Actions
 if (process.env.GITHUB_ACTIONS) { try { execSync("git add data/growth.json", { cwd: ROOT }); } catch (e) { console.log("::warning::could not stage growth.json"); } }
 console.log(`returns.json: ${ok}/${syms.length} funds${failed.length ? ", failed: " + failed.join(" ") : ""}`);
