@@ -179,6 +179,11 @@
       "date": "2026-11-27",
       "yield": 39,
       "totalReturn": -33
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 39,
+      "totalReturn": -32
     }
   ],
   "YBTY": [
@@ -578,6 +583,11 @@
       "date": "2026-11-27",
       "yield": 71,
       "totalReturn": 21
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 71,
+      "totalReturn": 26
     }
   ],
   "XBTY": [
@@ -715,6 +725,11 @@
       "date": "2026-11-27",
       "yield": 29,
       "totalReturn": -40
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 29,
+      "totalReturn": -41
     }
   ],
   "COYY": [
@@ -902,6 +917,11 @@
       "date": "2026-11-25",
       "yield": 39,
       "totalReturn": -70
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 39,
+      "totalReturn": -69
     }
   ],
   "HOYY": [
@@ -1114,6 +1134,11 @@
       "date": "2026-11-27",
       "yield": 70,
       "totalReturn": -56
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 71,
+      "totalReturn": -55
     }
   ],
   "NVYY": [
@@ -1326,6 +1351,11 @@
       "date": "2026-11-27",
       "yield": 31,
       "totalReturn": 9
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 31,
+      "totalReturn": 10
     }
   ],
   "TQQY": [
@@ -1498,6 +1528,11 @@
       "date": "2026-11-27",
       "yield": 26,
       "totalReturn": -10
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 25,
+      "totalReturn": -9
     }
   ],
   "SMYY": [
@@ -1705,6 +1740,11 @@
       "date": "2026-11-27",
       "yield": 75,
       "totalReturn": -37
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 75,
+      "totalReturn": -35
     }
   ],
   "YSPY": [
@@ -1964,6 +2004,11 @@
       "date": "2026-11-27",
       "yield": 45,
       "totalReturn": -31
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 45,
+      "totalReturn": -30
     }
   ],
   "CONY": [
@@ -2226,6 +2271,11 @@
       "date": "2026-11-27",
       "yield": 63,
       "totalReturn": -14
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 63,
+      "totalReturn": -13
     }
   ],
   "ULTY": [
@@ -2433,6 +2483,11 @@
       "date": "2026-11-27",
       "yield": 61,
       "totalReturn": -9
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 60.4,
+      "totalReturn": -7
     }
   ],
   "MSTY": [
@@ -2675,6 +2730,11 @@
       "date": "2026-11-27",
       "yield": 65,
       "totalReturn": -7
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 66,
+      "totalReturn": -5
     }
   ],
   "SMCY": [
@@ -2927,6 +2987,11 @@
       "date": "2026-11-27",
       "yield": 61,
       "totalReturn": -58
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 61,
+      "totalReturn": -57
     }
   ],
   "TSLY": [
@@ -3169,6 +3234,11 @@
       "date": "2026-11-27",
       "yield": 58,
       "totalReturn": 42
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 46,
+      "totalReturn": 47
     }
   ],
   "YBIT": [
@@ -3411,6 +3481,11 @@
       "date": "2026-11-27",
       "yield": 41,
       "totalReturn": -35
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 41,
+      "totalReturn": -34
     }
   ],
   "PLTY": [
@@ -3673,6 +3748,11 @@
       "date": "2026-11-27",
       "yield": 51,
       "totalReturn": 156
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 51,
+      "totalReturn": 162
     }
   ],
   "NVDY": [
@@ -3930,6 +4010,11 @@
       "date": "2026-11-27",
       "yield": 36,
       "totalReturn": 209
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 41,
+      "totalReturn": 220
     }
   ],
   "AMDY": [
@@ -4182,6 +4267,11 @@
       "date": "2026-11-27",
       "yield": 56,
       "totalReturn": 153
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 58,
+      "totalReturn": 171
     }
   ],
   "SNOY": [
@@ -4434,6 +4524,11 @@
       "date": "2026-11-27",
       "yield": 50,
       "totalReturn": 90
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 56,
+      "totalReturn": 104
     }
   ],
   "YMAX": [
@@ -4645,6 +4740,11 @@
     {
       "date": "2026-11-27",
       "yield": 31.6,
+      "totalReturn": 27
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 40.7,
       "totalReturn": 27
     }
   ],
@@ -4888,6 +4988,11 @@
       "date": "2026-11-27",
       "yield": 46,
       "totalReturn": -2
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 35,
+      "totalReturn": 1
     }
   ],
   "AMZY": [
@@ -5150,6 +5255,11 @@
       "date": "2026-11-27",
       "yield": 51,
       "totalReturn": 87
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 39,
+      "totalReturn": 93
     }
   ],
   "GOOY": [
@@ -5387,6 +5497,11 @@
       "date": "2026-11-27",
       "yield": 31,
       "totalReturn": 46
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 36,
+      "totalReturn": 56
     }
   ],
   "BABO": [
@@ -5628,6 +5743,11 @@
     {
       "date": "2026-11-27",
       "yield": 30,
+      "totalReturn": -11
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 34,
       "totalReturn": -11
     }
   ],
@@ -5881,6 +6001,11 @@
       "date": "2026-11-27",
       "yield": 40,
       "totalReturn": 25
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 36,
+      "totalReturn": 30
     }
   ],
   "HOOY": [
@@ -6133,6 +6258,11 @@
       "date": "2026-11-27",
       "yield": 62,
       "totalReturn": 3
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 68,
+      "totalReturn": 7
     }
   ],
   "LFGY": [
@@ -6385,6 +6515,11 @@
       "date": "2026-11-27",
       "yield": 40.8,
       "totalReturn": -30
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 40.2,
+      "totalReturn": -27
     }
   ],
   "CHPY": [
@@ -6632,6 +6767,11 @@
       "date": "2026-11-27",
       "yield": 40.5,
       "totalReturn": 96
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 40.4,
+      "totalReturn": 110
     }
   ],
   "YMAG": [
@@ -6899,6 +7039,11 @@
       "date": "2026-11-27",
       "yield": 33.7,
       "totalReturn": 58
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 33.5,
+      "totalReturn": 62
     }
   ],
   "FBY": [
@@ -7146,6 +7291,11 @@
       "date": "2026-11-27",
       "yield": 35,
       "totalReturn": 54
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 36,
+      "totalReturn": 56
     }
   ],
   "SOXY": [
@@ -7358,6 +7508,11 @@
       "date": "2026-11-27",
       "yield": 12,
       "totalReturn": 66
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 12,
+      "totalReturn": 77
     }
   ],
   "IWMY": [
@@ -7535,6 +7690,11 @@
       "date": "2026-11-27",
       "yield": 30,
       "totalReturn": 32
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 30,
+      "totalReturn": 34
     }
   ],
   "QQQY": [
@@ -7722,6 +7882,11 @@
       "date": "2026-11-27",
       "yield": 30,
       "totalReturn": 37
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 30,
+      "totalReturn": 41
     }
   ],
   "SPYI": [
@@ -7894,6 +8059,11 @@
       "date": "2026-11-27",
       "yield": 11.4,
       "totalReturn": 70
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.4,
+      "totalReturn": 72
     }
   ],
   "QQQI": [
@@ -8071,6 +8241,11 @@
       "date": "2026-11-27",
       "yield": 14.1,
       "totalReturn": 43
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 14.1,
+      "totalReturn": 48
     }
   ],
   "BTCI": [
@@ -8462,6 +8637,11 @@
       "date": "2026-11-27",
       "yield": 9,
       "totalReturn": 15
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 9,
+      "totalReturn": 18
     }
   ],
   "IWMI": [
@@ -8644,6 +8824,11 @@
       "date": "2026-11-27",
       "yield": 14.2,
       "totalReturn": 36
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 14.2,
+      "totalReturn": 37
     }
   ],
   "IYRI": [
@@ -9257,6 +9442,11 @@
       "date": "2026-11-27",
       "yield": 7.8,
       "totalReturn": 30
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7.8,
+      "totalReturn": 27
     }
   ],
   "NIHI": [
@@ -9591,6 +9781,11 @@
       "date": "2026-11-27",
       "yield": 17,
       "totalReturn": 4
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 17,
+      "totalReturn": 6
     }
   ],
   "XQQI": [
@@ -9783,6 +9978,11 @@
       "date": "2026-11-27",
       "yield": 20.7,
       "totalReturn": -4
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 20.7,
+      "totalReturn": 1
     }
   ],
   "XBCI": [
@@ -10172,6 +10372,11 @@
       "date": "2026-11-27",
       "yield": 4.9,
       "totalReturn": 210
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4.9,
+      "totalReturn": 213
     }
   ],
   "YYY": [
@@ -10344,6 +10549,11 @@
       "date": "2026-11-27",
       "yield": 13.9,
       "totalReturn": 77
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 13.9,
+      "totalReturn": 78
     }
   ],
   "IDVO": [
@@ -10546,6 +10756,11 @@
       "date": "2026-11-27",
       "yield": 6.1,
       "totalReturn": 88
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 6.1,
+      "totalReturn": 90
     }
   ],
   "QDVO": [
@@ -10723,6 +10938,11 @@
       "date": "2026-11-27",
       "yield": 11.4,
       "totalReturn": 35
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.4,
+      "totalReturn": 39
     }
   ],
   "GPIX": [
@@ -10910,6 +11130,11 @@
       "date": "2026-11-27",
       "yield": 8.5,
       "totalReturn": 72
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 8.9,
+      "totalReturn": 75
     }
   ],
   "SCHD": [
@@ -11117,6 +11342,11 @@
       "date": "2026-11-27",
       "yield": 3,
       "totalReturn": 586
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 3,
+      "totalReturn": 585
     }
   ],
   "DGRO": [
@@ -11308,6 +11538,11 @@
     {
       "date": "2026-11-27",
       "yield": 1.8,
+      "totalReturn": 331
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.9,
       "totalReturn": 331
     }
   ],
@@ -11501,6 +11736,11 @@
       "date": "2026-11-27",
       "yield": 2.1,
       "totalReturn": 390
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.2,
+      "totalReturn": 396
     }
   ],
   "VIG": [
@@ -11703,6 +11943,11 @@
       "date": "2026-11-27",
       "yield": 1.5,
       "totalReturn": 632
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.5,
+      "totalReturn": 635
     }
   ],
   "VYM": [
@@ -11915,6 +12160,11 @@
       "date": "2026-11-27",
       "yield": 2.3,
       "totalReturn": 480
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2.3,
+      "totalReturn": 484
     }
   ],
   "SPHD": [
@@ -12117,6 +12367,11 @@
       "date": "2026-11-27",
       "yield": 5,
       "totalReturn": 264
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4.6,
+      "totalReturn": 261
     }
   ],
   "FDVV": [
@@ -12319,6 +12574,11 @@
       "date": "2026-11-27",
       "yield": 2.8,
       "totalReturn": 244
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2.8,
+      "totalReturn": 245
     }
   ],
   "BATT": [
@@ -12501,6 +12761,11 @@
       "date": "2026-11-27",
       "yield": 1.8,
       "totalReturn": -34
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2.2,
+      "totalReturn": -32
     }
   ],
   "COWS": [
@@ -12708,6 +12973,11 @@
       "date": "2026-11-27",
       "yield": 1.4,
       "totalReturn": 76
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.4,
+      "totalReturn": 74
     }
   ],
   "BITY": [
@@ -13087,6 +13357,11 @@
       "date": "2026-11-27",
       "yield": 33.6,
       "totalReturn": -48
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 33.6,
+      "totalReturn": -49
     }
   ],
   "HCOW": [
@@ -13254,6 +13529,11 @@
       "date": "2026-11-27",
       "yield": 10,
       "totalReturn": 41
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10,
+      "totalReturn": 42
     }
   ],
   "QDTE": [
@@ -13486,6 +13766,11 @@
       "date": "2026-11-27",
       "yield": 26.6,
       "totalReturn": 45
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 26,
+      "totalReturn": 49
     }
   ],
   "XDTE": [
@@ -13698,6 +13983,11 @@
       "date": "2026-11-27",
       "yield": 20.9,
       "totalReturn": 40
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 20.6,
+      "totalReturn": 43
     }
   ],
   "YBTC": [
@@ -13930,6 +14220,11 @@
       "date": "2026-11-27",
       "yield": 40.2,
       "totalReturn": -3
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 40.2,
+      "totalReturn": -2
     }
   ],
   "PLTW": [
@@ -14182,6 +14477,11 @@
       "date": "2026-11-27",
       "yield": 23.7,
       "totalReturn": 36
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 22.3,
+      "totalReturn": 38
     }
   ],
   "YETH": [
@@ -14641,6 +14941,11 @@
       "date": "2026-11-27",
       "yield": 27.1,
       "totalReturn": -72
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 26.1,
+      "totalReturn": -72
     }
   ],
   "RDTE": [
@@ -14873,6 +15178,11 @@
       "date": "2026-11-27",
       "yield": 21,
       "totalReturn": 33
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 20.8,
+      "totalReturn": 34
     }
   ],
   "WEEK": [
@@ -15192,6 +15502,11 @@
       "date": "2026-11-27",
       "yield": 26.7,
       "totalReturn": 16
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 26.6,
+      "totalReturn": 18
     }
   ],
   "TSLW": [
@@ -15439,6 +15754,11 @@
       "date": "2026-11-27",
       "yield": 23.6,
       "totalReturn": -3
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 22.2,
+      "totalReturn": 0
     }
   ],
   "GOOW": [
@@ -15681,6 +16001,11 @@
       "date": "2026-11-27",
       "yield": 16.3,
       "totalReturn": 42
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 16.1,
+      "totalReturn": 53
     }
   ],
   "ACKY": [
@@ -15872,6 +16197,11 @@
     {
       "date": "2026-11-27",
       "yield": 15,
+      "totalReturn": 2
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15.1,
       "totalReturn": 2
     }
   ],
@@ -16237,6 +16567,11 @@
       "date": "2026-11-27",
       "yield": 15,
       "totalReturn": 9
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15,
+      "totalReturn": 12
     }
   ],
   "QUSA": [
@@ -16409,6 +16744,11 @@
       "date": "2026-11-27",
       "yield": 15,
       "totalReturn": -4
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15,
+      "totalReturn": -1
     }
   ],
   "SIOO": [
@@ -16556,6 +16896,11 @@
       "date": "2026-11-27",
       "yield": 15,
       "totalReturn": 6
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15,
+      "totalReturn": 7
     }
   ],
   "XYLD": [
@@ -16703,6 +17048,11 @@
       "date": "2026-11-27",
       "yield": 11.9,
       "totalReturn": 93
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.8,
+      "totalReturn": 95
     }
   ],
   "HDV": [
@@ -16900,6 +17250,11 @@
       "date": "2026-11-27",
       "yield": 3.1,
       "totalReturn": 422
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 3.4,
+      "totalReturn": 419
     }
   ],
   "DVY": [
@@ -17117,6 +17472,11 @@
       "date": "2026-11-27",
       "yield": 3.3,
       "totalReturn": 623
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 3.3,
+      "totalReturn": 620
     }
   ],
   "SDY": [
@@ -17324,6 +17684,11 @@
       "date": "2026-11-27",
       "yield": 2.3,
       "totalReturn": 534
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2.3,
+      "totalReturn": 531
     }
   ],
   "BALI": [
@@ -17511,6 +17876,11 @@
       "date": "2026-11-27",
       "yield": 6.9,
       "totalReturn": 68
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7,
+      "totalReturn": 70
     }
   ],
   "NOBL": [
@@ -17708,6 +18078,11 @@
       "date": "2026-11-27",
       "yield": 2,
       "totalReturn": 291
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2,
+      "totalReturn": 288
     }
   ],
   "IDV": [
@@ -17910,6 +18285,11 @@
       "date": "2026-11-27",
       "yield": 5.6,
       "totalReturn": 140
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 5.9,
+      "totalReturn": 139
     }
   ],
   "VYMI": [
@@ -18112,6 +18492,11 @@
       "date": "2026-11-27",
       "yield": 3.7,
       "totalReturn": 188
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 3.8,
+      "totalReturn": 189
     }
   ],
   "SCHP": [
@@ -18214,6 +18599,11 @@
       "date": "2026-11-25",
       "yield": 4.9,
       "totalReturn": 53
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4.9,
+      "totalReturn": 52
     }
   ],
   "SCHG": [
@@ -18436,6 +18826,11 @@
       "date": "2026-11-27",
       "yield": 0.4,
       "totalReturn": 1048
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 0.4,
+      "totalReturn": 1084
     }
   ],
   "RYLD": [
@@ -18820,6 +19215,11 @@
       "date": "2026-11-27",
       "yield": 11.9,
       "totalReturn": 169
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.7,
+      "totalReturn": 173
     }
   ],
   "JEPI": [
@@ -19007,6 +19407,11 @@
       "date": "2026-11-27",
       "yield": 8,
       "totalReturn": 95
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7.5,
+      "totalReturn": 96
     }
   ],
   "JEPQ": [
@@ -19209,6 +19614,11 @@
       "date": "2026-11-27",
       "yield": 11.7,
       "totalReturn": 72
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 13.1,
+      "totalReturn": 77
     }
   ],
   "MAXI": [
@@ -19431,6 +19841,11 @@
       "date": "2026-11-27",
       "yield": 4.9,
       "totalReturn": 71
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4.9,
+      "totalReturn": 65
     }
   ],
   "BLOX": [
@@ -19618,6 +20033,11 @@
       "date": "2026-11-27",
       "yield": 36,
       "totalReturn": -34
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 36,
+      "totalReturn": -32
     }
   ],
   "GIAX": [
@@ -19820,6 +20240,11 @@
       "date": "2026-11-27",
       "yield": 24,
       "totalReturn": 8
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 24,
+      "totalReturn": 12
     }
   ],
   "SVOL": [
@@ -19997,6 +20422,11 @@
       "date": "2026-11-27",
       "yield": 21,
       "totalReturn": 33
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 21,
+      "totalReturn": 38
     }
   ],
   "BITO": [
@@ -20391,6 +20821,11 @@
       "date": "2026-11-27",
       "yield": 15.7,
       "totalReturn": 28
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15.7,
+      "totalReturn": 31
     }
   ],
   "FEPI": [
@@ -20568,6 +21003,11 @@
       "date": "2026-11-27",
       "yield": 25.2,
       "totalReturn": 42
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 25.2,
+      "totalReturn": 48
     }
   ],
   "AIPI": [
@@ -20765,6 +21205,11 @@
       "date": "2026-11-27",
       "yield": 34.8,
       "totalReturn": 30
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 34.8,
+      "totalReturn": 36
     }
   ],
   "CEPI": [
@@ -20967,6 +21412,11 @@
       "date": "2026-11-27",
       "yield": 43.5,
       "totalReturn": 1
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 43.5,
+      "totalReturn": 5
     }
   ],
   "NVII": [
@@ -21214,6 +21664,11 @@
       "date": "2026-11-27",
       "yield": 65,
       "totalReturn": 11
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 65,
+      "totalReturn": 16
     }
   ],
   "TSII": [
@@ -21451,6 +21906,11 @@
       "date": "2026-11-27",
       "yield": 61,
       "totalReturn": 15
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 61,
+      "totalReturn": 20
     }
   ],
   "WMTI": [
@@ -21688,6 +22148,11 @@
       "date": "2026-11-27",
       "yield": 68,
       "totalReturn": 22
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 68,
+      "totalReturn": 18
     }
   ],
   "ULTI": [
@@ -22012,6 +22477,11 @@
       "date": "2026-11-27",
       "yield": 10.5,
       "totalReturn": 77
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.4,
+      "totalReturn": 83
     }
   ],
   "TSPY": [
@@ -22189,6 +22659,11 @@
       "date": "2026-11-27",
       "yield": 14.5,
       "totalReturn": 30
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 14.5,
+      "totalReturn": 33
     }
   ],
   "TDAQ": [
@@ -22371,6 +22846,11 @@
       "date": "2026-11-27",
       "yield": 17.9,
       "totalReturn": 12
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 17.9,
+      "totalReturn": 16
     }
   ],
   "SPYT": [
@@ -22538,6 +23018,11 @@
       "date": "2026-11-27",
       "yield": 20,
       "totalReturn": 35
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 20,
+      "totalReturn": 37
     }
   ],
   "ISPY": [
@@ -22705,6 +23190,11 @@
       "date": "2026-11-27",
       "yield": 6,
       "totalReturn": 44
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 6,
+      "totalReturn": 46
     }
   ],
   "KGLD": [
@@ -23089,6 +23579,11 @@
       "date": "2026-11-27",
       "yield": 20,
       "totalReturn": 1
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 20,
+      "totalReturn": 3
     }
   ],
   "TDAX": [
@@ -23286,6 +23781,11 @@
       "date": "2026-11-27",
       "yield": 25,
       "totalReturn": -3
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 25,
+      "totalReturn": 0
     }
   ],
   "FTHI": [
@@ -23473,6 +23973,11 @@
       "date": "2026-11-27",
       "yield": 9.1,
       "totalReturn": 143
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 9.1,
+      "totalReturn": 145
     }
   ],
   "BUYW": [
@@ -23570,6 +24075,11 @@
       "date": "2026-11-27",
       "yield": 5.9,
       "totalReturn": 45
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 5.9,
+      "totalReturn": 47
     }
   ],
   "XLEI": [
@@ -23777,6 +24287,11 @@
       "date": "2026-11-27",
       "yield": 23.2,
       "totalReturn": 38
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 22.8,
+      "totalReturn": 40
     }
   ],
   "XLKI": [
@@ -23974,6 +24489,11 @@
       "date": "2026-11-27",
       "yield": 26.9,
       "totalReturn": 10
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 27.9,
+      "totalReturn": 13
     }
   ],
   "KNG": [
@@ -24176,6 +24696,11 @@
       "date": "2026-11-27",
       "yield": 8,
       "totalReturn": 120
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 8,
+      "totalReturn": 119
     }
   ],
   "OVL": [
@@ -24378,6 +24903,11 @@
       "date": "2026-11-27",
       "yield": 10.8,
       "totalReturn": 181
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.8,
+      "totalReturn": 187
     }
   ],
   "KHPI": [
@@ -24519,6 +25049,11 @@
     {
       "date": "2026-11-27",
       "yield": 9,
+      "totalReturn": 21
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 9.4,
       "totalReturn": 21
     }
   ],
@@ -24732,6 +25267,11 @@
       "date": "2026-11-27",
       "yield": 1.1,
       "totalReturn": 776
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.1,
+      "totalReturn": 790
     }
   ],
   "QDPL": [
@@ -24919,6 +25459,11 @@
       "date": "2026-11-27",
       "yield": 4.5,
       "totalReturn": 70
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4.8,
+      "totalReturn": 72
     }
   ],
   "QSIX": [
@@ -25111,6 +25656,11 @@
       "date": "2026-11-25",
       "yield": 3.7,
       "totalReturn": 28
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4,
+      "totalReturn": 32
     }
   ],
   "TYLG": [
@@ -25318,6 +25868,11 @@
       "date": "2026-11-27",
       "yield": 11.8,
       "totalReturn": 107
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.5,
+      "totalReturn": 114
     }
   ],
   "EGGY": [
@@ -25530,6 +26085,11 @@
       "date": "2026-11-27",
       "yield": 48,
       "totalReturn": -17
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 50,
+      "totalReturn": -8
     }
   ],
   "ODTE": [
@@ -25747,6 +26307,11 @@
       "date": "2026-11-27",
       "yield": 14.4,
       "totalReturn": -4
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 13.7,
+      "totalReturn": -2
     }
   ],
   "SPCI": [
@@ -25949,6 +26514,11 @@
       "date": "2026-11-27",
       "yield": 30,
       "totalReturn": -35
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 30,
+      "totalReturn": -30
     }
   ],
   "VAIE": [
@@ -26131,6 +26701,11 @@
       "date": "2026-11-27",
       "yield": 17,
       "totalReturn": -11
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 18,
+      "totalReturn": -10
     }
   ],
   "PDI": [
@@ -26278,6 +26853,11 @@
       "date": "2026-11-27",
       "yield": 18,
       "totalReturn": 250
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 18.5,
+      "totalReturn": 259
     }
   ],
   "PTY": [
@@ -26440,6 +27020,11 @@
       "date": "2026-11-27",
       "yield": 12.9,
       "totalReturn": 942
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 13.4,
+      "totalReturn": 956
     }
   ],
   "MLPH": [
@@ -26634,6 +27219,11 @@
       "date": "2026-11-27",
       "yield": 10.5,
       "totalReturn": 113
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.5,
+      "totalReturn": 108
     }
   ],
   "OVF": [
@@ -26806,6 +27396,11 @@
       "date": "2026-11-27",
       "yield": 10.6,
       "totalReturn": 67
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.6,
+      "totalReturn": 69
     }
   ],
   "MLPI": [
@@ -27100,6 +27695,11 @@
       "date": "2026-11-27",
       "yield": 39,
       "totalReturn": 6
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 38,
+      "totalReturn": 7
     }
   ],
   "EGGS": [
@@ -27267,6 +27867,11 @@
       "date": "2026-11-27",
       "yield": 27.8,
       "totalReturn": -8
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 27.7,
+      "totalReturn": -3
     }
   ],
   "ISBG": [
@@ -27434,6 +28039,11 @@
       "date": "2026-11-27",
       "yield": 21,
       "totalReturn": -68
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 21,
+      "totalReturn": -69
     }
   ],
   "ISSB": [
@@ -27611,6 +28221,11 @@
       "date": "2026-11-27",
       "yield": 18,
       "totalReturn": -36
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 18,
+      "totalReturn": -40
     }
   ],
   "TMGN": [
@@ -27758,6 +28373,11 @@
       "date": "2026-11-27",
       "yield": 22,
       "totalReturn": -1
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 22,
+      "totalReturn": 1
     }
   ],
   "SEPI": [
@@ -27900,6 +28520,11 @@
       "date": "2026-11-27",
       "yield": 8.3,
       "totalReturn": 16
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 8.3,
+      "totalReturn": 18
     }
   ],
   "SPUC": [
@@ -28067,6 +28692,11 @@
       "date": "2026-11-27",
       "yield": 15,
       "totalReturn": 128
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15,
+      "totalReturn": 131
     }
   ],
   "QVOL": [
@@ -28209,6 +28839,11 @@
       "date": "2026-11-27",
       "yield": 13.1,
       "totalReturn": -18
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 13.1,
+      "totalReturn": -14
     }
   ],
   "VFLO": [
@@ -28346,6 +28981,11 @@
       "date": "2026-11-27",
       "yield": 0.8,
       "totalReturn": 112
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.2,
+      "totalReturn": 113
     }
   ],
   "ROCY": [
@@ -28493,6 +29133,11 @@
       "date": "2026-11-27",
       "yield": 6.6,
       "totalReturn": 8
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 6.6,
+      "totalReturn": 10
     }
   ],
   "FOXY": [
@@ -28620,6 +29265,11 @@
       "date": "2026-11-27",
       "yield": 10,
       "totalReturn": 18
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10,
+      "totalReturn": 17
     }
   ],
   "TOPW": [
@@ -28807,6 +29457,11 @@
       "date": "2026-11-27",
       "yield": 46.2,
       "totalReturn": -7
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 19.9,
+      "totalReturn": -5
     }
   ],
   "DRMP": [
@@ -28944,6 +29599,11 @@
       "date": "2026-11-27",
       "yield": 32,
       "totalReturn": -48
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 32,
+      "totalReturn": -44
     }
   ],
   "MEMY": [
@@ -29113,6 +29773,11 @@
       "date": "2026-11-25",
       "yield": 7,
       "totalReturn": 0
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7,
+      "totalReturn": 1
     }
   ],
   "AMZP": [
@@ -29265,6 +29930,11 @@
       "date": "2026-11-27",
       "yield": 17.4,
       "totalReturn": 70
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 17.4,
+      "totalReturn": 74
     }
   ],
   "BIGY": [
@@ -29387,6 +30057,11 @@
       "date": "2026-11-27",
       "yield": 12,
       "totalReturn": 19
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 12,
+      "totalReturn": 22
     }
   ],
   "FTQI": [
@@ -29524,6 +30199,11 @@
       "date": "2026-11-27",
       "yield": 12,
       "totalReturn": 128
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 12,
+      "totalReturn": 134
     }
   ],
   "JPIE": [
@@ -29643,6 +30323,11 @@
       "date": "2026-11-23",
       "yield": 6.2,
       "totalReturn": 10
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 6.2,
+      "totalReturn": 11
     }
   ],
   "OVM": [
@@ -29760,6 +30445,11 @@
       "date": "2026-11-27",
       "yield": 5.3,
       "totalReturn": 15
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 5.3,
+      "totalReturn": 16
     }
   ],
   "OVT": [
@@ -29812,6 +30502,11 @@
       "date": "2026-11-27",
       "yield": 6.6,
       "totalReturn": 15
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 6.6,
+      "totalReturn": 16
     }
   ],
   "RDVI": [
@@ -29939,6 +30634,11 @@
       "date": "2026-11-27",
       "yield": 8.47,
       "totalReturn": 97
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 8.47,
+      "totalReturn": 98
     }
   ],
   "RNTY": [
@@ -30036,6 +30736,11 @@
       "date": "2026-11-27",
       "yield": 12,
       "totalReturn": 11
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 12,
+      "totalReturn": 12
     }
   ],
   "SGOV": [
@@ -30077,6 +30782,11 @@
     {
       "date": "2026-10-30",
       "yield": 3.64,
+      "totalReturn": 21
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 3.7,
       "totalReturn": 21
     }
   ],
@@ -30307,6 +31017,11 @@
       "date": "2026-11-27",
       "yield": 15,
       "totalReturn": -15
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15,
+      "totalReturn": -13
     }
   ],
   "TDVI": [
@@ -30454,6 +31169,11 @@
       "date": "2026-11-27",
       "yield": 7.74,
       "totalReturn": 89
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7.74,
+      "totalReturn": 93
     }
   ],
   "EGGQ": [
@@ -30596,6 +31316,11 @@
       "date": "2026-11-27",
       "yield": 11.4,
       "totalReturn": -9
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.8,
+      "totalReturn": 1
     }
   ],
   "VOOY": [
@@ -30708,6 +31433,11 @@
       "date": "2026-11-27",
       "yield": 9,
       "totalReturn": -6
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 9,
+      "totalReturn": -4
     }
   ],
   "WRTH": [
@@ -30770,6 +31500,11 @@
       "date": "2026-11-23",
       "yield": 14.6,
       "totalReturn": 4
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15.3,
+      "totalReturn": 5
     }
   ],
   "SEPQ": [
@@ -30897,6 +31632,11 @@
       "date": "2026-11-27",
       "yield": 11,
       "totalReturn": 66
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 12,
+      "totalReturn": 70
     }
   ],
   "AMDW": [
@@ -31034,6 +31774,11 @@
       "date": "2026-11-27",
       "yield": 28.7,
       "totalReturn": 161
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 27.2,
+      "totalReturn": 185
     }
   ],
   "HAKY": [
@@ -31156,6 +31901,11 @@
       "date": "2026-11-27",
       "yield": 16,
       "totalReturn": 38
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 16,
+      "totalReturn": 46
     }
   ],
   "ITWO": [
@@ -31258,6 +32008,11 @@
       "date": "2026-11-27",
       "yield": 8,
       "totalReturn": 33
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 8,
+      "totalReturn": 34
     }
   ],
   "ICAP": [
@@ -31355,6 +32110,11 @@
       "date": "2026-11-27",
       "yield": 11.23,
       "totalReturn": 21
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 11.23,
+      "totalReturn": 23
     }
   ],
   "DIVB": [
@@ -31442,6 +32202,11 @@
       "date": "2026-11-27",
       "yield": 2.3,
       "totalReturn": 252
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2.1,
+      "totalReturn": 250
     }
   ],
   "OVQ": [
@@ -31509,6 +32274,11 @@
       "date": "2026-11-27",
       "yield": 12,
       "totalReturn": -11
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 12,
+      "totalReturn": -8
     }
   ],
   "QVAL": [
@@ -31581,6 +32351,11 @@
       "date": "2026-11-27",
       "yield": 1.5,
       "totalReturn": 204
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 1.4,
+      "totalReturn": 205
     }
   ],
   "FIZY": [
@@ -31643,6 +32418,11 @@
       "date": "2026-11-27",
       "yield": 14,
       "totalReturn": -2
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 14,
+      "totalReturn": -1
     }
   ],
   "JUCY": [
@@ -31727,6 +32507,11 @@
       "date": "2026-11-27",
       "yield": 5.3,
       "totalReturn": 26
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 5.2,
+      "totalReturn": 28
     }
   ],
   "DUBS": [
@@ -31784,6 +32569,11 @@
       "date": "2026-11-27",
       "yield": 2.3,
       "totalReturn": 73
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 2.2,
+      "totalReturn": 77
     }
   ],
   "DRSK": [
@@ -31821,6 +32611,11 @@
       "date": "2026-11-25",
       "yield": 4.4,
       "totalReturn": 45
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4,
+      "totalReturn": 45
     }
   ],
   "XPAY": [
@@ -31853,6 +32648,11 @@
       "date": "2026-11-27",
       "yield": 23,
       "totalReturn": 28
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 22.6,
+      "totalReturn": 29
     }
   ],
   "TPAY": [
@@ -31890,6 +32690,11 @@
       "date": "2026-11-27",
       "yield": 10.3,
       "totalReturn": 5
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.1,
+      "totalReturn": 6
     }
   ],
   "HOOW": [
@@ -31927,6 +32732,11 @@
       "date": "2026-11-27",
       "yield": 25.9,
       "totalReturn": -30
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 25,
+      "totalReturn": -27
     }
   ],
   "NVDW": [
@@ -31964,6 +32774,11 @@
       "date": "2026-11-27",
       "yield": 16.8,
       "totalReturn": -6
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 16.7,
+      "totalReturn": -2
     }
   ],
   "MSTW": [
@@ -32000,6 +32815,11 @@
     {
       "date": "2026-11-27",
       "yield": 31.9,
+      "totalReturn": -89
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 31.2,
       "totalReturn": -89
     }
   ],
@@ -32038,6 +32858,11 @@
       "date": "2026-11-27",
       "yield": 17,
       "totalReturn": -1
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 15.7,
+      "totalReturn": 0
     }
   ],
   "MSFW": [
@@ -32074,6 +32899,11 @@
     {
       "date": "2026-11-27",
       "yield": 19.9,
+      "totalReturn": -9
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 19.7,
       "totalReturn": -9
     }
   ],
@@ -32112,6 +32942,11 @@
       "date": "2026-11-27",
       "yield": 19.1,
       "totalReturn": 45
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 18.9,
+      "totalReturn": 42
     }
   ],
   "METW": [
@@ -32144,6 +32979,11 @@
       "date": "2026-11-27",
       "yield": 15,
       "totalReturn": -19
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 14.5,
+      "totalReturn": -18
     }
   ],
   "AVGW": [
@@ -32181,6 +33021,11 @@
       "date": "2026-11-27",
       "yield": 31,
       "totalReturn": -1
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 29.7,
+      "totalReturn": 7
     }
   ],
   "AMZW": [
@@ -32218,6 +33063,11 @@
       "date": "2026-11-27",
       "yield": 25.4,
       "totalReturn": 12
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 24.2,
+      "totalReturn": 15
     }
   ],
   "ARMW": [
@@ -32255,6 +33105,11 @@
       "date": "2026-11-27",
       "yield": 34.4,
       "totalReturn": -15
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 32,
+      "totalReturn": -10
     }
   ],
   "GLDW": [
@@ -32528,12 +33383,22 @@
       "date": "2026-11-29",
       "yield": 6.8,
       "totalReturn": 33
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 6.8,
+      "totalReturn": 35
     }
   ],
   "QQA": [
     {
       "date": "2026-11-29",
       "yield": 10.2,
+      "totalReturn": 32
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.8,
       "totalReturn": 32
     }
   ],
@@ -32542,6 +33407,11 @@
       "date": "2026-11-29",
       "yield": 20,
       "totalReturn": 25
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 20,
+      "totalReturn": 27
     }
   ],
   "QYLG": [
@@ -32549,12 +33419,22 @@
       "date": "2026-11-29",
       "yield": 10.8,
       "totalReturn": 102
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 10.8,
+      "totalReturn": 104
     }
   ],
   "NBOS": [
     {
       "date": "2026-11-29",
       "yield": 9.1,
+      "totalReturn": 36
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 8.6,
       "totalReturn": 36
     }
   ],
@@ -32563,6 +33443,11 @@
       "date": "2026-11-29",
       "yield": 7.3,
       "totalReturn": 44
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7.1,
+      "totalReturn": 42
     }
   ],
   "SPYD": [
@@ -32570,6 +33455,11 @@
       "date": "2026-11-29",
       "yield": 4.2,
       "totalReturn": 175
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 4.2,
+      "totalReturn": 172
     }
   ],
   "DJIA": [
@@ -32577,6 +33467,11 @@
       "date": "2026-11-29",
       "yield": 7.4,
       "totalReturn": 41
+    },
+    {
+      "date": "2026-11-30",
+      "yield": 7.4,
+      "totalReturn": 40
     }
   ]
 }
