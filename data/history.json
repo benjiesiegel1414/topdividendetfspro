@@ -2488,6 +2488,11 @@
       "date": "2026-11-30",
       "yield": 60.4,
       "totalReturn": -7
+    },
+    {
+      "date": "2026-12-02",
+      "yield": 60.8,
+      "totalReturn": -7
     }
   ],
   "MSTY": [
@@ -4746,6 +4751,11 @@
       "date": "2026-11-30",
       "yield": 40.7,
       "totalReturn": 27
+    },
+    {
+      "date": "2026-12-02",
+      "yield": 40.3,
+      "totalReturn": 27
     }
   ],
   "PYPY": [
@@ -6520,6 +6530,11 @@
       "date": "2026-11-30",
       "yield": 40.2,
       "totalReturn": -27
+    },
+    {
+      "date": "2026-12-02",
+      "yield": 40,
+      "totalReturn": -27
     }
   ],
   "CHPY": [
@@ -6771,6 +6786,11 @@
     {
       "date": "2026-11-30",
       "yield": 40.4,
+      "totalReturn": 110
+    },
+    {
+      "date": "2026-12-02",
+      "yield": 40.5,
       "totalReturn": 110
     }
   ],
@@ -7043,6 +7063,11 @@
     {
       "date": "2026-11-30",
       "yield": 33.5,
+      "totalReturn": 62
+    },
+    {
+      "date": "2026-12-02",
+      "yield": 32.9,
       "totalReturn": 62
     }
   ],
