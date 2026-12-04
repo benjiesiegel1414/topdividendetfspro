@@ -34358,5 +34358,12 @@
       "yield": 7.4,
       "totalReturn": 42
     }
+  ],
+  "MAGP": [
+    {
+      "date": "2026-12-04",
+      "yield": 0.8,
+      "totalReturn": -1
+    }
   ]
 }
