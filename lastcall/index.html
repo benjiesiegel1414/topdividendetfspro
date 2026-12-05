@@ -1488,7 +1488,7 @@
     <div class="pricing-container lc-card">
       <div class="lc-price"><span class="lc-now">$59</span><span class="lc-was">$97</span></div>
       <div class="lc-tags"><span>ONE PAYMENT</span><span>LIFETIME ACCESS</span><span>NO RENEWALS</span></div>
-      <div class="lc-spots"><div class="lc-row"><b data-lc-count>2 of 7 spots left</b><span data-lc-timer2>Ends when the last 2 spots are claimed</span></div><div class="lc-bar"><i data-lc-fill></i></div></div>
+      <div class="lc-spots"><div class="lc-row"><b data-lc-count>2 of 8 spots left</b><span data-lc-timer2>Ends when the last 2 spots are claimed</span></div><div class="lc-bar"><i data-lc-fill></i></div></div>
       <a href="https://buy.stripe.com/cNi00k2kd1i6c6jcx21Fe0r" target="_blank" rel="noopener" class="cta-btn lc-btn" data-lc-btn>👉 Claim My $59 Lifetime Spot</a>
       <span class="lc-sub">🔒 Secure Stripe checkout · Instant access · When the last 2 spots are gone, checkout shuts off</span>
       <div class="lc-math"><div><b>$155/yr</b><small>Monthly plan</small></div><div><b>$297</b><small>Next lifetime price</small></div><div class="win"><b>$59</b><small>One time. Forever.</small></div></div>
@@ -1837,7 +1837,7 @@
         <div class="pricing-container lc-card">
           <div class="lc-price"><span class="lc-now">$59</span><span class="lc-was">$97</span></div>
           <div class="lc-tags"><span>LAST CALL</span><span>2 SPOTS LEFT</span><span>THEN $297</span></div>
-          <div class="lc-spots"><div class="lc-row"><b data-lc-count>2 of 7 spots left</b><span data-lc-timer2>Ends when the last 2 spots are claimed</span></div><div class="lc-bar"><i data-lc-fill></i></div></div>
+          <div class="lc-spots"><div class="lc-row"><b data-lc-count>2 of 8 spots left</b><span data-lc-timer2>Ends when the last 2 spots are claimed</span></div><div class="lc-bar"><i data-lc-fill></i></div></div>
           <a href="https://buy.stripe.com/cNi00k2kd1i6c6jcx21Fe0r" target="_blank" rel="noopener" class="cta-btn lc-btn" data-lc-btn>👉 Yes, Lock In $59 Lifetime</a>
           <span class="lc-sub">🔒 Secure Stripe checkout · Instant access · No subscription</span>
         </div>
@@ -1890,9 +1890,9 @@
 <section class="cta-section">
     <div class="section-container">
         <h2>Last Call: Lifetime PRO for $59</h2>
-        <p>The first 5 spots sold out, so I added 2 more. Once they are gone, it is gone for good. Next lifetime price is $297.</p>
+        <p>Due to demand I added a few more spots. Only 2 are left, and once they are gone, it is gone for good. Next lifetime price is $297.</p>
         <a href="https://buy.stripe.com/cNi00k2kd1i6c6jcx21Fe0r" target="_blank" rel="noopener" class="cta-btn" data-lc-btn>Claim My $59 Spot →</a>
-        <span class="cta-sub" style="display:block;margin-top:8px" data-lc-count>2 of 7 spots left</span>
+        <span class="cta-sub" style="display:block;margin-top:8px" data-lc-count>2 of 8 spots left</span>
     </div>
 </section>
 
@@ -1969,16 +1969,16 @@
 #pricing .pricing-card:not(.lt-soldout):not(.lt-locked) { cursor: pointer; }
 </style>
 <script>
-// Last call: live spots from /data/lifetime.json (synced from Stripe every 15 min); ends only when all 7 spots sell out
+// Last call: live spots from /data/lifetime.json (synced from Stripe every 15 min); ends only when all 8 spots sell out
 (function(){
- function spots(t){var lim=t.limit||7,sold=t.sold||0,left=Math.max(0,lim-sold),out=left===0||t.active===false;
+ function spots(t){var lim=t.limit||8,sold=t.sold||0,left=Math.max(0,lim-sold),out=left===0||t.active===false;
   document.querySelectorAll('[data-lc-count]').forEach(function(e){e.textContent=out?"SOLD OUT":left+" of "+lim+" spots left";});
   document.querySelectorAll('[data-lc-left]').forEach(function(e){e.textContent=out?0:left;});
   document.querySelectorAll('[data-lc-fill]').forEach(function(e){e.style.width=Math.max(6,Math.round(100*sold/lim))+"%";});
   var p=document.querySelector('[data-lc-pill]');if(p)p.textContent=out?"THIS OFFER HAS ENDED":"⏰ LAST CALL · ONLY "+left+" SPOT"+(left===1?"":"S")+" LEFT";
   if(out){document.documentElement.classList.add('lc-soldout');document.querySelectorAll('[data-lc-btn]').forEach(function(a){a.href="https://buy.stripe.com/14AeVe5wp7Gu6LZ7cI1Fe08";a.textContent="Offer ended. Get lifetime at $97 →";});}
  }
-  spots({limit:7,sold:5,active:true});
+  spots({limit:8,sold:6,active:true});
  try{fetch('/data/lifetime.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){var t=(d.tiers||[]).filter(function(x){return x.id==="last59";})[0];if(t)spots(t);}).catch(function(){});}catch(e){}
 })();
 </script>
