@@ -45,6 +45,15 @@
    "active": true,
    "plink": "plink_1UhtEqJqR7lI8PK9LKDE9zsR",
    "link": "https://buy.stripe.com/cNi00k2kd1i6c6jcx21Fe0r"
+  },
+  {
+   "id": "last79",
+   "price": "79",
+   "limit": 3,
+   "sold": 0,
+   "active": true,
+   "plink": "plink_1Uk5daJqR7lI8PK9UdcAlS8U",
+   "link": "https://buy.stripe.com/6oU9AU1g91i6fiveFa1Fe0t"
   }
  ]
 }
