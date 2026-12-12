@@ -69,6 +69,28 @@
         }
         .watch.on { background: #FEF3C7; color: #92400E; }
 
+        a.badge-st { color: #fff; text-decoration: none; background: rgba(255,255,255,0.24); }
+        a.badge-st:hover { background: rgba(255,255,255,0.32); }
+        .st-panel { margin: 0 0 18px; scroll-margin-top: 90px; }
+        .st-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 26px; }
+        .st-chart { width: 100%; height: 170px; display: block; }
+        .st-ax { display: flex; font-size: 11px; color: var(--text-light); margin-top: 4px; }
+        .st-ax span { flex: 1; text-align: center; }
+        .st-leg { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--text-light); margin-top: 8px; }
+        .st-leg span { display: flex; align-items: center; gap: 6px; }
+        .st-leg .lb { width: 12px; height: 12px; border-radius: 3px; background: #9FD9C2; display: inline-block; }
+        .st-leg .ll { width: 14px; height: 3px; background: #0F766E; display: inline-block; }
+        .st-top { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+        .st-big { width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; font-size: 26px; font-weight: 900; flex: none; }
+        .st-hi { background: #DCF3E8; color: #0B6B48; } .st-mid { background: #FEF3C7; color: #92400E; } .st-lo { background: #FDE2E1; color: #9F1D1D; }
+        .st-pt { margin-bottom: 10px; }
+        .st-ph { display: flex; justify-content: space-between; font-size: 14px; }
+        .st-pb { height: 6px; background: #EEF2F6; border-radius: 3px; margin: 5px 0 4px; }
+        .st-pb i { display: block; height: 6px; border-radius: 3px; background: #0F8A5F; }
+        .st-pd { font-size: 12.5px; color: var(--text-light); }
+        .st-link { font-size: 13.5px; font-weight: 700; color: var(--primary); }
+        @media (max-width: 1000px) { .st-grid { grid-template-columns: 1fr; } }
+
         /* ===== Stat tiles ===== */
         .tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 22px 0; }
         .tile {
@@ -212,8 +234,9 @@
             fetch(CSV_URL + '&t=' + Date.now()).then(r => r.text()),
             getJSON('data/returns.json'),
             getJSON('data/growth.json'),
-            getJSON('data/history.json')
-        ]).then(([csv, returns, growth, history]) => render(csv, returns || {}, growth || {}, history || {}))
+            getJSON('data/history.json'),
+            getJSON('data/stability.json')
+        ]).then(([csv, returns, growth, history, stab]) => render(csv, returns || {}, growth || {}, history || {}, (stab && stab.funds) || {}))
           .catch(() => { document.getElementById('app').innerHTML = '<div class="loading">⚠️ Unable to load data. Please refresh the page.</div>'; });
 
         function parseRows(csv) {
@@ -224,7 +247,7 @@
                 }));
         }
 
-        function render(csv, returns, growth, history) {
+        function render(csv, returns, growth, history, STAB) {
             const rows = parseRows(csv);
             const f = rows.find(r => r.sym.toUpperCase() === ticker);
             const app = document.getElementById('app');
@@ -271,6 +294,7 @@
                     ${r.px != null ? `<div class="price"><div class="px">$${r.px.toFixed(2)}</div>${r.chg != null ? `<div class="chg ${r.chg >= 0 ? 'up' : 'down'}">${r.chg >= 0 ? '▲ +' : '▼ '}${r.chg.toFixed(1)}% today</div>` : ''}<div class="asof">Share price · ${pxLabel(r)}</div></div>` : ''}
                     <div class="badge"><div class="k">PRO Rating</div><div class="v">${esc(f.rating || '-')}</div></div>
                     <div class="badge"><div class="k">Tax Grade</div><div class="v">${esc(f.tax || '-')}</div></div>
+                    ${(STAB[f.sym] && STAB[f.sym].score) ? `<a class="badge badge-st" href="#stabPanel" title="Payout Stability Score: see the breakdown below"><div class="k">Stability</div><div class="v">${STAB[f.sym].score}/10</div></a>` : ''}
                     <button class="watch ${watched ? 'on' : ''}" id="watchBtn">${watched ? '★ Watching' : '☆ Watch'}</button>
                 </div>
             </div>
@@ -283,6 +307,8 @@
                 <div class="tile"><div class="k">Price Decay</div><div class="v ${decayYes ? 'neg' : 'pos'}">${decayYes ? 'YES' : 'NO'}</div><div class="s">${decayYes ? 'share price eroding' : 'no NAV erosion'}</div></div>
                 <div class="tile"><div class="k">Max Drawdown</div><div class="v ${r.mdd != null ? 'neg' : ''}">${r.mdd != null ? r.mdd.toFixed(1) + '%' : '-'}</div><div class="s">${years != null && years < 5 ? 'since inception' : 'last 5 years'}</div></div>
             </div>
+
+            ${stabilityPanel(f, STAB[f.sym])}
 
             <div class="grid2">
                 <div class="stack">
@@ -378,6 +404,47 @@
                 this.classList.toggle('on', on);
                 this.textContent = on ? '★ Watching' : '☆ Watch';
             });
+        }
+
+        // ==================== PAYOUT STABILITY SCORE (data/stability.json, method in scripts/stability.mjs and the FAQ) ====================
+        function stabilityPanel(f, st) {
+            if (!st) return '';
+            if (!st.score) return `<div class="panel st-panel" id="stabPanel"><h2>Payout Stability Score</h2><div class="sub">${esc(f.sym)} is too new to score: it needs at least 6 payouts and 6 months of trading. <a href="authorized2026-stability.html">See every fund's score</a>.</div></div>`;
+            const tone = st.score >= 8 ? 'hi' : st.score >= 5 ? 'mid' : 'lo';
+            const sgn = v => (v > 0 ? '+' : '') + v.toFixed(1) + '%';
+            const P = st.parts || [];
+            const parts = [
+                ['Payout consistency', P[0], 'Typical change from one period to the next: ' + st.vol.toFixed(1) + '% (raises count half as much as cuts).'],
+                ['Cut frequency', P[1], st.cuts ? 'The payout fell more than 10% in ' + st.cuts + '% of periods.' : 'No period with a payout drop of more than 10%.'],
+                ['Payout trend', P[2], 'Payout ' + (st.pay >= 0 ? 'up ' : 'down ') + Math.abs(st.pay).toFixed(1) + '% a year since launch.'],
+                ['Price trend', P[3], 'Share price ' + (st.px >= 0 ? 'up ' : 'down ') + Math.abs(st.px).toFixed(1) + '% a year since launch' + (st.p0 && st.p1 ? ' ($' + st.p0.toFixed(2) + ' to $' + st.p1.toFixed(2) + ', split-adjusted).' : '.')]
+            ];
+            // yearly payouts (bars) vs year-end share price (line); first and current year are partial
+            const Y = (st.yearly || []).filter(y => y[2] != null);
+            let chart = '';
+            if (Y.length >= 2) {
+                const W = 640, H = 170, n = Y.length, bw = W / n, maxP = Math.max(...Y.map(y => y[1])) || 1, maxX = Math.max(...Y.map(y => y[2])) * 1.08;
+                const bars = Y.map((y, i) => { const h = Math.max(1, y[1] / maxP * (H - 10)); return `<rect x="${(i * bw + bw * 0.18).toFixed(1)}" y="${(H - h).toFixed(1)}" width="${(bw * 0.64).toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="#9FD9C2"><title>${y[0]}: $${y[1].toFixed(3)} paid per share</title></rect>`; }).join('');
+                const pts = Y.map((y, i) => `${(i * bw + bw / 2).toFixed(1)},${(H - y[2] / maxX * (H - 4)).toFixed(1)}`).join(' ');
+                const step = Math.ceil(n / 12);
+                chart = `<svg class="st-chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(f.sym)} payouts per year and year-end share price since launch">${bars}<polyline points="${pts}" fill="none" stroke="#0F766E" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+                    <div class="st-ax">${Y.map((y, i) => `<span>${i % step === 0 || i === n - 1 ? "'" + String(y[0]).slice(2) : ''}</span>`).join('')}</div>
+                    <div class="st-leg"><span><i class="lb"></i>Paid per share each year (first and current year are partial)</span><span><i class="ll"></i>Share price at year end</span></div>`;
+            }
+            return `<div class="panel st-panel" id="stabPanel">
+                <div class="st-grid">
+                    <div>
+                        <h2>Payouts vs. share price since launch</h2>
+                        <div class="sub">Both rising together is what a 10 looks like. Payouts falling while the price slides is what a 1 looks like.</div>
+                        ${chart}
+                    </div>
+                    <div>
+                        <div class="st-top"><div class="st-big st-${tone}">${st.score}</div><div><h2 style="margin:0">Payout Stability Score</h2><div class="sub" style="margin:0">${st.score}/10 &middot; backtested over ${st.yrs.toFixed(1)} years</div></div></div>
+                        ${parts.map(p => `<div class="st-pt"><div class="st-ph"><b>${p[0]}</b><span>${p[1] != null ? p[1].toFixed(1) : '-'}</span></div><div class="st-pb"><i style="width:${Math.max(2, (p[1] || 0) * 10)}%"></i></div><div class="st-pd">${p[2]}</div></div>`).join('')}
+                        <a class="st-link" href="authorized2026-stability.html">See every fund's score</a> &middot; <a class="st-link" href="authorized2026-faq.html#stability">How it works</a>
+                    </div>
+                </div>
+            </div>`;
         }
 
         // Dividend history: last 2 years of payouts. data/div/<SYM>.json is written by scripts/fetch-returns.mjs
@@ -478,5 +545,6 @@
         }
     </script>
 <script src="pro-search.js" defer></script>
+<script src="pro-nav.js" defer></script>
 </body>
 </html>

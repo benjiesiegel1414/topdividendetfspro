@@ -8,11 +8,17 @@
     { t: "Yield & Return Trends", s: "Distribution raises, cuts and movers", u: "trends.html", k: "trends movers raise cut yield change" },
     { t: "ETFs beating $VOO", s: "Outperformed $VOO since inception", u: "authorized2026-outperformers.html", k: "top performing outperform voo s&p 500 beat best" },
     { t: "No Price Decay", s: "Share price at or above where it launched", u: "authorized2026-list.html?l=nodecay", k: "no price decay nav erosion" },
+    { t: "Top Graded ETFs", s: "Every fund rated A+ or A", u: "authorized2026-list.html?l=top", k: "top graded best rated a+ grade rating" },
+    { t: "Stability Score", s: "Every fund scored 1 to 10 on payout stability", u: "authorized2026-stability.html", k: "stability stable steady payout score consistent cuts" },
+    { t: "Most Stable Payouts", s: "Stability score 8 or higher", u: "authorized2026-list.html?l=stable", k: "most stable payouts steady" },
+    { t: "Upcoming Income ETFs", s: "Income ETFs filed with the SEC, not trading yet", u: "authorized2026-upcoming.html", k: "upcoming new filings sec launch coming soon filed" },
+    { t: "Weekly Payers", s: "Funds that pay every week", u: "authorized2026-list.html?l=weekly", k: "weekly payers pay every week" },
     { t: "Tax Grade A", s: "Most tax friendly ETFs", u: "authorized2026-list.html?l=taxa", k: "tax grade a friendly efficient" },
     { t: "$1B+ AUM", s: "The biggest funds by assets", u: "authorized2026-list.html?l=aum1b", k: "aum billion biggest largest assets size" },
     { t: "Frequently Asked Questions", s: "How the data works", u: "authorized2026-faq.html", k: "faq help questions" },
     { t: "FAQ: Price Decay", s: "How we measure it", u: "authorized2026-faq.html#columns", k: "price decay measure" },
     { t: "FAQ: Ratings", s: "How the A+ to F rating works", u: "authorized2026-faq.html#ratings", k: "rating grade methodology a+" },
+    { t: "FAQ: Stability Score", s: "How the stability score is calculated", u: "authorized2026-faq.html#stability", k: "stability methodology how calculated" },
     { t: "FAQ: Tax Grade", s: "What the tax grade means", u: "authorized2026-faq.html#columns", k: "tax grade" },
     { t: "FAQ: Where the data comes from", s: "Sources and update schedule", u: "authorized2026-faq.html#data", k: "data source update accurate" }
   ];

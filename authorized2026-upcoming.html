@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Upcoming Income ETFs | Top Dividend ETFs PRO Terminal</title>
+<link rel="icon" href="favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f8fafc;--panel:#ffffff;--panel2:#f1f5f9;--line:#e2e8f0;--line2:#cbd5e1;--text:#0f172a;--muted:#475569;--dim:#64748b;--green:#0f9f6e;--mint:#14b8a6;--blue:#06b6d4;--red:#dc2626;--teal:#0f766e}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--ink);color:var(--text);font-family:'Inter Tight',system-ui,-apple-system,Segoe UI,Arial,sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:16px}
+.brand span{color:var(--green)}
+.back{color:var(--muted);text-decoration:none;font-size:14px;border:1px solid var(--line2);border-radius:99px;padding:8px 14px;white-space:nowrap}
+.back:hover{color:var(--text);border-color:var(--green)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#fff;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% -20%,rgba(20,184,166,.16),transparent 65%),radial-gradient(600px 320px at 100% 110%,rgba(6,182,212,.08),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(16,185,129,.07),transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%);pointer-events:none}
+.hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:54px 20px 44px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line2);border-radius:99px;background:rgba(255,255,255,.9);font-size:13px;color:var(--dim);box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,190,150,.55)}70%{box-shadow:0 0 0 9px rgba(78,190,150,0)}100%{box-shadow:0 0 0 0 rgba(78,190,150,0)}}
+h1{margin:20px 0 14px;font-size:clamp(36px,6vw,68px);line-height:1.02;font-weight:500;letter-spacing:-.045em}
+.acc{background:linear-gradient(90deg,var(--teal),var(--mint) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:680px;margin:0 auto;color:var(--muted);font-size:18px;line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:32px auto 0;max-width:780px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.stat{background:#fff;padding:18px 20px}
+.num{display:block;font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.lbl{font-size:13px;color:var(--dim)}
+.wrap{max-width:1180px;margin:0 auto;padding:30px 20px 70px}
+.note{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.card{box-shadow:0 1px 3px rgba(15,23,42,.05);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h2{margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.card.warn{border-color:#fcd34d;background:#fffbeb}
+.card.warn h2{color:#92400e}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line2);background:var(--panel);color:var(--muted);border-radius:99px;padding:9px 15px;font:500 14px 'Inter Tight',sans-serif;cursor:pointer;min-height:40px}
+.chip:hover{color:var(--text)}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.count{color:var(--dim);font-size:14px}
+.tbl{border:1px solid var(--line);border-radius:16px;overflow-x:auto;background:var(--panel);box-shadow:0 1px 3px rgba(15,23,42,.05)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:12px;font-weight:500;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;padding:13px 10px;border-bottom:1px solid var(--line);background:#f8fafc;cursor:pointer;white-space:nowrap;user-select:none}
+th.r,td.r{text-align:right}
+th:hover{color:var(--text)}
+th .ar{opacity:.5;margin-left:4px}
+td{padding:13px 10px;border-bottom:1px solid #eef2f6;font-size:15px;vertical-align:middle;white-space:nowrap}
+tbody tr{cursor:pointer;transition:background .15s}
+tbody tr:hover{background:var(--panel2)}
+tbody tr:last-child td{border-bottom:none}
+.rk{color:var(--dim);width:44px}
+.sym{font-weight:600;letter-spacing:-.01em;font-size:16px}
+.nm{color:var(--muted);font-size:13px;margin-top:2px;max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.etf{color:var(--text);font-weight:600}
+.voo{color:var(--muted)}
+.edge{display:inline-block;white-space:nowrap;padding:4px 10px;border-radius:99px;background:#ecfdf5;color:var(--green);font-weight:600;font-size:14px}
+.edgebar{display:block;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--green),var(--mint));margin-top:6px;margin-left:auto}
+.dec-no{color:var(--green);font-weight:600}
+.dec-yes{color:var(--red);font-weight:600}
+.yrs{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;font-size:11px;color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:99px;padding:1px 7px;vertical-align:middle}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+.foot{margin-top:24px;color:var(--dim);font-size:13px;line-height:1.6}
+@media (max-width:860px){
+  .note{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat{padding:14px}
+  .hero-in{padding:38px 18px 32px}
+  .wrap{padding:22px 16px 60px}
+  .sub{font-size:16px}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{padding:14px 16px;border-bottom:1px solid #eef2f6;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
+  td{padding:0;border:none;font-size:14px;white-space:normal}
+  td.rk{display:none}
+  td.c-sym{grid-column:1/2}
+  td.c-edge{grid-column:2/3;grid-row:1/2;text-align:right}
+  td.c-etf,td.c-voo,td.c-since,td.c-yld,td.c-dec{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+  td.c-etf::before,td.c-voo::before,td.c-since::before,td.c-yld::before,td.c-dec::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}
+  .edgebar{display:none}
+  .nm{max-width:60vw}
+}
+@media (max-width:420px){.stat{padding:12px}.num{font-size:24px}.lbl{font-size:12px}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
+.tab{border:1px solid var(--line2);background:#fff;color:var(--muted);text-decoration:none;border-radius:99px;padding:9px 16px;font-size:14.5px;font-weight:500}
+.tab:hover{color:var(--text);border-color:var(--mint)}
+.tab.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.rt{display:inline-block;min-width:34px;text-align:center;font-weight:700;font-size:13.5px;border-radius:8px;padding:3px 8px}
+.rt-a{background:#ecfdf5;color:#047857}.rt-b{background:#ecfeff;color:#0e7490}.rt-c{background:#fffbeb;color:#b45309}.rt-d{background:#fff7ed;color:#c2410c}.rt-f{background:#fef2f2;color:#b91c1c}
+.pos{color:#047857;font-weight:600}.neg{color:#b91c1c;font-weight:600}
+.note1{max-width:760px;margin:0 auto 22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:var(--muted);font-size:14.5px;line-height:1.6;text-align:center}
+@media (max-width:860px){td.c-rt,td.c-tax,td.c-aum,td.c-tr,td.c-1y,td.c-st{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+td.c-rt::before,td.c-tax::before,td.c-aum::before,td.c-tr::before,td.c-1y::before,td.c-st::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}}
+.stab{display:inline-block;min-width:44px;text-align:center;font-weight:700;font-size:13px;border-radius:999px;padding:3px 8px;white-space:nowrap}
+.stab-hi{background:#dcf3e8;color:#0b6b48}.stab-mid{background:#fef3c7;color:#92400e}.stab-lo{background:#fde2e1;color:#9f1d1d}
+
+.grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;margin-bottom:24px}
+.dist{display:flex;align-items:flex-end;gap:6px;height:150px;margin-top:12px}
+.dist div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%}
+.dist b{width:100%;border-radius:5px 5px 0 0;display:block}
+.dist span{font-size:11.5px;color:var(--dim)}.dist em{font-style:normal;font-size:12.5px;font-weight:700}
+.parts{display:flex;flex-direction:column;gap:11px;margin-top:10px}
+.pt-h{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600}.pt-h span{color:var(--teal)}
+.pt-bar{height:6px;background:#eef2f6;border-radius:3px;margin:5px 0 5px}.pt-bar i{display:block;height:6px;border-radius:3px;background:var(--teal)}
+.pt-d{font-size:13.5px;color:var(--muted);line-height:1.5}
+.srch{flex:1 1 260px;max-width:360px;height:40px;border-radius:99px;border:1px solid var(--line2);padding:0 16px;font:400 15px 'Inter Tight',sans-serif;outline:none}
+.srch:focus{border-color:var(--mint);box-shadow:0 0 0 3px rgba(20,184,166,.2)}
+.stab{display:inline-block;min-width:48px;text-align:center;font-weight:700;font-size:13.5px;border-radius:999px;padding:4px 9px}
+.stab-hi{background:#dcf3e8;color:#0b6b48}.stab-mid{background:#fef3c7;color:#92400e}.stab-lo{background:#fde2e1;color:#9f1d1d}
+.stats4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:880px}
+@media (max-width:860px){.grid2{grid-template-columns:1fr}.stats4{grid-template-columns:repeat(2,minmax(0,1fr))}
+td.c-sc{grid-column:2/3;grid-row:1/2;text-align:right}
+td.c-pay,td.c-px,td.c-cut,td.c-hist,td.c-fq,td.c-rt2{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+td.c-pay::before,td.c-px::before,td.c-cut::before,td.c-hist::before,td.c-fq::before,td.c-rt2::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}}
+
+.grp{margin-bottom:22px}
+.grp-h{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 10px}
+.st{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:7px;padding:5px 10px}
+.st-eff{background:#dcf3e8;color:#0b6b48}.st-due{background:#fef3c7;color:#92400e}.st-new{background:#e0ecff;color:#1d4ed8}.st-old{background:#f1f5f9;color:#475569}
+.grp-n{font-size:14px;color:var(--dim)}
+.uf{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.ur{display:grid;grid-template-columns:minmax(0,1fr) 170px auto;gap:14px;align-items:center;padding:13px 18px;border-top:1px solid #eef2f6;text-decoration:none;color:var(--text)}
+.ur:first-child{border-top:0}
+.ur:hover{background:var(--panel2)}
+.ur b{font-weight:600;font-size:15.5px;letter-spacing:-.01em}
+.ur small{display:block;color:var(--dim);font-size:13px;margin-top:2px}
+.ud small{margin:0}.ud b{font-size:14.5px}
+.ugo{font-size:13px;font-weight:600;color:var(--teal);border:1px solid var(--line2);border-radius:8px;padding:6px 11px;white-space:nowrap}
+.more{display:block;width:100%;border:0;border-top:1px solid #eef2f6;background:#f8fafc;color:var(--teal);font:600 14px 'Inter Tight',sans-serif;padding:12px;cursor:pointer}
+.more:hover{background:#f1f5f9}
+@media (max-width:700px){.ur{grid-template-columns:1fr auto}.ud{grid-column:1/2}.ugo{grid-row:1/3;grid-column:2/3}}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <a class="brand" href="authorized2026.html">Top Dividend ETFs <span>PRO</span></a>
+  <a class="back" href="authorized2026.html">&larr; Back to the terminal</a>
+</div></div>
+
+<section class="hero"><div class="hero-in">
+  <div class="pill"><span class="dot"></span>New in PRO <span style="color:#cbd5e1">/</span> <span>From SEC filings, updated daily</span></div>
+  <h1>Upcoming <span class="acc">Income ETFs.</span></h1>
+  <p class="sub">Every income-focused ETF filed with the SEC that isn't trading yet: covered call, premium income, dividend, autocallable, target income and income bond funds. See what's coming before it launches.</p>
+  <div class="stats stats4">
+    <div class="stat"><span class="num" id="nAll">&mdash;</span><span class="lbl">Income ETFs filed, not trading yet</span></div>
+    <div class="stat"><span class="num" id="nEff" style="color:#0b6b48">&mdash;</span><span class="lbl">Effective, launching soon</span></div>
+    <div class="stat"><span class="num" id="nDue" style="color:#92400e">&mdash;</span><span class="lbl">Could launch in 30 days</span></div>
+    <div class="stat"><span class="num" id="nTop">&mdash;</span><span class="lbl" id="lTop">Busiest filer</span></div>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <div class="bar">
+    <div class="chips" id="chips">
+      <button class="chip on" data-f="">All income</button><button class="chip" data-f="opt">Option income</button><button class="chip" data-f="div">Dividend</button><button class="chip" data-f="single">Single-stock income</button><button class="chip" data-f="auto">Autocallable</button><button class="chip" data-f="bond">Income bonds</button>
+    </div>
+    <input class="srch" id="q" type="search" placeholder="Search issuer, stock or strategy" aria-label="Search filings">
+  </div>
+  <div id="groups"><div class="uf"><div class="empty">Loading the latest filings&hellip;</div></div></div>
+  <p class="foot">Filings come from SEC EDGAR and are shared with the upcoming ETF tracker on EverythingETFs.com, where each fund's page links to its SEC filing. "Earliest launch" is the earliest date the filing allows, not a promised date: many funds launch later, and some never launch. Informational only, not financial advice.</p>
+</main>
+
+<script>
+const SRC = 'https://everythingetfs.com/data/upcoming-search.json';
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const INC = /income|yield|dividend|premium|covered call|buy-?write|distribution|autocallable|target income|0dte|weekly pay|yieldmax|option strategy/i;
+const GROUPS = [
+  ['Effective, launching soon', 'st-eff', 'Cleared by the SEC, waiting on a launch date'],
+  ['Due in 30 days', 'st-due', 'Earliest launch date is within 30 days'],
+  ['Filed', 'st-new', 'Filed recently, review period still running'],
+  ['Past due date', 'st-old', 'Earliest launch date has passed but the fund has not launched yet']
+];
+let ALL = [], filt = '', q = '', open = {};
+function typeOf(f) {
+  const n = f[0], tok = String(f[9] || '').split(' ')[0];
+  if (/autocallable/i.test(n)) return 'auto';
+  if (/^[A-Z]{1,5}$/.test(tok) && (' ' + n + ' ').includes(' ' + tok + ' ')) return 'single';
+  if (f[2] === 'Bonds & credit') return 'bond';
+  if (f[2] === 'Dividend' || /dividend/i.test(n)) return 'div';
+  return 'opt';
+}
+fetch(SRC + '?t=' + Math.floor(Date.now() / 36e5)).then(r => r.json()).then(d => {
+  ALL = d.filter(f => GROUPS.some(g => g[0] === f[3]) && (f[2] === 'Option income' || f[2] === 'Dividend' || INC.test(f[0])))
+    .map(f => ({ f, t: typeOf(f), h: (f[0] + ' ' + f[1] + ' ' + f[2] + ' ' + f[9]).toLowerCase() }));
+  const live = ALL.filter(x => x.f[3] !== 'Past due date');
+  document.getElementById('nAll').textContent = live.length;
+  document.getElementById('nEff').textContent = ALL.filter(x => x.f[3] === GROUPS[0][0]).length;
+  document.getElementById('nDue').textContent = ALL.filter(x => x.f[3] === GROUPS[1][0]).length;
+  const by = {}; live.forEach(x => by[x.f[1]] = (by[x.f[1]] || 0) + 1);
+  const top = Object.entries(by).sort((a, b) => b[1] - a[1])[0];
+  if (top) { document.getElementById('nTop').textContent = top[1]; document.getElementById('lTop').textContent = 'From ' + top[0] + ', the busiest filer'; }
+  render();
+}).catch(() => { document.getElementById('groups').innerHTML = '<div class="uf"><div class="empty">Unable to load the filings right now. Please refresh the page.</div></div>'; });
+
+function render() {
+  const rows = ALL.filter(x => (!filt || x.t === filt) && (!q || x.h.includes(q)));
+  const out = GROUPS.map(([st, cls, sub]) => {
+    const g = rows.filter(x => x.f[3] === st); if (!g.length) return '';
+    const show = open[st] ? g : g.slice(0, 15);
+    return `<section class="grp"><div class="grp-h"><span class="st ${cls}">${esc(st)}</span><span class="grp-n">${g.length} fund${g.length === 1 ? '' : 's'} &middot; ${esc(sub)}</span></div><div class="uf">` +
+      show.map(({ f }) => `<a class="ur" href="https://everythingetfs.com/upcoming-etfs/${encodeURIComponent(f[7])}" target="_blank" rel="noopener"><div><b>${esc(f[0])}</b><small>${esc(f[1])} &middot; ${esc(f[2])} &middot; filed ${esc(f[8])}</small></div><div class="ud"><small>${esc(f[5])}</small><b>${esc(f[6])}</b></div><span class="ugo">Filing details &#8599;</span></a>`).join('') +
+      (g.length > show.length ? `<button class="more" data-g="${esc(st)}">Show all ${g.length}</button>` : '') + '</div></section>';
+  }).join('');
+  document.getElementById('groups').innerHTML = out || '<div class="uf"><div class="empty">No upcoming income ETFs match.</div></div>';
+}
+document.getElementById('groups').addEventListener('click', e => { const b = e.target.closest('.more'); if (b) { open[b.dataset.g] = true; render(); } });
+document.querySelectorAll('#chips .chip').forEach(b => b.addEventListener('click', () => { filt = b.dataset.f; document.querySelectorAll('#chips .chip').forEach(x => x.classList.toggle('on', x === b)); render(); }));
+document.getElementById('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
+</script>
+<script src="pro-search.js" defer></script>
+<script src="pro-nav.js" defer></script>
+</body>
+</html>

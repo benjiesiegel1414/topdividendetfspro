@@ -197,5 +197,6 @@ document.getElementById('chips').addEventListener('click', e => { const b = e.ta
 document.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => { const k = th.dataset.k; if (sortK === k) sortDir *= -1; else { sortK = k; sortDir = (k === 'sym' || k === 'dec') ? 1 : -1; } render(); }));
 </script>
 <script src="pro-search.js" defer></script>
+<script src="pro-nav.js" defer></script>
 </body>
 </html>

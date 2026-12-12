@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Payout Stability Score | Top Dividend ETFs PRO Terminal</title>
+<link rel="icon" href="favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f8fafc;--panel:#ffffff;--panel2:#f1f5f9;--line:#e2e8f0;--line2:#cbd5e1;--text:#0f172a;--muted:#475569;--dim:#64748b;--green:#0f9f6e;--mint:#14b8a6;--blue:#06b6d4;--red:#dc2626;--teal:#0f766e}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--ink);color:var(--text);font-family:'Inter Tight',system-ui,-apple-system,Segoe UI,Arial,sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:16px}
+.brand span{color:var(--green)}
+.back{color:var(--muted);text-decoration:none;font-size:14px;border:1px solid var(--line2);border-radius:99px;padding:8px 14px;white-space:nowrap}
+.back:hover{color:var(--text);border-color:var(--green)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#fff;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% -20%,rgba(20,184,166,.16),transparent 65%),radial-gradient(600px 320px at 100% 110%,rgba(6,182,212,.08),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(16,185,129,.07),transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%);pointer-events:none}
+.hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:54px 20px 44px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line2);border-radius:99px;background:rgba(255,255,255,.9);font-size:13px;color:var(--dim);box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,190,150,.55)}70%{box-shadow:0 0 0 9px rgba(78,190,150,0)}100%{box-shadow:0 0 0 0 rgba(78,190,150,0)}}
+h1{margin:20px 0 14px;font-size:clamp(36px,6vw,68px);line-height:1.02;font-weight:500;letter-spacing:-.045em}
+.acc{background:linear-gradient(90deg,var(--teal),var(--mint) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:680px;margin:0 auto;color:var(--muted);font-size:18px;line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:32px auto 0;max-width:780px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.stat{background:#fff;padding:18px 20px}
+.num{display:block;font-size:clamp(26px,3.2vw,36px);font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.lbl{font-size:13px;color:var(--dim)}
+.wrap{max-width:1180px;margin:0 auto;padding:30px 20px 70px}
+.note{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.card{box-shadow:0 1px 3px rgba(15,23,42,.05);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h2{margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.card.warn{border-color:#fcd34d;background:#fffbeb}
+.card.warn h2{color:#92400e}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line2);background:var(--panel);color:var(--muted);border-radius:99px;padding:9px 15px;font:500 14px 'Inter Tight',sans-serif;cursor:pointer;min-height:40px}
+.chip:hover{color:var(--text)}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.count{color:var(--dim);font-size:14px}
+.tbl{border:1px solid var(--line);border-radius:16px;overflow-x:auto;background:var(--panel);box-shadow:0 1px 3px rgba(15,23,42,.05)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:12px;font-weight:500;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;padding:13px 10px;border-bottom:1px solid var(--line);background:#f8fafc;cursor:pointer;white-space:nowrap;user-select:none}
+th.r,td.r{text-align:right}
+th:hover{color:var(--text)}
+th .ar{opacity:.5;margin-left:4px}
+td{padding:13px 10px;border-bottom:1px solid #eef2f6;font-size:15px;vertical-align:middle;white-space:nowrap}
+tbody tr{cursor:pointer;transition:background .15s}
+tbody tr:hover{background:var(--panel2)}
+tbody tr:last-child td{border-bottom:none}
+.rk{color:var(--dim);width:44px}
+.sym{font-weight:600;letter-spacing:-.01em;font-size:16px}
+.nm{color:var(--muted);font-size:13px;margin-top:2px;max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.etf{color:var(--text);font-weight:600}
+.voo{color:var(--muted)}
+.edge{display:inline-block;white-space:nowrap;padding:4px 10px;border-radius:99px;background:#ecfdf5;color:var(--green);font-weight:600;font-size:14px}
+.edgebar{display:block;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--green),var(--mint));margin-top:6px;margin-left:auto}
+.dec-no{color:var(--green);font-weight:600}
+.dec-yes{color:var(--red);font-weight:600}
+.yrs{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;font-size:11px;color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:99px;padding:1px 7px;vertical-align:middle}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+.foot{margin-top:24px;color:var(--dim);font-size:13px;line-height:1.6}
+@media (max-width:860px){
+  .note{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat{padding:14px}
+  .hero-in{padding:38px 18px 32px}
+  .wrap{padding:22px 16px 60px}
+  .sub{font-size:16px}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{padding:14px 16px;border-bottom:1px solid #eef2f6;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
+  td{padding:0;border:none;font-size:14px;white-space:normal}
+  td.rk{display:none}
+  td.c-sym{grid-column:1/2}
+  td.c-edge{grid-column:2/3;grid-row:1/2;text-align:right}
+  td.c-etf,td.c-voo,td.c-since,td.c-yld,td.c-dec{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+  td.c-etf::before,td.c-voo::before,td.c-since::before,td.c-yld::before,td.c-dec::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}
+  .edgebar{display:none}
+  .nm{max-width:60vw}
+}
+@media (max-width:420px){.stat{padding:12px}.num{font-size:24px}.lbl{font-size:12px}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
+.tab{border:1px solid var(--line2);background:#fff;color:var(--muted);text-decoration:none;border-radius:99px;padding:9px 16px;font-size:14.5px;font-weight:500}
+.tab:hover{color:var(--text);border-color:var(--mint)}
+.tab.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.rt{display:inline-block;min-width:34px;text-align:center;font-weight:700;font-size:13.5px;border-radius:8px;padding:3px 8px}
+.rt-a{background:#ecfdf5;color:#047857}.rt-b{background:#ecfeff;color:#0e7490}.rt-c{background:#fffbeb;color:#b45309}.rt-d{background:#fff7ed;color:#c2410c}.rt-f{background:#fef2f2;color:#b91c1c}
+.pos{color:#047857;font-weight:600}.neg{color:#b91c1c;font-weight:600}
+.note1{max-width:760px;margin:0 auto 22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:var(--muted);font-size:14.5px;line-height:1.6;text-align:center}
+@media (max-width:860px){td.c-rt,td.c-tax,td.c-aum,td.c-tr,td.c-1y,td.c-st{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+td.c-rt::before,td.c-tax::before,td.c-aum::before,td.c-tr::before,td.c-1y::before,td.c-st::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}}
+.stab{display:inline-block;min-width:44px;text-align:center;font-weight:700;font-size:13px;border-radius:999px;padding:3px 8px;white-space:nowrap}
+.stab-hi{background:#dcf3e8;color:#0b6b48}.stab-mid{background:#fef3c7;color:#92400e}.stab-lo{background:#fde2e1;color:#9f1d1d}
+
+.grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;margin-bottom:24px}
+.dist{display:flex;align-items:flex-end;gap:6px;height:150px;margin-top:12px}
+.dist div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%}
+.dist b{width:100%;border-radius:5px 5px 0 0;display:block}
+.dist span{font-size:11.5px;color:var(--dim)}.dist em{font-style:normal;font-size:12.5px;font-weight:700}
+.parts{display:flex;flex-direction:column;gap:11px;margin-top:10px}
+.pt-h{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600}.pt-h span{color:var(--teal)}
+.pt-bar{height:6px;background:#eef2f6;border-radius:3px;margin:5px 0 5px}.pt-bar i{display:block;height:6px;border-radius:3px;background:var(--teal)}
+.pt-d{font-size:13.5px;color:var(--muted);line-height:1.5}
+.srch{flex:1 1 260px;max-width:360px;height:40px;border-radius:99px;border:1px solid var(--line2);padding:0 16px;font:400 15px 'Inter Tight',sans-serif;outline:none}
+.srch:focus{border-color:var(--mint);box-shadow:0 0 0 3px rgba(20,184,166,.2)}
+.stab{display:inline-block;min-width:48px;text-align:center;font-weight:700;font-size:13.5px;border-radius:999px;padding:4px 9px}
+.stab-hi{background:#dcf3e8;color:#0b6b48}.stab-mid{background:#fef3c7;color:#92400e}.stab-lo{background:#fde2e1;color:#9f1d1d}
+.stats4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:880px}
+@media (max-width:860px){.grid2{grid-template-columns:1fr}.stats4{grid-template-columns:repeat(2,minmax(0,1fr))}
+td.c-sc{grid-column:2/3;grid-row:1/2;text-align:right}
+td.c-pay,td.c-px,td.c-cut,td.c-hist,td.c-fq,td.c-rt2{grid-column:1/3;display:flex;justify-content:space-between;text-align:right}
+td.c-pay::before,td.c-px::before,td.c-cut::before,td.c-hist::before,td.c-fq::before,td.c-rt2::before{content:attr(data-l);color:var(--dim);text-align:left;font-weight:400}}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <a class="brand" href="authorized2026.html">Top Dividend ETFs <span>PRO</span></a>
+  <a class="back" href="authorized2026.html">&larr; Back to the terminal</a>
+</div></div>
+
+<section class="hero"><div class="hero-in">
+  <div class="pill"><span class="dot"></span>New in PRO <span style="color:#cbd5e1">/</span> <span id="asOf">Backtested since inception</span></div>
+  <h1>Payout <span class="acc">Stability Score.</span></h1>
+  <p class="sub">How steady has each fund been for the people who own it? We backtest every payout and the share price since each ETF launched and boil it down to one number: 10 is the most stable, 1 the least.</p>
+  <div class="stats stats4">
+    <div class="stat"><span class="num" id="sN">&mdash;</span><span class="lbl">Funds scored</span></div>
+    <div class="stat"><span class="num" id="sHi" style="color:#0b6b48">&mdash;</span><span class="lbl">Score 8 to 10</span></div>
+    <div class="stat"><span class="num" id="sMid" style="color:#92400e">&mdash;</span><span class="lbl">Score 5 to 7</span></div>
+    <div class="stat"><span class="num" id="sLo" style="color:#9f1d1d">&mdash;</span><span class="lbl">Score 1 to 4</span></div>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <div class="grid2">
+    <div class="card">
+      <h2>How the score is built</h2>
+      <div class="parts">
+        <div><div class="pt-h">Payout consistency <span>30%</span></div><div class="pt-bar"><i style="width:30%"></i></div><div class="pt-d">How much the payout moves from one period to the next (quarter to quarter for weekly and monthly payers, year to year for quarterly payers). Raises count half as much as cuts.</div></div>
+        <div><div class="pt-h">Payout trend <span>25%</span></div><div class="pt-bar"><i style="width:25%"></i></div><div class="pt-d">Yearly growth of the payout from the first year after launch to the latest year.</div></div>
+        <div><div class="pt-h">Price trend <span>25%</span></div><div class="pt-bar"><i style="width:25%"></i></div><div class="pt-d">Yearly change in the share price since inception. This is where price decay shows up.</div></div>
+        <div><div class="pt-h">Cut frequency <span>20%</span></div><div class="pt-bar"><i style="width:20%"></i></div><div class="pt-d">How often the payout dropped more than 10% from one period to the next.</div></div>
+      </div>
+      <p style="margin-top:14px">Each part is scored 0 to 10 and weighted into one number from 1 to 10. Funds with under 3 years of history are pulled toward the middle, so a short run can't earn a top score. <a href="authorized2026-faq.html#stability" style="color:var(--teal);font-weight:600">Read the full method in the FAQ</a>.</p>
+    </div>
+    <div class="card">
+      <h2>Where the funds land</h2>
+      <p id="distNote">Number of funds at each score.</p>
+      <div class="dist" id="dist" role="img" aria-label="Number of funds at each Stability Score from 1 to 10"></div>
+      <p style="margin-top:14px"><b style="color:#0b6b48">8 to 10:</b> payouts held or grew and the share price held up. <b style="color:#92400e">5 to 7:</b> some swings or a slow fade. <b style="color:#9f1d1d">1 to 4:</b> payouts and price have both been sliding. A low score is not a sell signal; it shows what owning the fund has felt like.</p>
+    </div>
+  </div>
+
+  <div class="bar">
+    <div class="chips" id="chips">
+      <button class="chip on" data-f="">All</button><button class="chip" data-f="weekly">Weekly</button><button class="chip" data-f="monthly">Monthly</button><button class="chip" data-f="quarterly">Quarterly</button><button class="chip" data-f="hi">Score 8+</button>
+    </div>
+    <input class="srch" id="q" type="search" placeholder="Search ticker or name" aria-label="Search funds">
+  </div>
+  <div class="bar" style="margin-top:-4px"><div class="count" id="count"></div><div class="count">Click any fund to open its scorecard</div></div>
+  <div class="tbl">
+    <table>
+      <thead><tr>
+        <th class="rk">#</th>
+        <th data-k="sym">ETF <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="sc">Score <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="pay" title="Yearly change in the payout since launch">Payout / yr <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="px" title="Yearly change in the share price since launch">Price / yr <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="cut" title="Share of periods where the payout fell more than 10%">Cuts <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="yrs">History <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="fq">Pays <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="rt">Rating <span class="ar">&#8597;</span></th>
+      </tr></thead>
+      <tbody id="body"><tr><td colspan="9" class="empty">Loading live data&hellip;</td></tr></tbody>
+    </table>
+  </div>
+  <p class="foot">Scores are recalculated every trading day from each fund's full price and payout history (share prices are split-adjusted; payouts are per share as paid). Funds with fewer than 6 payouts or under 6 months of trading are listed as New and not scored yet. This page is for informational and educational purposes only and is not financial, investment or tax advice.</p>
+</main>
+
+<script>
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTxCiod-Cwry7E6k9Un9dgrM_ANymC36_IO_wLyNj-YDo2KI7mp_1ZzyNBnBGZOxT48QPM8TCwtsmA4/pub?gid=0&single=true&output=csv";
+const R = ['A+','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F'];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = v => v == null ? '-' : (v > 0 ? '+' : '') + v.toFixed(1) + '%';
+let ALL = [], sortK = 'sc', sortDir = -1, filt = '', q = '';
+Promise.all([
+  fetch(CSV_URL + '&t=' + Date.now()).then(r => r.text()),
+  fetch('data/stability.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null)
+]).then(([csv, stab]) => {
+  const ST = (stab && stab.funds) || {};
+  if (stab && stab.asOf) { const d = new Date(stab.asOf + 'T12:00:00'); if (!isNaN(d)) document.getElementById('asOf').textContent = 'Updated ' + d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+  ALL = csv.trim().split('\n').slice(1).map(l => l.split(',').map(x => x.trim().replace(/^"|"$/g, ''))).filter(c => c.length >= 12 && c[0]).map(c => {
+    const s = ST[c[0]] || {};
+    return { sym: c[0], name: c[1], fq: (c[10] || '').toLowerCase(), rt: (c[11] || '').toUpperCase(), sc: s.score || null, raw: s.raw || 0, pay: s.pay, px: s.px, cut: s.cuts, yrs: s.yrs };
+  });
+  const scored = ALL.filter(x => x.sc);
+  const set = (id, v) => document.getElementById(id).textContent = v;
+  set('sN', scored.length); set('sHi', scored.filter(x => x.sc >= 8).length); set('sMid', scored.filter(x => x.sc >= 5 && x.sc < 8).length); set('sLo', scored.filter(x => x.sc < 5).length);
+  const cnt = [1,2,3,4,5,6,7,8,9,10].map(k => scored.filter(x => x.sc === k).length), mx = Math.max(1, ...cnt);
+  document.getElementById('dist').innerHTML = cnt.map((n, i) => `<div><span>${n}</span><b style="height:${Math.max(3, Math.round(n / mx * 112))}px;background:${i >= 7 ? '#0f8a5f' : i >= 4 ? '#d9a520' : '#d2564a'}"></b><em>${i + 1}</em></div>`).join('');
+  const nNew = ALL.length - scored.length;
+  document.getElementById('distNote').textContent = 'Number of funds at each score.' + (nNew ? ' ' + nNew + ' more ' + (nNew === 1 ? 'is' : 'are') + ' too new to score.' : '');
+  render();
+}).catch(() => { document.getElementById('body').innerHTML = '<tr><td colspan="9" class="empty">Unable to load the data. Please refresh the page.</td></tr>'; });
+
+function render() {
+  const rIdx = r => { const i = R.indexOf(r); return i < 0 ? 99 : i; };
+  const fqO = { weekly: 1, monthly: 2, quarterly: 3 };
+  const get = { sym: x => x.sym, sc: x => x.sc == null ? -1 : x.sc * 100 + x.raw, pay: x => x.pay == null ? -1e9 : x.pay, px: x => x.px == null ? -1e9 : x.px, cut: x => x.cut == null ? 1e9 : x.cut, yrs: x => x.yrs || 0, fq: x => fqO[x.fq] || 9, rt: x => rIdx(x.rt) }[sortK];
+  const rows = ALL.filter(x => (!filt || (filt === 'hi' ? x.sc >= 8 : x.fq === filt)) && (!q || (x.sym + ' ' + x.name).toLowerCase().includes(q)))
+    .sort((a, b) => { const A = get(a), B = get(b); if (A !== B) return (A > B ? 1 : -1) * sortDir; return a.sym.localeCompare(b.sym); });
+  document.getElementById('count').textContent = rows.length + ' fund' + (rows.length === 1 ? '' : 's');
+  document.getElementById('body').innerHTML = rows.length ? rows.map((x, i) => `
+    <tr data-s="${esc(x.sym)}" title="Open the ${esc(x.sym)} scorecard">
+      <td class="rk">${i + 1}</td>
+      <td class="c-sym"><div class="sym">$${esc(x.sym)}</div><div class="nm">${esc(x.name)}</div></td>
+      <td class="r c-sc">${x.sc == null ? '<span class="nm">New</span>' : `<span class="stab ${x.sc >= 8 ? 'stab-hi' : x.sc >= 5 ? 'stab-mid' : 'stab-lo'}">${x.sc}/10</span>`}</td>
+      <td class="r c-pay ${x.pay == null ? '' : x.pay >= 0 ? 'pos' : 'neg'}" data-l="Payout / yr">${pct(x.pay)}</td>
+      <td class="r c-px ${x.px == null ? '' : x.px >= 0 ? 'pos' : 'neg'}" data-l="Price / yr">${pct(x.px)}</td>
+      <td class="r c-cut" data-l="Cuts">${x.cut == null ? '-' : x.cut + '%'}</td>
+      <td class="r c-hist yrs" data-l="History">${x.yrs == null ? '-' : x.yrs < 1 ? Math.max(1, Math.round(x.yrs * 12)) + ' mo' : x.yrs.toFixed(1) + ' yrs'}</td>
+      <td class="r c-fq" data-l="Pays">${esc(x.fq ? x.fq[0].toUpperCase() + x.fq.slice(1) : '-')}</td>
+      <td class="r c-rt2" data-l="Rating"><span class="rt rt-${esc((x.rt || 'c')[0].toLowerCase())}">${esc(x.rt || '-')}</span></td>
+    </tr>`).join('') : '<tr><td colspan="9" class="empty">No funds match.</td></tr>';
+}
+document.getElementById('body').addEventListener('click', e => { const tr = e.target.closest('tr[data-s]'); if (tr) location.href = 'authorized2026-etf.html?t=' + encodeURIComponent(tr.dataset.s); });
+document.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => { const k = th.dataset.k; if (sortK === k) sortDir *= -1; else { sortK = k; sortDir = (k === 'sym' || k === 'cut' || k === 'fq' || k === 'rt') ? 1 : -1; } render(); }));
+document.querySelectorAll('#chips .chip').forEach(b => b.addEventListener('click', () => { filt = b.dataset.f; document.querySelectorAll('#chips .chip').forEach(x => x.classList.toggle('on', x === b)); render(); }));
+document.getElementById('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
+</script>
+<script src="pro-search.js" defer></script>
+<script src="pro-nav.js" defer></script>
+</body>
+</html>

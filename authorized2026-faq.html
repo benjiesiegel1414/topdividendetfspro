@@ -62,6 +62,7 @@ details[open] summary::after{content:'\2212'}
   <div class="jump">
     <a href="#columns">The columns</a>
     <a href="#ratings">Ratings &amp; grades</a>
+    <a href="#stability">Stability Score</a>
     <a href="#returns">Returns</a>
     <a href="#data">Our data</a>
     <a href="#using">Using the terminal</a>
@@ -131,8 +132,44 @@ details[open] summary::after{content:'\2212'}
     <p>Funds under 5 years old can't earn an A+, and very new funds are capped lower. We re-check every grade every two weeks. You can read the full methodology here: <a href="https://topdividendetfs.com/how-we-grade-etfs.html" target="_blank" rel="noopener">How We Grade ETFs</a>.</p>
     <p>The Rating is our opinion and one data point for your research, not a buy or sell recommendation.</p>
   </div></details>
+  <details><summary>What are the Top Graded ETFs?</summary><div class="ans">
+    <p>The <a href="authorized2026-list.html?l=top">Top Graded ETFs</a> list shows every fund currently rated <strong>A+</strong> or <strong>A</strong>. Because the Rating blends six things (total return vs. the market, income paid back, price decay, payout consistency, tax efficiency and income growth), a fund only makes this list if it scores well across the board, not just on yield.</p>
+    <p>The list updates automatically whenever a grade changes, so funds can move on and off it. It replaces the old Tax Grade A list; you can still filter by Tax Grade in the main terminal.</p>
+  </div></details>
   <details><summary>Why is the terminal sorted by Rating?</summary><div class="ans">
     <p>The terminal opens with the highest-rated funds at the top (A+ first, down to F), and funds with the same rating are ordered by yield. You can re-sort by any column with one click on the column header, or with the "Sort By" menu on your phone.</p>
+  </div></details>
+</section>
+
+<section id="stability">
+  <h2>Payout Stability Score</h2>
+  <details><summary>What is the Payout Stability Score?</summary><div class="ans">
+    <p>The Stability Score rates every fund from <strong>1 to 10</strong> on how steady it has been for the people who own it. <strong>10</strong> means the payouts held or grew and the share price held up since launch. <strong>1</strong> means the payouts and the share price have both been sliding.</p>
+    <p>It answers a simple question the yield alone can't: <em>if I had owned this fund since it launched, how steady would my income and my money have been?</em> You'll find it as the Stability column in the terminal, on every fund's scorecard, and ranked on the <a href="authorized2026-stability.html">Stability Score page</a>.</p>
+  </div></details>
+  <details><summary>How is the Stability Score calculated?</summary><div class="ans">
+    <p>We backtest every payout and the share price from each fund's first day of trading to today. Then we score four things, each from 0 to 10:</p>
+    <ul>
+      <li><strong>Payout consistency (30%):</strong> how much the payout moves from one period to the next. Weekly and monthly payers are compared quarter by quarter; quarterly and slower payers year by year, so normal seasonal payouts don't look like cuts. Each payout is first turned into a yearly rate (amount &times; payouts per year), so a fund that switches from quarterly to monthly is still compared fairly. Raises count half as much as cuts.</li>
+      <li><strong>Payout trend (25%):</strong> how fast the payout has grown or shrunk per year, from the first year after launch to the latest year. Flat scores about 7; growing 5% a year or more scores 10; shrinking 30% a year or more scores 0.</li>
+      <li><strong>Price trend (25%):</strong> how fast the share price has grown or shrunk per year since inception (split-adjusted). This is where price decay shows up. Flat scores 7.5; up 3% a year or more scores 10; down 30% a year or more scores 0.</li>
+      <li><strong>Cut frequency (20%):</strong> how often the payout dropped by more than 10% from one period to the next. Never scores 10; half the time or more scores 0.</li>
+    </ul>
+    <p>The four parts are weighted (30/25/25/20) into one number and rounded to a whole score from 1 to 10.</p>
+    <p><strong>Young funds:</strong> a fund with under 3 years of history can't earn a top score on a short run, so good scores are pulled toward the middle (5) until the fund has 3 years behind it. Bad scores are not softened. Funds with fewer than 6 payouts or under 6 months of trading show as <strong>New</strong> and aren't scored yet.</p>
+  </div></details>
+  <details><summary>Can you show me an example?</summary><div class="ans">
+    <p class="ex"><strong>$SCHD scores 10/10.</strong> Over 15 years its payout grew about 10% a year with no period where it fell more than 10%, and the share price rose about 9.5% a year.</p>
+    <p class="ex"><strong>$JEPI scores 7/10.</strong> The share price has held up (about +1.5% a year), but the monthly payout swings with market volatility and has dropped more than 10% in about a quarter of periods, with no growth overall.</p>
+    <p class="ex"><strong>$MSTY scores 1/10.</strong> The payout has fallen about 74% a year and the share price about 64% a year since launch, with frequent cuts.</p>
+    <p>Figures as of December 2026; the live numbers are on each fund's scorecard.</p>
+  </div></details>
+  <details><summary>How is the Stability Score different from the Rating and Price Decay?</summary><div class="ans">
+    <p><strong>Price Decay</strong> is a simple yes or no: is the share price below where it started? <strong>The Rating</strong> is our overall grade, blending returns, income, taxes and more. <strong>The Stability Score</strong> focuses only on how steady the ride has been: the payouts and the share price over time. A fund can have a high yield and a strong total return but a low Stability Score if its payouts swing a lot, and a low-yield fund can score 10 because its income grows steadily.</p>
+    <p>A low score is not a sell signal. It tells you what owning the fund has felt like, so you can decide whether that fits your plan.</p>
+  </div></details>
+  <details><summary>How often is the Stability Score updated?</summary><div class="ans">
+    <p>Every trading day, from the same price and payout data as the rest of the terminal. A big payout cut or a sharp drop in price shows up in the score within a day.</p>
   </div></details>
 </section>
 
@@ -165,6 +202,8 @@ details[open] summary::after{content:'\2212'}
       <li><strong>Share prices and 1Y returns:</strong> refreshed three times every trading day (about 10 AM, 1 PM and after the 4 PM close, Eastern).</li>
       <li><strong>Yields, AUM, total return and price decay:</strong> refreshed several times a week.</li>
       <li><strong>Ratings:</strong> re-checked every two weeks against our methodology.</li>
+      <li><strong>Stability Score:</strong> recalculated every trading day after the close.</li>
+      <li><strong>Upcoming Income ETFs:</strong> new SEC filings are added every day.</li>
     </ul>
   </div></details>
   <details><summary>Is the data always 100% accurate?</summary><div class="ans">
@@ -174,14 +213,22 @@ details[open] summary::after{content:'\2212'}
 
 <section id="using">
   <h2>Using the terminal</h2>
+  <details><summary>How do I get around the terminal?</summary><div class="ans">
+    <p>Every PRO page has the same menu on the left with every list, tool and page in one place. On a phone or tablet, tap the green <strong>Menu</strong> button in the bottom left corner to open it.</p>
+    <p>The green <strong>Terminal home</strong> button at the top of the menu always takes you straight back to the main table, from any page. You can also use the search bar at the top of every page to jump to any fund or page.</p>
+  </div></details>
+  <details><summary>What is the Upcoming Income ETFs page?</summary><div class="ans">
+    <p>The <a href="authorized2026-upcoming.html">Upcoming Income ETFs</a> page lists every income-focused ETF that has been filed with the SEC but isn't trading yet: covered call, premium income, dividend, autocallable, target income and income bond funds. It's grouped by where each fund is in the process (effective and launching soon, could launch within 30 days, newly filed), and each fund links to its filing details.</p>
+    <p>"Earliest launch" is the earliest date the filing allows, not a promise. Many funds launch later than that, and some never launch.</p>
+  </div></details>
   <details><summary>How do the filters and the yield slider work?</summary><div class="ans">
-    <p>Use the filters at the top to narrow the list by name, yield range, payout frequency, tax grade, price decay or fund age. Drag either handle on the yield slider to screen by an exact yield range. Everything works together, and the counter shows how many ETFs match. "Reset Filters" puts everything back to the default view.</p>
+    <p>Use the filters at the top to narrow the list by name, yield range, payout frequency, tax grade, price decay, Stability Score or fund age. Drag either handle on the yield slider to screen by an exact yield range. Everything works together, and the counter shows how many ETFs match. "Reset Filters" puts everything back to the default view.</p>
   </div></details>
   <details><summary>How does the Watchlist work?</summary><div class="ans">
     <p>Tap the star on any fund to add it to your watchlist. Click "My Watchlist" to show only your starred funds, and "Save &amp; Download" to save a copy of your list. Your watchlist is saved in your browser on that device.</p>
   </div></details>
   <details><summary>What happens when I click on a fund?</summary><div class="ans">
-    <p>Clicking any row opens that fund's scorecard, with its share price, 1-, 3- and 5-year returns, a growth of $10,000 chart, max drawdown and recent dividend history.</p>
+    <p>Clicking any row opens that fund's scorecard, with its share price, 1-, 3- and 5-year returns, a growth of $10,000 chart, max drawdown, its Payout Stability Score breakdown and recent dividend history.</p>
   </div></details>
 </section>
 
@@ -202,5 +249,6 @@ details[open] summary::after{content:'\2212'}
 <p class="foot">&copy; 2026 Top Dividend ETFs Pro. For informational and educational purposes only. Not financial, investment or tax advice.</p>
 </main>
 <script src="pro-search.js" defer></script>
+<script src="pro-nav.js" defer></script>
 </body>
 </html>
