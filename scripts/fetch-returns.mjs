@@ -3,7 +3,7 @@
 // { asOf, funds: { SCHD: { r1y, r3y, r5y, mdd, px, chg, pxDate } } }  px = latest share price, chg = % change vs prior close, pxTime = time of that price  r3y/r5y are annualized; null when the fund is too new.
 // mdd = max drawdown (%) over the last 5 years or since inception
 // data/growth.json = { SCHD: [[YYYY-MM, value], ...] } weekly growth of $10K [[YYYY-MM-DD, value], ...], used by the scorecard chart
-import fs from "node:fs"; import { execSync } from "node:child_process"; import path from "node:path"; import { fileURLToPath } from "node:url";
+import fs from "node:fs"; import { stability } from "./stability.mjs"; import { execSync } from "node:child_process"; import path from "node:path"; import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "data", "returns.json");
 const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTxCiod-Cwry7E6k9Un9dgrM_ANymC36_IO_wLyNj-YDo2KI7mp_1ZzyNBnBGZOxT48QPM8TCwtsmA4/pub?gid=0&single=true&output=csv";
@@ -25,6 +25,8 @@ async function series(sym) {
           pts.prev = cl.length > 1 ? cl[cl.length - 2][1] : null;
           pts.priceDate = cl.length ? new Date(cl[cl.length - 1][0]).toISOString().slice(0, 10) : null;
           pts.priceTime = res?.meta?.regularMarketTime ? res.meta.regularMarketTime * 1000 : null;
+          pts.close = cl; // split-adjusted closes (not dividend-adjusted), for the Stability Score
+          pts.divs = Object.values(res?.events?.dividends || {}).map(d => [d.date * 1000, d.amount]).filter(d => d[0] && d[1] > 0);
           return pts;
         }
       }
@@ -66,7 +68,9 @@ const syms = [...new Set(csv.trim().split("\n").slice(1).map(l => l.split(",")[0
 const GROWTH_OUT = path.join(ROOT, "data", "growth.json");
 const prevGrowth = fs.existsSync(GROWTH_OUT) ? JSON.parse(fs.readFileSync(GROWTH_OUT, "utf8")) : {};
 const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : { funds: {} };
-const funds = {}, growth = {}; let ok = 0, failed = [];
+const funds = {}, growth = {}, stab = {}; let ok = 0, failed = [];
+const STAB_OUT = path.join(ROOT, "data", "stability.json");
+const prevStab = fs.existsSync(STAB_OUT) ? JSON.parse(fs.readFileSync(STAB_OUT, "utf8")) : { funds: {} };
 // Since-inception annualized total return vs VOO over the exact same window (dividends reinvested) -> data/vs-voo.json
 const VS_OUT = path.join(ROOT, "data", "vs-voo.json");
 const prevVs = fs.existsSync(VS_OUT) ? JSON.parse(fs.readFileSync(VS_OUT, "utf8")) : { funds: {} };
@@ -82,13 +86,14 @@ function sinceInception(pts) {
 }
 for (const s of syms) {
   const pts = await series(s);
-  if (!pts) { failed.push(s); if (prev.funds?.[s]) funds[s] = prev.funds[s]; if (prevGrowth[s]) growth[s] = prevGrowth[s]; if (prevVs.funds?.[s]) vs[s] = prevVs.funds[s]; continue; }
+  if (!pts) { failed.push(s); if (prevStab.funds?.[s]) stab[s] = prevStab.funds[s]; if (prev.funds?.[s]) funds[s] = prev.funds[s]; if (prevGrowth[s]) growth[s] = prevGrowth[s]; if (prevVs.funds?.[s]) vs[s] = prevVs.funds[s]; continue; }
   funds[s] = { r1y: ret(pts, 1), r3y: ret(pts, 3), r5y: ret(pts, 5), mdd: drawdown(pts),
     px: pts.price != null ? Math.round(pts.price * 100) / 100 : null,
     chg: pts.price != null && pts.prev ? Math.round((pts.price / pts.prev - 1) * 1000) / 10 : null, pxDate: pts.priceDate,
     pxTime: pts.priceTime ? new Date(pts.priceTime).toISOString() : null };
   growth[s] = weekly(pts);
   const si = sinceInception(pts); if (si) vs[s] = si;
+  try { const st = stability(pts.close, pts.divs); if (st) stab[s] = st; } catch (e) { console.log("::warning::stability failed for " + s + ": " + e.message); }
   ok++; await sleep(250);
 }
 // Dividend history for the scorecard: last 2 years of payouts per fund -> data/div/<SYM>.json
@@ -114,6 +119,9 @@ if (voo) {
   fs.writeFileSync(VS_OUT, JSON.stringify({ asOf: new Date().toISOString().slice(0, 10), funds: vs }, null, 1));
   if (process.env.GITHUB_ACTIONS) { try { execSync("git add data/vs-voo.json", { cwd: ROOT }); } catch (e) { console.log("::warning::could not stage vs-voo.json"); } }
 } else console.log("::warning::VOO series unavailable; vs-voo.json not updated");
+// Payout Stability Score (method in scripts/stability.mjs and the member FAQ)
+fs.writeFileSync(STAB_OUT, JSON.stringify({ asOf: new Date().toISOString().slice(0, 10), method: 1, funds: stab }));
+if (process.env.GITHUB_ACTIONS) { try { execSync("git add data/stability.json", { cwd: ROOT }); } catch (e) { console.log("::warning::could not stage stability.json"); } }
 // The workflow only runs `git add data/returns.json`, so stage growth.json here when running in GitHub Actions
 if (process.env.GITHUB_ACTIONS) { try { execSync("git add data/growth.json", { cwd: ROOT }); } catch (e) { console.log("::warning::could not stage growth.json"); } }
 console.log(`returns.json: ${ok}/${syms.length} funds${failed.length ? ", failed: " + failed.join(" ") : ""}`);
