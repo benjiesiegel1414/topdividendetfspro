@@ -13,9 +13,9 @@
   {
    "id": "t2",
    "price": "97",
-   "limit": 90,
+   "limit": 190,
    "sold": 90,
-   "active": false,
+   "active": true,
    "plink": "plink_1UO9eiJqR7lI8PK9TRAnQkq9",
    "link": "https://buy.stripe.com/14AeVe5wp7Gu6LZ7cI1Fe08"
   },
