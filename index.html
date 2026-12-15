@@ -1410,6 +1410,84 @@
         }
     </style>
     <link rel="preload" as="image" href="/img/pro-screenshot.webp" type="image/webp" fetchpriority="high">
+<style>
+/* ===== Landing page redesign (Dec 2026): lp- styles ===== */
+.lp-o{font-family:'Outfit','Lato',Arial,sans-serif}
+.lp-hero{background:linear-gradient(135deg,#134E4A,#0F766E 55%,#0891B2);color:#fff;text-align:center;padding:56px 20px 330px;position:relative;overflow:hidden}
+.lp-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 0%,rgba(252,211,77,.16),transparent 70%),radial-gradient(600px 400px at 0% 100%,rgba(6,182,212,.25),transparent 70%);pointer-events:none}
+.lp-hero>*{position:relative}
+.lp-pre{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:8px 18px;font-weight:900;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.lp-hero h1{font-family:'Outfit','Lato',Arial,sans-serif;font-weight:800;font-size:clamp(36px,5.6vw,70px);letter-spacing:-.03em;line-height:1.05;margin:26px auto 0;max-width:1080px;color:#fff}
+.lp-hero h1 em{font-style:normal;color:#FCD34D}
+.lp-hero .lp-sub{color:rgba(255,255,255,.88);max-width:760px;margin:20px auto 0;font-size:clamp(16px,1.6vw,20px);line-height:1.55}
+.lp-cta-row{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;align-items:center}
+.lp-ghost{display:inline-block;font-family:'Outfit','Lato',Arial,sans-serif;font-weight:700;font-size:18px;padding:18px 28px;border-radius:12px;border:1.5px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;transition:background .15s}
+.lp-ghost:hover{background:rgba(255,255,255,.12)}
+.lp-fine{display:block;margin-top:16px;font-weight:700;font-size:14.5px;color:rgba(255,255,255,.85)}
+.lp-bf{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(4,47,46,.32);border:1px solid #E2E8F0}
+.lp-tb{height:34px;background:#EEF2F6;display:flex;align-items:center;gap:7px;padding:0 14px}
+.lp-tb i{width:11px;height:11px;border-radius:50%;background:#F87171}.lp-tb i:nth-child(2){background:#FBBF24}.lp-tb i:nth-child(3){background:#34D399}
+.lp-tb span{margin-left:14px;background:#fff;border-radius:7px;font-size:11.5px;color:#64748B;padding:4px 14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lp-scr{position:relative;aspect-ratio:1400/875;background:#F8FAFC}
+.lp-scr picture,.lp-scr img{display:block;width:100%;height:100%}
+.lp-scr picture{position:absolute;inset:0;transition:opacity .7s ease}
+.lp-scr picture.lp-off{opacity:0}
+.lp-fan{position:relative;max-width:1200px;height:560px;margin:-290px auto 0;padding:0 20px;z-index:2}
+.lp-fan .lp-bf{position:absolute;width:63%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.lp-fan .lp-a{left:3%;top:60px;transform:rotate(-5deg);animation:lpFanA 1.1s cubic-bezier(.2,.7,.2,1) both}
+.lp-fan .lp-c{right:3%;top:60px;transform:rotate(5deg);animation:lpFanC 1.1s cubic-bezier(.2,.7,.2,1) both}
+.lp-fan .lp-b{left:50%;width:73%;margin-left:-36.5%;top:0;z-index:2;animation:lpRise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes lpFanA{from{transform:translateX(22%) rotate(0);opacity:0}to{transform:rotate(-5deg);opacity:1}}
+@keyframes lpFanC{from{transform:translateX(-22%) rotate(0);opacity:0}to{transform:rotate(5deg);opacity:1}}
+@keyframes lpRise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+.lp-wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.lp-stats{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid #E2E8F0;border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 14px 34px rgba(15,23,42,.06);margin-top:44px}
+.lp-stats div{padding:24px 10px;text-align:center;border-right:1px solid #E2E8F0}.lp-stats div:last-child{border:0}
+.lp-stats b{display:block;font-family:'Outfit','Lato',Arial,sans-serif;font-weight:800;font-size:42px;letter-spacing:-.02em;color:#0F172A;line-height:1.1}
+.lp-stats span{font-size:14px;font-weight:700;color:#64748B}
+.lp-marq{overflow:hidden;margin-top:26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.lp-marq-in{display:flex;gap:14px;width:max-content;animation:lpMarq 38s linear infinite}
+.lp-marq:hover .lp-marq-in{animation-play-state:paused}
+.lp-marq span{background:#fff;border:1px solid #E2E8F0;border-radius:99px;padding:10px 18px;font-weight:900;font-size:14.5px;color:#134E4A;white-space:nowrap}
+@keyframes lpMarq{to{transform:translateX(-50%)}}
+.lp-sec{padding-top:86px;padding-bottom:30px}
+.lp-kick{font-weight:900;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#0F766E}
+.lp-h2{font-family:'Outfit','Lato',Arial,sans-serif;font-weight:800;font-size:clamp(30px,4.2vw,46px);letter-spacing:-.02em;line-height:1.08;color:#0F172A;margin-top:12px}
+.lp-story{display:grid;grid-template-columns:380px 1fr;gap:50px;margin-top:44px;align-items:start}
+.lp-st{display:block;width:100%;text-align:left;background:none;border:0;border-left:3px solid #E2E8F0;padding:14px 0 14px 22px;cursor:pointer;font-family:inherit;position:relative}
+.lp-st h3{font-family:'Outfit','Lato',Arial,sans-serif;font-size:21px;font-weight:700;color:#94A3B8;transition:color .2s;margin:0}
+.lp-st p{font-size:15.5px;color:#64748B;line-height:1.5;margin:0;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s ease,opacity .3s ease,margin .3s}
+.lp-st.on h3{color:#0F172A}.lp-st.on p{max-height:140px;opacity:1;margin-top:6px}
+.lp-st:after{content:"";position:absolute;left:-3px;top:0;width:3px;height:0;background:#0F766E}
+.lp-st.on:after{height:100%;transition:height var(--lp-dur,5s) linear}
+.lp-st.on.lp-hold:after{transition:none}
+.lp-st .lp-new{background:#DCFCE7;color:#166534;font:900 10.5px 'Lato',Arial,sans-serif;letter-spacing:.1em;padding:3px 7px;border-radius:6px;vertical-align:middle;margin-left:6px}
+.lp-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.lp-cd{background:#fff;border:1px solid #E2E8F0;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(15,23,42,.08);transition:transform .25s,box-shadow .25s}
+.lp-cd:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(15,23,42,.14)}
+.lp-cd .lp-im{overflow:hidden;border-bottom:1px solid #E2E8F0;aspect-ratio:900/560}
+.lp-cd img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s}
+.lp-cd:hover img{transform:scale(1.06)}
+.lp-cd h3{font-family:'Outfit','Lato',Arial,sans-serif;font-size:20px;padding:18px 20px 4px;color:#0F172A;font-weight:700}
+.lp-cd p{padding:0 20px 20px;color:#64748B;font-size:15px;line-height:1.5}
+.lp-soon{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.lp-soon span{border:1.5px dashed #CBD5E1;border-radius:12px;padding:12px 18px;font-weight:900;font-size:15px;color:#64748B;background:#fff}
+.lp-mid{text-align:center;margin:54px 0 10px}
+.lp-rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.lp-rv.lp-in{opacity:1;transform:none}
+@media(max-width:900px){
+.lp-hero{padding:40px 16px 150px}
+.lp-fan{height:auto;margin-top:-120px;padding:0 14px}
+.lp-fan .lp-bf{position:relative;width:100%!important;left:auto!important;right:auto!important;margin:0!important;top:auto!important}
+.lp-fan .lp-a,.lp-fan .lp-c{display:none}
+.lp-stats{grid-template-columns:repeat(2,1fr);margin-top:26px}.lp-stats div{border-bottom:1px solid #E2E8F0}.lp-stats div:last-child{grid-column:span 2;border-bottom:0}.lp-stats b{font-size:34px}
+.lp-sec{padding-top:56px;padding-bottom:20px}
+.lp-story{grid-template-columns:1fr;gap:22px}
+.lp-g3{grid-template-columns:1fr}
+.lp-ghost{font-size:16px;padding:14px 22px}
+}
+@media(prefers-reduced-motion:reduce){.lp-fan .lp-bf,.lp-marq-in{animation:none!important}.lp-rv{opacity:1;transform:none;transition:none}.lp-st.on:after{transition:none}}
+</style>
 </head>
 <body>
 
@@ -1431,6 +1509,7 @@
         <div class="logo">Top Dividend ETFs PRO 📈🏆</div>
         <nav class="header-nav">
             <a href="https://TopDividendETFsPRO.com/video-demo">Demo</a>
+            <a href="#whats-new">What's New</a>
             <a href="#features">Features</a>
             <a href="#comparison">Compare</a>
             <a href="#faq">FAQ</a>
@@ -1441,52 +1520,40 @@
 </div>
 
 <!-- ==================== HERO ==================== -->
-<section class="hero">
-    <div class="hero-container">
-        <div class="pre-head">For Serious Dividend Investors</div>
-
-        <h1>Every Critical Dividend ETF Metric In <span class="hl">One Dashboard</span> — Updated Daily</h1>
-
-        <p class="subtitle">Stop wasting hours digging through fund provider sites. Get <strong>yields, tax treatment grades, expense ratios, total returns, and price decay</strong> for the market's top dividend ETFs — ranked, sortable, and refreshed every single day.</p>
-
+<section class="lp-hero">
+    <div class="lp-pre">For Serious Dividend Investors</div>
+    <h1>Every critical dividend ETF metric in <em>one dashboard.</em> Updated daily.</h1>
+    <p class="lp-sub">Stop wasting hours digging through fund provider sites. Get <strong>yields, tax grades, expense ratios, total returns, price decay and payout stability</strong> for the market's top income ETFs. Ranked, sortable and refreshed every day.</p>
+    <div class="lp-cta-row">
         <a href="#pricing" class="cta-btn">Get Instant Access Now →</a>
-        <span class="cta-sub">🔒 Secure Stripe checkout · From $12.95/mo · Cancel anytime</span>
-
-        <div class="trust-badges">
-            <div class="trust-badge"><span class="trust-badge-icon">✓</span><span>Daily Updates</span></div>
-            <div class="trust-badge"><span class="trust-badge-icon">✓</span><span>Accurate Data</span></div>
-            <div class="trust-badge"><span class="trust-badge-icon">✓</span><span>Total Returns</span></div>
-            <div class="trust-badge"><span class="trust-badge-icon">✓</span><span>Tax Treatment</span></div>
-            <div class="trust-badge"><span class="trust-badge-icon">✓</span><span>Expense Ratios</span></div>
-        </div>
-
-        <div class="shot-wrap">
-            <div class="shot-badge">Updated Daily ✓</div>
-            <div class="browser-frame">
-                <div class="browser-top">
-                    <span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span>
-                    <span class="b-url">🔒 topdividendetfspro.com</span>
-                </div>
-                <picture><source srcset="/img/pro-screenshot.webp" type="image/webp"><img src="/img/pro-screenshot.jpg" alt="Top Dividend ETFs Pro Platform, live dividend ETF rankings" width="1168" height="756" fetchpriority="high" decoding="async"></picture>
-            </div>
-        </div>
-
-        <p class="hero-tagline">Just like <strong>TopDividendETFs.com 📊🔍</strong> — but with <strong>WAY more data</strong> for serious dividend investors!</p>
+        <a href="#demo" class="lp-ghost">Watch the demo</a>
     </div>
+    <span class="lp-fine">🔒 Secure Stripe checkout · From $12.95/mo · Cancel anytime</span>
 </section>
 
-<!-- ==================== PROOF STRIP ==================== -->
-<div class="proof-strip">
-    <div class="proof-inner">
-        <div class="proof-item"><div class="n">100+</div><div class="l">Dividend ETFs Tracked</div></div>
-        <div class="proof-item"><div class="n">11+</div><div class="l">Data Points Per Fund</div></div>
-        <div class="proof-item"><div class="n">Daily</div><div class="l">Data Refreshes</div></div>
-        <div class="proof-item"><div class="n">$12.95/mo</div><div class="l">vs. $199+/yr for similar tools</div></div>
+<!-- ==================== REAL SCREENS ==================== -->
+<div class="lp-fan" id="lpFan">
+    <div class="lp-bf lp-a"><div class="lp-tb"><i></i><i></i><i></i><span>topdividendetfspro.com/stability</span></div><div class="lp-scr"><picture><img src="/img/lp/stability.webp" alt="PRO Payout Stability Score page" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/upcoming.webp" alt="PRO Upcoming Income ETFs page" width="1400" height="875" loading="lazy" decoding="async"></picture></div></div>
+    <div class="lp-bf lp-c"><div class="lp-tb"><i></i><i></i><i></i><span>topdividendetfspro.com/scorecard</span></div><div class="lp-scr"><picture><img src="/img/lp/scorecard.webp" alt="PRO scorecard for one ETF" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/beating-voo.webp" alt="PRO list of ETFs beating VOO" width="1400" height="875" loading="lazy" decoding="async"></picture></div></div>
+    <div class="lp-bf lp-b"><div class="lp-tb"><i></i><i></i><i></i><span>topdividendetfspro.com/terminal</span></div><div class="lp-scr"><picture><img src="/img/lp/terminal.webp" alt="The Top Dividend ETFs PRO terminal with the full ETF table" width="1400" height="875" fetchpriority="high" decoding="async"></picture></div></div>
+</div>
+
+<!-- ==================== STATS + LISTS ==================== -->
+<div class="lp-wrap">
+    <div class="lp-stats lp-rv">
+        <div><b data-lp-count="198">198</b><span>ETFs tracked</span></div>
+        <div><b data-lp-count="64">64</b><span>No price decay</span></div>
+        <div><b data-lp-count="33">33</b><span>Beat $VOO since launch</span></div>
+        <div><b data-lp-count="71">71</b><span>Pay weekly</span></div>
+        <div><b data-lp-count="51">51</b><span>Stability score 8+</span></div>
     </div>
+    <div class="lp-marq" aria-hidden="true"><div class="lp-marq-in">
+        <span>No Price Decay</span><span>Top Graded ETFs</span><span>$1B+ AUM</span><span>Weekly Payers</span><span>Most Stable Payouts</span><span>ETFs beating $VOO</span><span>My Watchlist</span><span>Payout Stability Score</span><span>Per-ETF Scorecards</span><span>Upcoming Income ETFs</span><span>Yield &amp; Return Trends</span><span>No Price Decay</span><span>Top Graded ETFs</span><span>$1B+ AUM</span><span>Weekly Payers</span><span>Most Stable Payouts</span><span>ETFs beating $VOO</span><span>My Watchlist</span><span>Payout Stability Score</span><span>Per-ETF Scorecards</span><span>Upcoming Income ETFs</span><span>Yield &amp; Return Trends</span>
+    </div></div>
 </div>
 
 <!-- ==================== VIDEO DEMO SECTION ==================== -->
-<section class="video-demo-section">
+<section class="video-demo-section" id="demo">
     <div class="section-container">
         <div class="kicker">Live Demo</div>
         <h2 class="section-title">Watch The Tool In Action</h2>
@@ -1507,6 +1574,24 @@
             <span class="cta-sub dark">🔒 Instant access after checkout</span>
         </div>
     </div>
+</section>
+
+<!-- ==================== NEW IN THE TERMINAL ==================== -->
+<section class="lp-wrap lp-sec" id="whats-new">
+    <div class="lp-kick">New in the terminal</div>
+    <h2 class="lp-h2">Built around how you actually research</h2>
+    <div class="lp-story lp-rv" id="lpStory">
+        <div><button type="button" class="lp-st on" data-lp-step="0" data-lp-url="/stability"><h3>Payout Stability Score <span class="lp-new">NEW</span></h3><p>Every payout and the share price since launch, backtested into one number from 1 to 10. The full method is explained in the FAQ.</p></button><button type="button" class="lp-st" data-lp-step="1" data-lp-url="/scorecard"><h3>Per-ETF scorecards</h3><p>Click any fund for payouts vs. share price since launch, 1Y, 3Y and 5Y returns, rating, tax grade and stability.</p></button><button type="button" class="lp-st" data-lp-step="2" data-lp-url="/upcoming"><h3>Upcoming Income ETFs <span class="lp-new">NEW</span></h3><p>Income funds filed with the SEC that aren't trading yet, grouped by how close they are to launch.</p></button><button type="button" class="lp-st" data-lp-step="3" data-lp-url="/trends"><h3>Yield &amp; return trends</h3><p>Every distribution raise and cut across the terminal, and by how much.</p></button><button type="button" class="lp-st" data-lp-step="4" data-lp-url="/top-graded"><h3>One-click lists</h3><p>No Price Decay, Top Graded, $1B+ AUM, Weekly Payers, Most Stable Payouts and ETFs beating $VOO.</p></button><button type="button" class="lp-st" data-lp-step="5" data-lp-url="/terminal"><h3>Left-side menu on every page</h3><p>Every list, tool and screen is one click away, with an easy way back to the terminal home.</p></button></div>
+        <div class="lp-bf"><div class="lp-tb"><i></i><i></i><i></i><span id="lpStoryUrl">topdividendetfspro.com/stability</span></div><div class="lp-scr"><picture><img src="/img/lp/stability-table.webp" alt="PRO terminal: Payout Stability Score" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/scorecard.webp" alt="PRO terminal: Per-ETF scorecards" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/upcoming.webp" alt="PRO terminal: Upcoming Income ETFs" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/trends.webp" alt="PRO terminal: Yield and return trends" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/top-graded.webp" alt="PRO terminal: One-click lists" width="1400" height="875" loading="lazy" decoding="async"></picture><picture class="lp-off"><img src="/img/lp/welcome.webp" alt="PRO terminal: Left-side menu on every page" width="1400" height="875" loading="lazy" decoding="async"></picture></div></div>
+    </div>
+    <div class="lp-g3">
+        <div class="lp-cd lp-rv"><div class="lp-im"><picture><img src="/img/lp/upcoming-c.webp" alt="Upcoming Income ETFs inside PRO" width="900" height="679" loading="lazy" decoding="async"></picture></div><h3>Upcoming Income ETFs</h3><p>Income funds filed with the SEC, before they launch.</p></div>
+        <div class="lp-cd lp-rv"><div class="lp-im"><picture><img src="/img/lp/trends-c.webp" alt="Yield and return trends inside PRO" width="900" height="679" loading="lazy" decoding="async"></picture></div><h3>Yield &amp; return trends</h3><p>Every raise and cut, and by how much.</p></div>
+        <div class="lp-cd lp-rv"><div class="lp-im"><picture><img src="/img/lp/beating-voo-c.webp" alt="ETFs beating VOO inside PRO" width="900" height="679" loading="lazy" decoding="async"></picture></div><h3>ETFs beating $VOO</h3><p>Funds with a higher annualized return than $VOO since launch.</p></div>
+    </div>
+    <h3 class="lp-o" style="text-align:center;margin-top:56px;font-size:24px;color:#0F172A">Coming soon for members</h3>
+    <div class="lp-soon"><span>Income Backtester</span><span>Income Planner</span><span>Payout Calendar</span><span>Compare ETFs</span><span>Payout Alerts</span></div>
+    <div class="lp-mid"><a href="#pricing" class="cta-btn">Get Instant Access Now →</a><span class="cta-sub dark">🔒 Instant access after checkout</span></div>
 </section>
 
 <!-- ==================== FEATURES SECTION ==================== -->
@@ -1962,7 +2047,7 @@
 <script>
     // Scroll so both pricing cards sit in the middle of the screen, below the sticky header
     function goPricing() {
-        const cards = document.querySelector('.pricing-container');
+        const cards = document.querySelector('.pd-grid') || document.querySelector('.pricing-container');
         if (!cards) return;
         const header = document.querySelector('.top-stack') || document.querySelector('header');
         const hh = header ? header.offsetHeight : 0;
@@ -2007,6 +2092,42 @@
 <style>
 #pricing .pricing-card:not(.lt-soldout):not(.lt-locked) { cursor: pointer; }
 </style>
+<script>
+/* Landing page motion: reveal on scroll, count-up stats, screen swaps, feature story */
+(function(){
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io='IntersectionObserver' in window;
+  // reveal
+  var rv=[].slice.call(document.querySelectorAll('.lp-rv'));
+  if(!io||rm){rv.forEach(function(e){e.classList.add('lp-in')});}
+  else{var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('lp-in');o.unobserve(x.target);}})},{threshold:.15});rv.forEach(function(e){o.observe(e)});}
+  // count up
+  var cs=[].slice.call(document.querySelectorAll('[data-lp-count]'));
+  function run(el){var n=+el.getAttribute('data-lp-count'),t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+  if(io&&!rm){var oc=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){run(x.target);oc.unobserve(x.target);}})},{threshold:.6});cs.forEach(function(e){oc.observe(e)});}
+  // hero side screens swap + gentle mouse follow
+  var fan=document.getElementById('lpFan');
+  if(fan&&!rm){
+    setInterval(function(){[].forEach.call(fan.querySelectorAll('.lp-a .lp-scr,.lp-c .lp-scr'),function(sc){[].forEach.call(sc.querySelectorAll('picture'),function(p){p.classList.toggle('lp-off')})})},5000);
+    if(window.matchMedia('(hover:hover) and (min-width:901px)').matches){
+      var A=fan.querySelector('.lp-a'),B=fan.querySelector('.lp-b'),C=fan.querySelector('.lp-c'),ready=false;setTimeout(function(){ready=true;[A,B,C].forEach(function(e){e.style.animation='none'})},1300);
+      window.addEventListener('mousemove',function(e){if(!ready)return;var x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
+        A.style.transform='translate('+(-x*26)+'px,'+(-y*14)+'px) rotate('+(-5+x*2)+'deg)';C.style.transform='translate('+(-x*26)+'px,'+(-y*14)+'px) rotate('+(5+x*2)+'deg)';B.style.transform='translate('+(x*12)+'px,'+(y*8)+'px)';},{passive:true});
+    }
+  }
+  // feature story: auto-advance while visible, click to jump
+  var st=document.getElementById('lpStory');
+  if(st){
+    var bs=[].slice.call(st.querySelectorAll('.lp-st')),ps=[].slice.call(st.querySelectorAll('.lp-scr picture')),url=document.getElementById('lpStoryUrl'),cur=0,tm=null,vis=false,D=5000;
+    st.style.setProperty('--lp-dur',(D/1000)+'s');
+    function go(n,hold){cur=n;bs.forEach(function(b,i){b.classList.remove('on','lp-hold');if(i===n){void b.offsetWidth;b.classList.add('on');if(hold||rm)b.classList.add('lp-hold');}});
+      ps.forEach(function(p,i){p.classList.toggle('lp-off',i!==n)});if(url)url.textContent='topdividendetfspro.com'+bs[n].getAttribute('data-lp-url');}
+    function play(){clearInterval(tm);if(rm||!vis)return;tm=setInterval(function(){go((cur+1)%bs.length)},D);}
+    bs.forEach(function(b,i){b.addEventListener('click',function(){go(i,true);clearInterval(tm);});});
+    if(io){new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis){go(cur);play();}else clearInterval(tm);},{threshold:.3}).observe(st);}
+  }
+})();
+</script>
 <script src="/lifetime-tiers.js" defer></script>
 </body>
 </html>
