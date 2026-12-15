@@ -1487,6 +1487,16 @@
 .lp-ghost{font-size:16px;padding:14px 22px}
 }
 @media(prefers-reduced-motion:reduce){.lp-fan .lp-bf,.lp-marq-in{animation:none!important}.lp-rv{opacity:1;transform:none;transition:none}.lp-st.on:after{transition:none}}
+/* bottom jump bar: slides in only when no call-to-action button is on screen */
+.sticky-cta{display:block!important;background:rgba(6,32,30,.96);border-top:1px solid rgba(252,211,77,.35);padding:10px 20px;box-shadow:0 -10px 30px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .35s ease;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.sticky-cta.lp-show{transform:none}
+.lp-bar-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.lp-bar-tx{color:#fff;font-size:15px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.lp-bar-tx b{font-family:'Outfit','Lato',Arial,sans-serif;font-weight:800;font-size:17px;color:#FCD34D;white-space:nowrap}
+.lp-bar-tx span{color:rgba(255,255,255,.8);font-weight:700}
+.sticky-cta .cta-btn{width:auto;padding:12px 26px;font-size:15px;box-shadow:0 4px 0 #B45309;white-space:nowrap}
+@media(max-width:768px){.sticky-cta{padding:10px 14px}.lp-bar-tx{display:none}.sticky-cta .cta-btn{width:100%;padding:14px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){.sticky-cta{transition:none}}
 </style>
 </head>
 <body>
@@ -2039,8 +2049,11 @@
 </footer>
 
 <!-- ==================== STICKY MOBILE CTA ==================== -->
-<div class="sticky-cta">
-    <a href="#pricing" class="cta-btn">Get Instant Access →</a>
+<div class="sticky-cta" id="lpBar" aria-hidden="true">
+    <div class="lp-bar-in">
+        <span class="lp-bar-tx"><b>Top Dividend ETFs PRO</b><span>Every income ETF metric in one terminal. From $12.95/mo, cancel anytime.</span></span>
+        <a href="#pricing" class="cta-btn" tabindex="-1">Get Instant Access →</a>
+    </div>
 </div>
 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
@@ -2126,6 +2139,15 @@
     bs.forEach(function(b,i){b.addEventListener('click',function(){go(i,true);clearInterval(tm);});});
     if(io){new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis){go(cur);play();}else clearInterval(tm);},{threshold:.3}).observe(st);}
   }
+  // bottom jump bar: show only while no call-to-action button (or the pricing block) is on screen
+  var bar=document.getElementById('lpBar');
+  if(bar&&io){
+    var seen=new Set(),tg=[].slice.call(document.querySelectorAll('a.cta-btn,.pd-btn,#pricing,.deal-banner')).filter(function(e){return !bar.contains(e)});
+    function upd(){var on=seen.size===0&&window.scrollY>500;bar.classList.toggle('lp-show',on);bar.setAttribute('aria-hidden',on?'false':'true');var a=bar.querySelector('a');if(a)a.tabIndex=on?0:-1;}
+    var ob=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)seen.add(x.target);else seen.delete(x.target);});upd();},{threshold:.2});
+    tg.forEach(function(e){if(!e.closest('.top-stack'))ob.observe(e)});
+    window.addEventListener('scroll',upd,{passive:true});upd();
+  } else if(bar){bar.classList.add('lp-show');}
 })();
 </script>
 <script src="/lifetime-tiers.js" defer></script>
