@@ -76,9 +76,9 @@
   "CONY": {
    "since": "2023-08-14",
    "yrs": 3.34,
-   "etf": -5.6,
+   "etf": -5.5,
    "voo": 16.3,
-   "etfTotal": -17.5,
+   "etfTotal": -17.2,
    "vooTotal": 66.5
   },
   "ULTY": {
@@ -92,15 +92,15 @@
   "MSTY": {
    "since": "2024-02-19",
    "yrs": 2.83,
-   "etf": -12.1,
+   "etf": -12.2,
    "voo": 14.2,
-   "etfTotal": -30.6,
+   "etfTotal": -30.7,
    "vooTotal": 46.4
   },
   "SMCY": {
    "since": "2024-09-09",
    "yrs": 2.27,
-   "etf": -31.6,
+   "etf": -31.7,
    "voo": 11.5,
    "etfTotal": -57.9,
    "vooTotal": 28.3
@@ -110,15 +110,15 @@
    "yrs": 4.07,
    "etf": 6.4,
    "voo": 16.3,
-   "etfTotal": 28.6,
+   "etfTotal": 28.7,
    "vooTotal": 86.4
   },
   "YBIT": {
    "since": "2024-04-22",
    "yrs": 2.65,
-   "etf": -21,
+   "etf": -21.1,
    "voo": 15.5,
-   "etfTotal": -46.5,
+   "etfTotal": -46.6,
    "vooTotal": 47.7
   },
   "PLTY": {
@@ -126,7 +126,7 @@
    "yrs": 2.19,
    "etf": 61.3,
    "voo": 12.4,
-   "etfTotal": 185.6,
+   "etfTotal": 185.5,
    "vooTotal": 29.5
   },
   "NVDY": {
@@ -134,7 +134,7 @@
    "yrs": 3.61,
    "etf": 34.5,
    "voo": 17.6,
-   "etfTotal": 191.7,
+   "etfTotal": 191.9,
    "vooTotal": 80.2
   },
   "AMDY": {
@@ -142,15 +142,15 @@
    "yrs": 3.25,
    "etf": 43.9,
    "voo": 18.5,
-   "etfTotal": 225.9,
+   "etfTotal": 226.4,
    "vooTotal": 74.8
   },
   "SNOY": {
    "since": "2024-06-10",
    "yrs": 2.52,
-   "etf": 29.6,
+   "etf": 29.5,
    "voo": 12.8,
-   "etfTotal": 92.4,
+   "etfTotal": 91.8,
    "vooTotal": 35.8
   },
   "YMAX": {
@@ -158,7 +158,7 @@
    "yrs": 2.92,
    "etf": 8.4,
    "voo": 15.7,
-   "etfTotal": 26.5,
+   "etfTotal": 26.4,
    "vooTotal": 54.1
   },
   "PYPY": {
@@ -174,7 +174,7 @@
    "yrs": 3.4,
    "etf": 20.9,
    "voo": 15.3,
-   "etfTotal": 90.6,
+   "etfTotal": 90.8,
    "vooTotal": 63.8
   },
   "GOOY": {
@@ -182,7 +182,7 @@
    "yrs": 3.4,
    "etf": 12.4,
    "voo": 15.3,
-   "etfTotal": 48.6,
+   "etfTotal": 48.8,
    "vooTotal": 63.8
   },
   "BABO": {
@@ -198,31 +198,31 @@
    "yrs": 4.07,
    "etf": 7.5,
    "voo": 16.3,
-   "etfTotal": 34.3,
+   "etfTotal": 34,
    "vooTotal": 86.4
   },
   "HOOY": {
    "since": "2025-05-08",
    "yrs": 1.61,
-   "etf": 5.4,
+   "etf": 6.4,
    "voo": 14.2,
-   "etfTotal": 8.9,
+   "etfTotal": 10.4,
    "vooTotal": 24.1
   },
   "LFGY": {
    "since": "2025-01-14",
    "yrs": 1.92,
-   "etf": -16.8,
+   "etf": -16.9,
    "voo": 10.7,
-   "etfTotal": -29.8,
+   "etfTotal": -29.9,
    "vooTotal": 22
   },
   "CHPY": {
    "since": "2025-04-08",
    "yrs": 1.69,
-   "etf": 70.3,
+   "etf": 70.4,
    "voo": 17.6,
-   "etfTotal": 146.1,
+   "etfTotal": 146.4,
    "vooTotal": 31.9
   },
   "YMAG": {
@@ -238,23 +238,23 @@
    "yrs": 3.4,
    "etf": 16.7,
    "voo": 15.3,
-   "etfTotal": 69,
+   "etfTotal": 69.1,
    "vooTotal": 63.8
   },
   "SOXY": {
    "since": "2024-12-02",
    "yrs": 2.04,
-   "etf": 37.3,
+   "etf": 37.4,
    "voo": 11.6,
-   "etfTotal": 91,
+   "etfTotal": 91.2,
    "vooTotal": 25.3
   },
   "IWMY": {
    "since": "2023-10-30",
    "yrs": 3.13,
-   "etf": 7.4,
+   "etf": 7.5,
    "voo": 19.8,
-   "etfTotal": 24.9,
+   "etfTotal": 25.4,
    "vooTotal": 78.7
   },
   "QQQY": {
@@ -270,7 +270,7 @@
    "yrs": 4.3,
    "etf": 12.9,
    "voo": 16.2,
-   "etfTotal": 68.7,
+   "etfTotal": 68.8,
    "vooTotal": 93.1
   },
   "QQQI": {
@@ -284,9 +284,9 @@
   "BTCI": {
    "since": "2024-10-14",
    "yrs": 2.18,
-   "etf": -18.4,
+   "etf": -18.3,
    "voo": 12.4,
-   "etfTotal": -35.7,
+   "etfTotal": -35.6,
    "vooTotal": 29.5
   },
   "CSHI": {
@@ -294,7 +294,7 @@
    "yrs": 4.3,
    "etf": 5.2,
    "voo": 16.2,
-   "etfTotal": 24.4,
+   "etfTotal": 24.5,
    "vooTotal": 93.1
   },
   "QQQH": {
@@ -310,23 +310,23 @@
    "yrs": 2.48,
    "etf": 11.5,
    "voo": 12.8,
-   "etfTotal": 30.9,
+   "etfTotal": 31.1,
    "vooTotal": 35.8
   },
   "IYRI": {
    "since": "2025-01-15",
    "yrs": 1.92,
-   "etf": 7.1,
+   "etf": 7.4,
    "voo": 10.7,
-   "etfTotal": 14.2,
+   "etfTotal": 14.6,
    "vooTotal": 22
   },
   "IAUI": {
    "since": "2025-06-05",
    "yrs": 1.53,
-   "etf": 1.4,
+   "etf": 1.3,
    "voo": 11.3,
-   "etfTotal": 2.1,
+   "etfTotal": 2,
    "vooTotal": 18
   },
   "BNDI": {
@@ -340,7 +340,7 @@
   "SPYH": {
    "since": "2025-04-03",
    "yrs": 1.71,
-   "etf": 14.4,
+   "etf": 14.5,
    "voo": 17.6,
    "etfTotal": 25.9,
    "vooTotal": 31.9
@@ -348,9 +348,9 @@
   "NIHI": {
    "since": "2025-09-17",
    "yrs": 1.25,
-   "etf": 6.8,
+   "etf": 6.9,
    "voo": 7,
-   "etfTotal": 8.6,
+   "etfTotal": 8.7,
    "vooTotal": 9.2
   },
   "DIVO": {
@@ -366,7 +366,7 @@
    "yrs": 14.46,
    "etf": 4.7,
    "voo": 14.1,
-   "etfTotal": 94.8,
+   "etfTotal": 94.6,
    "vooTotal": 570.2
   },
   "IDVO": {
@@ -374,7 +374,7 @@
    "yrs": 4.28,
    "etf": 14.9,
    "voo": 19.2,
-   "etfTotal": 81.4,
+   "etfTotal": 81.5,
    "vooTotal": 112.6
   },
   "QDVO": {
@@ -382,7 +382,7 @@
    "yrs": 2.33,
    "etf": 14.8,
    "voo": 12.1,
-   "etfTotal": 37.8,
+   "etfTotal": 37.9,
    "vooTotal": 31.1
   },
   "GPIX": {
@@ -422,7 +422,7 @@
    "yrs": 20.55,
    "etf": 10.1,
    "voo": 13.8,
-   "etfTotal": 627.5,
+   "etfTotal": 627.7,
    "vooTotal": 708
   },
   "VYM": {
@@ -430,7 +430,7 @@
    "yrs": 20.05,
    "etf": 8.9,
    "voo": 13.8,
-   "etfTotal": 454.5,
+   "etfTotal": 454.4,
    "vooTotal": 708
   },
   "SPHD": {
@@ -438,8 +438,8 @@
    "yrs": 14.13,
    "etf": 9.4,
    "voo": 14.1,
-   "etfTotal": 253.9,
-   "vooTotal": 546.6
+   "etfTotal": 254.1,
+   "vooTotal": 546.5
   },
   "FDVV": {
    "since": "2016-10-01",
@@ -447,14 +447,14 @@
    "etf": 12.6,
    "voo": 14.5,
    "etfTotal": 236.7,
-   "vooTotal": 298.9
+   "vooTotal": 298.8
   },
   "BATT": {
    "since": "2018-06-04",
    "yrs": 8.54,
-   "etf": -4,
+   "etf": -4.1,
    "voo": 13.8,
-   "etfTotal": -29.7,
+   "etfTotal": -29.8,
    "vooTotal": 201.3
   },
   "COWS": {
@@ -476,9 +476,9 @@
   "BAGY": {
    "since": "2025-05-01",
    "yrs": 1.63,
-   "etf": -42.9,
+   "etf": -42.8,
    "voo": 14.2,
-   "etfTotal": -59.8,
+   "etfTotal": -59.7,
    "vooTotal": 24.1
   },
   "HCOW": {
@@ -492,9 +492,9 @@
   "QDTE": {
    "since": "2024-03-04",
    "yrs": 2.79,
-   "etf": 16.7,
+   "etf": 16.6,
    "voo": 13.3,
-   "etfTotal": 53.8,
+   "etfTotal": 53.6,
    "vooTotal": 41.8
   },
   "XDTE": {
@@ -516,9 +516,9 @@
   "PLTW": {
    "since": "2025-02-19",
    "yrs": 1.82,
-   "etf": 29.8,
+   "etf": 30.2,
    "voo": 11.9,
-   "etfTotal": 60.9,
+   "etfTotal": 61.9,
    "vooTotal": 23.5
   },
   "YETH": {
@@ -542,7 +542,7 @@
    "yrs": 2.27,
    "etf": 10.8,
    "voo": 11.5,
-   "etfTotal": 26.1,
+   "etfTotal": 26.2,
    "vooTotal": 28.3
   },
   "WEEK": {
@@ -556,7 +556,7 @@
   "MAGY": {
    "since": "2025-04-23",
    "yrs": 1.65,
-   "etf": 9,
+   "etf": 8.9,
    "voo": 17.6,
    "etfTotal": 15.2,
    "vooTotal": 31.9
@@ -564,25 +564,25 @@
   "TSLW": {
    "since": "2025-02-19",
    "yrs": 1.82,
-   "etf": -4.7,
+   "etf": -4.9,
    "voo": 11.9,
-   "etfTotal": -8.3,
+   "etfTotal": -8.7,
    "vooTotal": 23.5
   },
   "GOOW": {
    "since": "2025-07-24",
    "yrs": 1.4,
-   "etf": 31.4,
+   "etf": 31.1,
    "voo": 10.3,
-   "etfTotal": 46.5,
+   "etfTotal": 46.1,
    "vooTotal": 15.4
   },
   "TOPW": {
    "since": "2025-09-04",
    "yrs": 1.28,
-   "etf": -4.7,
+   "etf": -4.6,
    "voo": 7,
-   "etfTotal": -6,
+   "etfTotal": -5.9,
    "vooTotal": 9.2
   },
   "AMDW": {
@@ -612,9 +612,9 @@
   "DRKY": {
    "since": "2025-10-08",
    "yrs": 1.19,
-   "etf": 11.9,
+   "etf": 11.7,
    "voo": 5.4,
-   "etfTotal": 14.3,
+   "etfTotal": 14.1,
    "vooTotal": 6.6
   },
   "QUSA": {
@@ -646,8 +646,8 @@
    "yrs": 15.71,
    "etf": 10.5,
    "voo": 13.1,
-   "etfTotal": 378.3,
-   "vooTotal": 594.9
+   "etfTotal": 378.2,
+   "vooTotal": 594.8
   },
   "DVY": {
    "since": "2003-12-01",
@@ -662,7 +662,7 @@
    "yrs": 21.04,
    "etf": 8.9,
    "voo": 13.8,
-   "etfTotal": 498.6,
+   "etfTotal": 499.1,
    "vooTotal": 708
   },
   "BALI": {
@@ -670,7 +670,7 @@
    "yrs": 3.23,
    "etf": 17.3,
    "voo": 18.5,
-   "etfTotal": 67.3,
+   "etfTotal": 67.4,
    "vooTotal": 74.8
   },
   "NOBL": {
@@ -678,8 +678,8 @@
    "yrs": 13.13,
    "etf": 10,
    "voo": 13,
-   "etfTotal": 248.1,
-   "vooTotal": 396.3
+   "etfTotal": 248.2,
+   "vooTotal": 396.2
   },
   "IDV": {
    "since": "2007-07-01",
@@ -710,7 +710,7 @@
    "yrs": 16.88,
    "etf": 15.7,
    "voo": 13.8,
-   "etfTotal": 1065.4,
+   "etfTotal": 1066.1,
    "vooTotal": 708
   },
   "RYLD": {
@@ -718,7 +718,7 @@
    "yrs": 7.66,
    "etf": 5,
    "voo": 14,
-   "etfTotal": 44.9,
+   "etfTotal": 45.1,
    "vooTotal": 174.2
   },
   "QYLD": {
@@ -756,17 +756,17 @@
   "BLOX": {
    "since": "2025-06-17",
    "yrs": 1.5,
-   "etf": -28.4,
+   "etf": -28.6,
    "voo": 11.3,
-   "etfTotal": -39.5,
+   "etfTotal": -39.7,
    "vooTotal": 18
   },
   "GIAX": {
    "since": "2024-07-29",
    "yrs": 2.39,
-   "etf": 6.8,
+   "etf": 7,
    "voo": 12.7,
-   "etfTotal": 16.9,
+   "etfTotal": 17.4,
    "vooTotal": 34.2
   },
   "SVOL": {
@@ -774,7 +774,7 @@
    "yrs": 5.61,
    "etf": 5,
    "voo": 11.5,
-   "etfTotal": 31.2,
+   "etfTotal": 31.1,
    "vooTotal": 84.8
   },
   "BITO": {
@@ -782,7 +782,7 @@
    "yrs": 5.17,
    "etf": -10,
    "voo": 10.5,
-   "etfTotal": -42.1,
+   "etfTotal": -42,
    "vooTotal": 67.9
   },
   "KQQQ": {
@@ -820,25 +820,25 @@
   "NVII": {
    "since": "2025-05-28",
    "yrs": 1.56,
-   "etf": 0.9,
+   "etf": 1.4,
    "voo": 14.2,
-   "etfTotal": 1.4,
+   "etfTotal": 2.1,
    "vooTotal": 24.1
   },
   "TSII": {
    "since": "2025-06-04",
    "yrs": 1.54,
-   "etf": 3,
+   "etf": 3.1,
    "voo": 11.3,
-   "etfTotal": 4.6,
+   "etfTotal": 4.7,
    "vooTotal": 18
   },
   "WMTI": {
    "since": "2025-11-04",
    "yrs": 1.12,
-   "etf": 8.4,
-   "voo": 5.7,
-   "etfTotal": 9.5,
+   "etf": 8.2,
+   "voo": 5.6,
+   "etfTotal": 9.2,
    "vooTotal": 6.4
   },
   "GPIQ": {
@@ -870,7 +870,7 @@
    "yrs": 2.79,
    "etf": 11.3,
    "voo": 13.3,
-   "etfTotal": 34.8,
+   "etfTotal": 34.7,
    "vooTotal": 41.8
   },
   "ISPY": {
@@ -878,7 +878,7 @@
    "yrs": 3,
    "etf": 12.1,
    "voo": 15.8,
-   "etfTotal": 40.8,
+   "etfTotal": 40.7,
    "vooTotal": 56.5
   },
   "KGLD": {
@@ -908,15 +908,15 @@
   "XLEI": {
    "since": "2025-07-30",
    "yrs": 1.38,
-   "etf": 22.3,
+   "etf": 22.4,
    "voo": 10.3,
-   "etfTotal": 32.1,
+   "etfTotal": 32.2,
    "vooTotal": 15.4
   },
   "XLKI": {
    "since": "2025-07-30",
    "yrs": 1.38,
-   "etf": 9.8,
+   "etf": 9.9,
    "voo": 10.3,
    "etfTotal": 13.9,
    "vooTotal": 15.4
@@ -926,7 +926,7 @@
    "yrs": 8.73,
    "etf": 8.8,
    "voo": 13.8,
-   "etfTotal": 108.1,
+   "etfTotal": 108.2,
    "vooTotal": 212
   },
   "OVL": {
@@ -934,7 +934,7 @@
    "yrs": 7.22,
    "etf": 15.3,
    "voo": 14.5,
-   "etfTotal": 179.7,
+   "etfTotal": 180.1,
    "vooTotal": 168.9
   },
   "KHPI": {
@@ -958,7 +958,7 @@
    "yrs": 5.4,
    "etf": 10.2,
    "voo": 11,
-   "etfTotal": 68.8,
+   "etfTotal": 68.9,
    "vooTotal": 76.4
   },
   "QSIX": {
@@ -972,9 +972,9 @@
   "TYLG": {
    "since": "2022-11-21",
    "yrs": 4.07,
-   "etf": 21,
+   "etf": 21.1,
    "voo": 16.3,
-   "etfTotal": 117.5,
+   "etfTotal": 118.1,
    "vooTotal": 86.4
   },
   "EGGY": {
@@ -982,7 +982,7 @@
    "yrs": 1.97,
    "etf": 1.5,
    "voo": 11.6,
-   "etfTotal": 2.9,
+   "etfTotal": 3,
    "vooTotal": 25.3
   },
   "EGGS": {
@@ -998,7 +998,7 @@
    "yrs": 7.22,
    "etf": 10,
    "voo": 14.5,
-   "etfTotal": 98.8,
+   "etfTotal": 99,
    "vooTotal": 168.9
   },
   "OVF": {
@@ -1006,7 +1006,7 @@
    "yrs": 7.22,
    "etf": 7.2,
    "voo": 14.5,
-   "etfTotal": 65.6,
+   "etfTotal": 65.5,
    "vooTotal": 168.9
   },
   "SEPI": {
@@ -1038,7 +1038,7 @@
    "yrs": 1.86,
    "etf": 10,
    "voo": 11.9,
-   "etfTotal": 19.5,
+   "etfTotal": 19.3,
    "vooTotal": 23.5
   },
   "PDI": {
@@ -1046,7 +1046,7 @@
    "yrs": 14.55,
    "etf": 8.5,
    "voo": 14.1,
-   "etfTotal": 227.6,
+   "etfTotal": 227.5,
    "vooTotal": 578.3
   },
   "PTY": {
@@ -1060,9 +1060,9 @@
   "AMZP": {
    "since": "2023-10-30",
    "yrs": 3.13,
-   "etf": 18.5,
+   "etf": 18.4,
    "voo": 19.8,
-   "etfTotal": 70.3,
+   "etfTotal": 69.8,
    "vooTotal": 78.7
   },
   "BIGY": {
@@ -1070,7 +1070,7 @@
    "yrs": 2.08,
    "etf": 10.2,
    "voo": 9.9,
-   "etfTotal": 22.3,
+   "etfTotal": 22.4,
    "vooTotal": 22.3
   },
   "FTQI": {
@@ -1092,17 +1092,17 @@
   "OVB": {
    "since": "2019-09-30",
    "yrs": 7.22,
-   "etf": 1.3,
+   "etf": 1.4,
    "voo": 14.5,
-   "etfTotal": 10,
+   "etfTotal": 10.2,
    "vooTotal": 168.9
   },
   "OVM": {
    "since": "2019-09-30",
    "yrs": 7.22,
-   "etf": 1.8,
+   "etf": 1.9,
    "voo": 14.5,
-   "etfTotal": 14.1,
+   "etfTotal": 14.3,
    "vooTotal": 168.9
   },
   "OVT": {
@@ -1110,15 +1110,15 @@
    "yrs": 5.93,
    "etf": 2.5,
    "voo": 13.3,
-   "etfTotal": 16,
-   "vooTotal": 110.6
+   "etfTotal": 15.8,
+   "vooTotal": 110.5
   },
   "RDVI": {
    "since": "2022-10-17",
    "yrs": 4.17,
    "etf": 15.8,
    "voo": 17.4,
-   "etfTotal": 84,
+   "etfTotal": 84.2,
    "vooTotal": 96.7
   },
   "RNTY": {
@@ -1126,7 +1126,7 @@
    "yrs": 1.67,
    "etf": 6.9,
    "voo": 17.6,
-   "etfTotal": 11.8,
+   "etfTotal": 11.7,
    "vooTotal": 31.9
   },
   "SGOV": {
@@ -1182,7 +1182,7 @@
    "yrs": 4.97,
    "etf": 4.1,
    "voo": 10,
-   "etfTotal": 21.8,
+   "etfTotal": 21.9,
    "vooTotal": 61.8
   },
   "DIVB": {
@@ -1190,7 +1190,7 @@
    "yrs": 9.11,
    "etf": 14.2,
    "voo": 13.3,
-   "etfTotal": 236,
+   "etfTotal": 236.2,
    "vooTotal": 213.3
   },
   "QVAL": {
@@ -1204,9 +1204,9 @@
   "JUCY": {
    "since": "2022-10-31",
    "yrs": 4.13,
-   "etf": 4.6,
+   "etf": 4.5,
    "voo": 17.4,
-   "etfTotal": 20.2,
+   "etfTotal": 20,
    "vooTotal": 96.7
   },
   "IDUB": {
@@ -1214,15 +1214,15 @@
    "yrs": 5.41,
    "etf": 4.4,
    "voo": 11,
-   "etfTotal": 26.1,
+   "etfTotal": 26.2,
    "vooTotal": 76.4
   },
   "DUBS": {
    "since": "2023-06-12",
    "yrs": 3.52,
-   "etf": 16.7,
+   "etf": 16.8,
    "voo": 16,
-   "etfTotal": 72.3,
+   "etfTotal": 72.9,
    "vooTotal": 69.2
   },
   "DRSK": {
@@ -1236,33 +1236,33 @@
   "XPAY": {
    "since": "2024-10-28",
    "yrs": 2.14,
-   "etf": 11.6,
+   "etf": 11.7,
    "voo": 12.4,
-   "etfTotal": 26.4,
+   "etfTotal": 26.7,
    "vooTotal": 29.5
   },
   "HOOW": {
    "since": "2025-06-18",
    "yrs": 1.5,
-   "etf": -15.4,
+   "etf": -15.2,
    "voo": 11.3,
-   "etfTotal": -22.2,
+   "etfTotal": -21.8,
    "vooTotal": 18
   },
   "NVDW": {
    "since": "2025-02-19",
    "yrs": 1.82,
-   "etf": -7.3,
+   "etf": -7.1,
    "voo": 11.9,
-   "etfTotal": -12.8,
+   "etfTotal": -12.6,
    "vooTotal": 23.5
   },
   "MSTW": {
    "since": "2025-07-24",
    "yrs": 1.4,
-   "etf": -84,
+   "etf": -84.1,
    "voo": 10.3,
-   "etfTotal": -92.3,
+   "etfTotal": -92.4,
    "vooTotal": 15.4
   },
   "GDXW": {
@@ -1284,25 +1284,25 @@
   "AAPW": {
    "since": "2025-02-20",
    "yrs": 1.82,
-   "etf": 15.5,
+   "etf": 15.8,
    "voo": 11.9,
-   "etfTotal": 30,
+   "etfTotal": 30.5,
    "vooTotal": 23.5
   },
   "METW": {
    "since": "2025-06-18",
    "yrs": 1.5,
-   "etf": -4,
+   "etf": -4.2,
    "voo": 11.3,
-   "etfTotal": -5.9,
+   "etfTotal": -6.2,
    "vooTotal": 18
   },
   "AVGW": {
    "since": "2025-07-24",
    "yrs": 1.4,
-   "etf": 21.1,
+   "etf": 21.5,
    "voo": 10.3,
-   "etfTotal": 30.8,
+   "etfTotal": 31.4,
    "vooTotal": 15.4
   },
   "AMZW": {
@@ -1316,9 +1316,9 @@
   "ARMW": {
    "since": "2025-10-23",
    "yrs": 1.15,
-   "etf": 2.3,
+   "etf": 2.9,
    "voo": 5.4,
-   "etfTotal": 2.6,
+   "etfTotal": 3.3,
    "vooTotal": 6.6
   },
   "IQQQ": {
@@ -1356,17 +1356,17 @@
   "NBOS": {
    "since": "2024-01-29",
    "yrs": 2.88,
-   "etf": 10.9,
+   "etf": 11,
    "voo": 15.7,
-   "etfTotal": 34.7,
+   "etfTotal": 35,
    "vooTotal": 54.1
   },
   "PAPI": {
    "since": "2023-10-16",
    "yrs": 3.17,
-   "etf": 10.4,
+   "etf": 10.5,
    "voo": 19.8,
-   "etfTotal": 37,
+   "etfTotal": 37.1,
    "vooTotal": 78.7
   },
   "SPYD": {
@@ -1374,7 +1374,7 @@
    "yrs": 11.13,
    "etf": 9,
    "voo": 13.6,
-   "etfTotal": 160.3,
+   "etfTotal": 160.2,
    "vooTotal": 315.2
   },
   "DJIA": {
@@ -1382,7 +1382,7 @@
    "yrs": 4.82,
    "etf": 6.8,
    "voo": 12.3,
-   "etfTotal": 37.3,
+   "etfTotal": 37.4,
    "vooTotal": 76
   },
   "WTPI": {
@@ -1390,8 +1390,8 @@
    "yrs": 10.8,
    "etf": 7.7,
    "voo": 14.1,
-   "etfTotal": 122.2,
-   "vooTotal": 316.7
+   "etfTotal": 122.4,
+   "vooTotal": 316.6
   }
  }
 }
