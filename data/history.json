@@ -42342,5 +42342,12 @@
       "yield": 11.5,
       "totalReturn": 128
     }
+  ],
+  "RSPA": [
+    {
+      "date": "2026-12-21",
+      "yield": 9.1,
+      "totalReturn": 29
+    }
   ]
 }
