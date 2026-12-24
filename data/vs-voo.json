@@ -476,9 +476,9 @@
   "BITY": {
    "since": "2025-05-01",
    "yrs": 1.65,
-   "etf": -38.8,
+   "etf": -40.4,
    "voo": 16.3,
-   "etfTotal": -55.4,
+   "etfTotal": -57.3,
    "vooTotal": 28.2
   },
   "BAGY": {
@@ -1171,10 +1171,10 @@
   },
   "SEPQ": {
    "since": "2022-05-16",
-   "yrs": 4.61,
-   "etf": 12,
+   "yrs": 4.6,
+   "etf": 12.1,
    "voo": 15,
-   "etfTotal": 68.7,
+   "etfTotal": 69.2,
    "vooTotal": 91.5
   },
   "ITWO": {
