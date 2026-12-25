@@ -4,81 +4,81 @@
   "AMYY": {
    "since": "2025-09-16",
    "yrs": 1.27,
-   "etf": 16.4,
+   "etf": 17.6,
    "voo": 9.6,
-   "etfTotal": 21.3,
+   "etfTotal": 22.9,
    "vooTotal": 12.8
   },
   "XBTY": {
    "since": "2025-05-13",
    "yrs": 1.62,
-   "etf": -30,
+   "etf": -29.8,
    "voo": 16.3,
-   "etfTotal": -43.8,
+   "etfTotal": -43.5,
    "vooTotal": 28.2
   },
   "COYY": {
    "since": "2025-07-29",
    "yrs": 1.4,
-   "etf": -58.5,
+   "etf": -58.2,
    "voo": 12.6,
-   "etfTotal": -70.9,
+   "etfTotal": -70.7,
    "vooTotal": 19.2
   },
   "HOYY": {
    "since": "2025-09-30",
    "yrs": 1.23,
-   "etf": -47.2,
+   "etf": -46.6,
    "voo": 9.6,
-   "etfTotal": -54.4,
+   "etfTotal": -53.8,
    "vooTotal": 12.8
   },
   "NVYY": {
    "since": "2025-05-13",
    "yrs": 1.62,
-   "etf": 2.1,
+   "etf": 2.5,
    "voo": 16.3,
-   "etfTotal": 3.5,
+   "etfTotal": 4.1,
    "vooTotal": 28.2
   },
   "TQQY": {
    "since": "2025-02-26",
    "yrs": 1.82,
-   "etf": -4.7,
+   "etf": -4.5,
    "voo": 13.7,
-   "etfTotal": -8.4,
+   "etfTotal": -8,
    "vooTotal": 27.6
   },
   "SMYY": {
    "since": "2025-09-30",
    "yrs": 1.23,
-   "etf": -32.2,
+   "etf": -31.5,
    "voo": 9.6,
-   "etfTotal": -38.1,
+   "etfTotal": -37.2,
    "vooTotal": 12.8
   },
   "YSPY": {
    "since": "2025-04-03",
    "yrs": 1.72,
-   "etf": 16,
+   "etf": 16.1,
    "voo": 19.6,
-   "etfTotal": 29.1,
+   "etfTotal": 29.4,
    "vooTotal": 36.3
   },
   "TSYY": {
    "since": "2024-12-16",
    "yrs": 2.02,
-   "etf": -16.4,
+   "etf": -16,
    "voo": 13.3,
-   "etfTotal": -30.3,
+   "etfTotal": -29.7,
    "vooTotal": 29.4
   },
   "CONY": {
    "since": "2023-08-14",
    "yrs": 3.36,
-   "etf": -3.9,
+   "etf": -3.5,
    "voo": 17.3,
-   "etfTotal": -12.5,
+   "etfTotal": -11.4,
    "vooTotal": 72
   },
   "ULTY": {
@@ -92,65 +92,65 @@
   "MSTY": {
    "since": "2024-02-19",
    "yrs": 2.85,
-   "etf": -9.8,
+   "etf": -9.3,
    "voo": 15.4,
-   "etfTotal": -25.4,
+   "etfTotal": -24.3,
    "vooTotal": 51.3
   },
   "SMCY": {
    "since": "2024-09-09",
    "yrs": 2.29,
-   "etf": -30.5,
+   "etf": -30,
    "voo": 13,
-   "etfTotal": -56.5,
+   "etfTotal": -55.8,
    "vooTotal": 32.5
   },
   "TSLY": {
    "since": "2022-11-21",
    "yrs": 4.09,
-   "etf": 7.2,
+   "etf": 7.5,
    "voo": 17.1,
-   "etfTotal": 33,
+   "etfTotal": 34.5,
    "vooTotal": 92.6
   },
   "YBIT": {
    "since": "2024-04-22",
    "yrs": 2.67,
-   "etf": -19.2,
+   "etf": -18.9,
    "voo": 16.7,
-   "etfTotal": -43.4,
+   "etfTotal": -43,
    "vooTotal": 52.6
   },
   "PLTY": {
    "since": "2024-10-07",
    "yrs": 2.21,
-   "etf": 63.8,
+   "etf": 65.3,
    "voo": 14,
-   "etfTotal": 198.3,
+   "etfTotal": 204.1,
    "vooTotal": 33.8
   },
   "NVDY": {
    "since": "2023-05-08",
    "yrs": 3.63,
-   "etf": 34.4,
+   "etf": 34.8,
    "voo": 18.6,
-   "etfTotal": 192.3,
+   "etfTotal": 196.2,
    "vooTotal": 86.2
   },
   "AMDY": {
    "since": "2023-09-18",
    "yrs": 3.27,
-   "etf": 40.8,
+   "etf": 41.5,
    "voo": 19.5,
-   "etfTotal": 205.8,
+   "etfTotal": 210.8,
    "vooTotal": 80.6
   },
   "SNOY": {
    "since": "2024-06-10",
    "yrs": 2.54,
-   "etf": 30.9,
+   "etf": 31.7,
    "voo": 14.1,
-   "etfTotal": 98.2,
+   "etfTotal": 101.2,
    "vooTotal": 40.3
   },
   "YMAX": {
@@ -164,49 +164,49 @@
   "PYPY": {
    "since": "2023-09-25",
    "yrs": 3.25,
-   "etf": -0.8,
+   "etf": -0.6,
    "voo": 19.5,
-   "etfTotal": -2.5,
+   "etfTotal": -1.9,
    "vooTotal": 80.6
   },
   "AMZY": {
    "since": "2023-07-24",
    "yrs": 3.42,
-   "etf": 21.7,
+   "etf": 22,
    "voo": 16.3,
-   "etfTotal": 95.9,
+   "etfTotal": 97.4,
    "vooTotal": 69.2
   },
   "GOOY": {
    "since": "2023-07-24",
    "yrs": 3.42,
-   "etf": 13,
+   "etf": 13.3,
    "voo": 16.3,
-   "etfTotal": 52.1,
+   "etfTotal": 53.2,
    "vooTotal": 69.2
   },
   "BABO": {
    "since": "2024-08-05",
    "yrs": 2.39,
-   "etf": -5.9,
+   "etf": -5.5,
    "voo": 13.5,
-   "etfTotal": -13.5,
+   "etfTotal": -12.6,
    "vooTotal": 35.4
   },
   "OARK": {
    "since": "2022-11-21",
    "yrs": 4.09,
-   "etf": 7.8,
+   "etf": 8.1,
    "voo": 17.1,
-   "etfTotal": 35.9,
+   "etfTotal": 37.7,
    "vooTotal": 92.6
   },
   "HOOY": {
    "since": "2025-05-08",
    "yrs": 1.63,
-   "etf": 7.7,
+   "etf": 8.8,
    "voo": 16.3,
-   "etfTotal": 12.8,
+   "etfTotal": 14.8,
    "vooTotal": 28.2
   },
   "LFGY": {
@@ -236,9 +236,9 @@
   "FBY": {
    "since": "2023-07-24",
    "yrs": 3.42,
-   "etf": 17.3,
+   "etf": 17.8,
    "voo": 16.3,
-   "etfTotal": 72.8,
+   "etfTotal": 75.2,
    "vooTotal": 69.2
   },
   "SOXY": {
@@ -252,17 +252,17 @@
   "IWMY": {
    "since": "2023-10-30",
    "yrs": 3.15,
-   "etf": 7.4,
+   "etf": 7.6,
    "voo": 20.9,
-   "etfTotal": 25.3,
+   "etfTotal": 26,
    "vooTotal": 84.6
   },
   "QQQY": {
    "since": "2023-09-11",
    "yrs": 3.29,
-   "etf": 12.1,
+   "etf": 12.3,
    "voo": 19.5,
-   "etfTotal": 45.5,
+   "etfTotal": 46.3,
    "vooTotal": 80.6
   },
   "SPYI": {
@@ -476,9 +476,9 @@
   "BITY": {
    "since": "2025-05-01",
    "yrs": 1.65,
-   "etf": -40.4,
+   "etf": -38.8,
    "voo": 16.3,
-   "etfTotal": -57.3,
+   "etfTotal": -55.4,
    "vooTotal": 28.2
   },
   "BAGY": {
@@ -564,9 +564,9 @@
   "MAGY": {
    "since": "2025-04-23",
    "yrs": 1.67,
-   "etf": 9.9,
+   "etf": 10.2,
    "voo": 19.6,
-   "etfTotal": 17,
+   "etfTotal": 17.7,
    "vooTotal": 36.3
   },
   "TSLW": {
@@ -654,7 +654,7 @@
    "yrs": 15.73,
    "etf": 10.7,
    "voo": 13.3,
-   "etfTotal": 397.6,
+   "etfTotal": 397.5,
    "vooTotal": 617.8
   },
   "DVY": {
@@ -908,9 +908,9 @@
   "BUYW": {
    "since": "2022-09-12",
    "yrs": 4.28,
-   "etf": 10.3,
+   "etf": 10.5,
    "voo": 20,
-   "etfTotal": 52.4,
+   "etfTotal": 53.2,
    "vooTotal": 119.7
   },
   "XLEI": {
@@ -1046,7 +1046,7 @@
    "yrs": 1.88,
    "etf": 9.2,
    "voo": 13.7,
-   "etfTotal": 17.9,
+   "etfTotal": 18,
    "vooTotal": 27.6
   },
   "PDI": {
@@ -1204,9 +1204,9 @@
   "QVAL": {
    "since": "2014-11-01",
    "yrs": 12.15,
-   "etf": 8.9,
+   "etf": 9,
    "voo": 12.9,
-   "etfTotal": 182.6,
+   "etfTotal": 183.8,
    "vooTotal": 338.5
   },
   "JUCY": {
