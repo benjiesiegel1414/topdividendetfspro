@@ -13,6 +13,7 @@
       ["$1B+ AUM", "authorized2026-list.html?l=aum1b"],
       ["Weekly Payers", "authorized2026-list.html?l=weekly"],
       ["Most Stable Payouts", "authorized2026-list.html?l=stable", "NEW"],
+      ["\"Best\" ETFs", "authorized2026-list.html?l=best", "NEW"],
       ["My Watchlist", HOME + "#watchlist"]
     ]],
     ["Research", [

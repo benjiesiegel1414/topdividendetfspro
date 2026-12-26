@@ -119,6 +119,7 @@ td.c-rt::before,td.c-tax::before,td.c-aum::before,td.c-tr::before,td.c-1y::befor
     <a class="tab" data-l="aum1b" href="?l=aum1b">$1B+ AUM</a>
     <a class="tab" data-l="weekly" href="?l=weekly">Weekly Payers</a>
     <a class="tab" data-l="stable" href="?l=stable">Most Stable Payouts</a>
+    <a class="tab" data-l="best" href="?l=best">"Best" ETFs</a>
     <a class="tab" href="authorized2026-outperformers.html">ETFs beating $VOO</a>
   </div>
 </div></section>
@@ -137,7 +138,7 @@ td.c-rt::before,td.c-tax::before,td.c-aum::before,td.c-tr::before,td.c-1y::befor
         <th class="r" data-k="rt">Rating <span class="ar">&#8597;</span></th>
         <th class="r" data-k="yld">Yield <span class="ar">&#8597;</span></th>
         <th class="r" data-k="tr">Total return <span class="ar">&#8597;</span></th>
-        <th class="r" data-k="r1y">1Y return <span class="ar">&#8597;</span></th>
+        <th class="r" data-k="r1y" id="th1y">1Y return <span class="ar">&#8597;</span></th>
         <th class="r" data-k="aum">AUM <span class="ar">&#8597;</span></th>
         <th class="r" data-k="tax">Tax grade <span class="ar">&#8597;</span></th>
         <th class="r" data-k="dec">Price decay <span class="ar">&#8597;</span></th>
@@ -146,7 +147,7 @@ td.c-rt::before,td.c-tax::before,td.c-aum::before,td.c-tr::before,td.c-1y::befor
       <tbody id="body"><tr><td colspan="10" class="empty">Loading live data&hellip;</td></tr></tbody>
     </table>
   </div>
-  <p class="foot">Lists update automatically from the same live data as the terminal. Funds are sorted by Rating (best first) unless you click a column. This page is for informational and educational purposes only and is not financial, investment or tax advice.</p>
+  <p class="foot">Lists update automatically from the same live data as the terminal. Funds are sorted by Rating (best first) unless you click a column or the list says otherwise. This page is for informational and educational purposes only and is not financial, investment or tax advice.</p>
 </main>
 
 <script>
@@ -162,6 +163,8 @@ const LISTS = {
     note: 'Weekly payers are mostly option-income funds with high, variable payouts. Check the Stability Score and price decay before chasing the yield.', f: x => x.freq === 'weekly' },
   stable: { pill: 'Most stable payouts', h1: 'The <span class="acc">most stable payouts.</span>', sub: 'Every fund with a Payout Stability Score of 8 or higher: payouts that held or grew since launch, with a share price that held up.',
     note: 'The Stability Score backtests every payout and the share price since each fund launched. See the Stability Score page or the FAQ for the full method.', f: x => x.st != null && x.st >= 8, sort: 'st' },
+  best: { pill: '"Best" ETFs', h1: 'The <span class="acc">"best" ETFs</span> by annualized return.', sub: 'The 25 funds in the terminal with the highest annualized total return since they started trading: price change plus every distribution, turned into a yearly rate. The list updates on its own as returns change.',
+    note: 'Disclaimer: "best" is in quotes for a reason. These are not necessarily the best ETFs, and nothing here is a recommendation to buy or sell. It is a ranking of past performance only, past performance does not guarantee future results, and many of these funds are young. Funds need at least 1 year of trading to qualify. Do your own research.', f: x => x.ann != null && x.yrs >= 1, sort: 'ann', top: 25 },
   aum1b: { pill: '$1B+ AUM', h1: 'The <span class="acc">billion-dollar club.</span>', sub: 'Every fund in the terminal with at least $1 billion in assets under management. Bigger funds tend to have more trading volume, tighter spreads and a longer runway.',
     note: 'AUM is the total value of everything held in the fund. Size alone does not make a fund a good investment, but very small funds carry a higher risk of being closed.', f: x => x.aum >= 1000, sort: 'aum' }
 };
@@ -172,6 +175,8 @@ document.getElementById('h1').innerHTML = L.h1;
 document.getElementById('sub').textContent = L.sub;
 document.getElementById('note').textContent = L.note;
 document.title = L.pill + ' | Top Dividend ETFs PRO Terminal';
+const ANN = key === 'best';
+if (ANN) { document.getElementById('th1y').innerHTML = 'Annualized return <span class="ar">&#8597;</span>'; document.getElementById('th1y').dataset.k = 'ann'; document.getElementById('note').style.cssText = 'border-color:#f0b400;background:#fffaf0;color:#5b4a1a;text-align:left'; }
 document.querySelectorAll('.tab[data-l]').forEach(t => t.classList.toggle('on', t.dataset.l === key));
 
 const R = ['A+','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F'];
@@ -191,14 +196,18 @@ Promise.all([
   if (ret && ret.asOf) { const d = new Date(ret.asOf + 'T12:00:00'); if (!isNaN(d)) document.getElementById('asOf').textContent = 'Updated ' + d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
   ALL = csv.trim().split('\n').slice(1).map(l => l.split(',').map(x => x.trim().replace(/^"|"$/g, ''))).filter(c => c.length >= 12 && c[0]).map(c => ({
     sym: c[0], name: c[1], yld: parseFloat(c[3]) || 0, tax: (c[4] || '').toUpperCase(), aum: aumNum(c[6]), tr: parseFloat(c[7]), dec: (c[8] || '').toUpperCase(),
-    rt: (c[11] || '').toUpperCase(), freq: (c[10] || '').toLowerCase(), st: ST[c[0]] && ST[c[0]].score ? ST[c[0]].score : null, r1y: RET[c[0]] && RET[c[0]].r1y != null ? RET[c[0]].r1y : null
-  })).filter(L.f);
+    inc: c[9], rt: (c[11] || '').toUpperCase(), freq: (c[10] || '').toLowerCase(), st: ST[c[0]] && ST[c[0]].score ? ST[c[0]].score : null, r1y: RET[c[0]] && RET[c[0]].r1y != null ? RET[c[0]].r1y : null
+  }));
+  ALL.forEach(x => { const m = /^(\d{1,2})[\/-](\d{1,2})[\/-](\d{2,4})$/.exec(String(x.inc || '').trim()); x.ann = null; x.yrs = 0;
+    if (m && !isNaN(x.tr)) { const d = new Date(+(m[3].length === 2 ? '20' + m[3] : m[3]), +m[1] - 1, +m[2]); x.yrs = (Date.now() - d) / (864e5 * 365.25); const g = 1 + x.tr / 100; if (x.yrs > 0 && g > 0) x.ann = (Math.pow(g, 1 / x.yrs) - 1) * 100; } });
+  ALL = ALL.filter(x => x.sym.toUpperCase() !== 'VOO' || !L.top).filter(L.f);
+  if (L.top) ALL = ALL.sort((a, b) => b.ann - a.ann).slice(0, L.top);
   render();
 }).catch(() => { document.getElementById('body').innerHTML = '<tr><td colspan="10" class="empty">Unable to load the data. Please refresh the page.</td></tr>'; });
 
 function rIdx(r) { const i = R.indexOf(r); return i < 0 ? 99 : i; }
 function render() {
-  const get = { sym: x => x.sym, rt: x => rIdx(x.rt), yld: x => x.yld, tr: x => isNaN(x.tr) ? -1e9 : x.tr, r1y: x => x.r1y == null ? -1e9 : x.r1y, aum: x => x.aum || 0, tax: x => x.tax || 'Z', dec: x => x.dec, st: x => x.st == null ? -1 : x.st }[sortK];
+  const get = { sym: x => x.sym, rt: x => rIdx(x.rt), yld: x => x.yld, tr: x => isNaN(x.tr) ? -1e9 : x.tr, r1y: x => x.r1y == null ? -1e9 : x.r1y, aum: x => x.aum || 0, tax: x => x.tax || 'Z', dec: x => x.dec, st: x => x.st == null ? -1 : x.st, ann: x => x.ann == null ? -1e9 : x.ann }[sortK];
   const rows = ALL.slice().sort((a, b) => { const A = get(a), B = get(b); if (A !== B) return (A > B ? 1 : -1) * sortDir; return b.yld - a.yld; });
   document.getElementById('count').textContent = rows.length + ' fund' + (rows.length === 1 ? '' : 's');
   document.getElementById('body').innerHTML = rows.length ? rows.map((x, i) => `
@@ -208,7 +217,7 @@ function render() {
       <td class="r c-edge c-rtv"><span class="rt rt-${esc((x.rt || 'c')[0].toLowerCase())}">${esc(x.rt || '-')}</span></td>
       <td class="r c-yld" data-l="Yield">${x.yld ? x.yld.toFixed(1) + '%' : '-'}</td>
       <td class="r c-tr ${x.tr >= 0 ? 'pos' : 'neg'}" data-l="Total return">${isNaN(x.tr) ? '-' : pct(x.tr)}</td>
-      <td class="r c-1y ${x.r1y == null ? '' : x.r1y >= 0 ? 'pos' : 'neg'}" data-l="1Y return">${x.r1y == null ? 'Under 1 yr' : pct(x.r1y)}</td>
+      ${ANN ? `<td class="r c-1y ${x.ann >= 0 ? 'pos' : 'neg'}" data-l="Annualized return"><b>${pct(x.ann)}</b> <span class="nm" style="display:inline">over ${x.yrs.toFixed(1)} yrs</span></td>` : `<td class="r c-1y ${x.r1y == null ? '' : x.r1y >= 0 ? 'pos' : 'neg'}" data-l="1Y return">${x.r1y == null ? 'Under 1 yr' : pct(x.r1y)}</td>`}
       <td class="r c-aum" data-l="AUM">${fmtAum(x.aum)}</td>
       <td class="r c-tax" data-l="Tax grade">${esc(x.tax || '-')}</td>
       <td class="r c-dec ${x.dec === 'NO' ? 'dec-no' : 'dec-yes'}" data-l="Price decay">${esc(x.dec || '-')}</td>
