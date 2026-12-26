@@ -21,6 +21,9 @@
       ["Yield & Return Trends", "trends.html"],
       ["ETFs beating $VOO", "authorized2026-outperformers.html"]
     ]],
+    ["Tools", [
+      ["Compare ETFs", "authorized2026-compare.html", "NEW"]
+    ]],
     ["Discover", [
       ["Upcoming Income ETFs", "authorized2026-upcoming.html", "NEW"]
     ]],
@@ -28,7 +31,6 @@
       ["Income Backtester", null, "SOON"],
       ["Income Planner", null, "SOON"],
       ["Payout Calendar", null, "SOON"],
-      ["Compare ETFs", null, "SOON"],
       ["Payout Alerts", null, "SOON"]
     ]]
   ];

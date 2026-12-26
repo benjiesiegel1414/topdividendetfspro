@@ -7,6 +7,8 @@
     { t: "PRO Terminal", s: "All ETFs, filters and ratings", u: "authorized2026.html", k: "home terminal all etfs screener table" },
     { t: "Yield & Return Trends", s: "Distribution raises, cuts and movers", u: "trends.html", k: "trends movers raise cut yield change" },
     { t: "ETFs beating $VOO", s: "Outperformed $VOO since inception", u: "authorized2026-outperformers.html", k: "top performing outperform voo s&p 500 beat best" },
+    { t: "Compare ETFs", s: "Up to 4 funds side by side", u: "authorized2026-compare.html", k: "compare vs versus side by side tool" },
+    { t: "\"Best\" ETFs", s: "Top 25 by annualized return", u: "authorized2026-list.html?l=best", k: "best top performing annualized return highest" },
     { t: "No Price Decay", s: "Share price at or above where it launched", u: "authorized2026-list.html?l=nodecay", k: "no price decay nav erosion" },
     { t: "Top Graded ETFs", s: "Every fund rated A+ or A", u: "authorized2026-list.html?l=top", k: "top graded best rated a+ grade rating" },
     { t: "Stability Score", s: "Every fund scored 1 to 10 on payout stability", u: "authorized2026-stability.html", k: "stability stable steady payout score consistent cuts" },
