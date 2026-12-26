@@ -1461,7 +1461,7 @@
 .lp-st:after{content:"";position:absolute;left:-3px;top:0;width:3px;height:0;background:#0F766E}
 .lp-st.on:after{height:100%;transition:height var(--lp-dur,5s) linear}
 .lp-st.on.lp-hold:after{transition:none}
-.lp-st .lp-new{background:#DCFCE7;color:#166534;font:900 10.5px 'Lato',Arial,sans-serif;letter-spacing:.1em;padding:3px 7px;border-radius:6px;vertical-align:middle;margin-left:6px}
+.lp-st .lp-new,.lp-live .lp-new{background:#DCFCE7;color:#166534;font:900 10.5px 'Lato',Arial,sans-serif;letter-spacing:.1em;padding:3px 7px;border-radius:6px;vertical-align:middle;margin-left:6px}
 .lp-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
 .lp-cd{background:#fff;border:1px solid #E2E8F0;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(15,23,42,.08);transition:transform .25s,box-shadow .25s}
 .lp-cd:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(15,23,42,.14)}
@@ -1472,6 +1472,7 @@
 .lp-cd p{padding:0 20px 20px;color:#64748B;font-size:15px;line-height:1.5}
 .lp-soon{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
 .lp-soon span{border:1.5px dashed #CBD5E1;border-radius:12px;padding:12px 18px;font-weight:900;font-size:15px;color:#64748B;background:#fff}
+.lp-soon.lp-live span{border:1.5px solid #0f9f6e;color:#0F172A;display:inline-flex;align-items:center;gap:8px}
 .lp-mid{text-align:center;margin:54px 0 10px}
 .lp-rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .lp-rv.lp-in{opacity:1;transform:none}
@@ -1599,8 +1600,11 @@
         <div class="lp-cd lp-rv"><div class="lp-im"><picture><img src="/img/lp/trends-c.webp" alt="Yield and return trends inside PRO" width="900" height="679" loading="lazy" decoding="async"></picture></div><h3>Yield &amp; return trends</h3><p>Every raise and cut, and by how much.</p></div>
         <div class="lp-cd lp-rv"><div class="lp-im"><picture><img src="/img/lp/beating-voo-c.webp" alt="ETFs beating VOO inside PRO" width="900" height="679" loading="lazy" decoding="async"></picture></div><h3>ETFs beating $VOO</h3><p>Funds with a higher annualized return than $VOO since launch.</p></div>
     </div>
-    <h3 class="lp-o" style="text-align:center;margin-top:56px;font-size:24px;color:#0F172A">Coming soon for members</h3>
-    <div class="lp-soon"><span>Income Backtester</span><span>Income Planner</span><span>Payout Calendar</span><span>Compare ETFs</span><span>Payout Alerts</span></div>
+    <h3 class="lp-o" style="text-align:center;margin-top:56px;font-size:24px;color:#0F172A">Just added for members</h3>
+    <div class="lp-soon lp-live"><span>Compare ETFs <em class="lp-new" style="font-style:normal">NEW</em></span><span>"Best" ETFs list <em class="lp-new" style="font-style:normal">NEW</em></span></div>
+    <p style="text-align:center;margin:14px auto 0;max-width:620px;color:#475569;font-size:16px;line-height:1.55">Compare up to 4 funds side by side: yield, returns, price decay, payout stability and fees. Plus a running list of the 25 funds with the highest annualized return.</p>
+    <h3 class="lp-o" style="text-align:center;margin-top:44px;font-size:24px;color:#0F172A">Coming soon for members</h3>
+    <div class="lp-soon"><span>Income Backtester</span><span>Income Planner</span><span>Payout Calendar</span><span>Payout Alerts</span></div>
     <div class="lp-mid"><a href="#pricing" class="cta-btn">Get Instant Access Now →</a><span class="cta-sub dark">🔒 Instant access after checkout</span></div>
 </section>
 
