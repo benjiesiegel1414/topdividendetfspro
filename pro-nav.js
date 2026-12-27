@@ -22,14 +22,14 @@
       ["ETFs beating $VOO", "authorized2026-outperformers.html"]
     ]],
     ["Tools", [
-      ["Compare ETFs", "authorized2026-compare.html", "NEW"]
+      ["Compare ETFs", "authorized2026-compare.html", "NEW"],
+      ["Income Planner", "authorized2026-planner.html", "NEW"]
     ]],
     ["Discover", [
       ["Upcoming Income ETFs", "authorized2026-upcoming.html", "NEW"]
     ]],
     ["Coming soon", [
       ["Income Backtester", null, "SOON"],
-      ["Income Planner", null, "SOON"],
       ["Payout Calendar", null, "SOON"],
       ["Payout Alerts", null, "SOON"]
     ]]

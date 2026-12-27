@@ -7,6 +7,7 @@
     { t: "PRO Terminal", s: "All ETFs, filters and ratings", u: "authorized2026.html", k: "home terminal all etfs screener table" },
     { t: "Yield & Return Trends", s: "Distribution raises, cuts and movers", u: "trends.html", k: "trends movers raise cut yield change" },
     { t: "ETFs beating $VOO", s: "Outperformed $VOO since inception", u: "authorized2026-outperformers.html", k: "top performing outperform voo s&p 500 beat best" },
+    { t: "Income Planner", s: "Project monthly income from a mix of funds", u: "authorized2026-planner.html", k: "income planner calculator monthly income goal projection" },
     { t: "Compare ETFs", s: "Up to 4 funds side by side", u: "authorized2026-compare.html", k: "compare vs versus side by side tool" },
     { t: "\"Best\" ETFs", s: "Top 25 by annualized return", u: "authorized2026-list.html?l=best", k: "best top performing annualized return highest" },
     { t: "No Price Decay", s: "Share price at or above where it launched", u: "authorized2026-list.html?l=nodecay", k: "no price decay nav erosion" },
