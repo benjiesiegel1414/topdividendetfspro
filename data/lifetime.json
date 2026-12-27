@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:18:31.080Z",
+ "updated": "2026-12-27T23:03:12.300Z",
  "tiers": [
   {
    "id": "t1",
@@ -13,7 +13,7 @@
   {
    "id": "t2",
    "price": "97",
-   "limit": 119,
+   "limit": 124,
    "sold": 114,
    "active": true,
    "plink": "plink_1UO9eiJqR7lI8PK9TRAnQkq9",
