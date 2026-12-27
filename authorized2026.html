@@ -87,6 +87,12 @@
             z-index: 100;
         }
 
+        /* invitation to the new member login (old link page only) */
+        .mem-in { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); display: inline-flex; align-items: center; gap: 6px; background: linear-gradient(135deg, #FFD700, #FFA500); color: #0f3d38; border: 2px solid #FF8C00; border-radius: 999px; padding: 9px 16px; font: 700 14.5px/1.2 Lato, Arial, sans-serif; text-decoration: none; white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,.18); transition: transform .15s; }
+        .mem-in:hover { transform: translateY(-50%) scale(1.03); }
+        .mem-in b { font-weight: 900; }
+        @media (max-width: 1560px) { .mem-in { position: static; transform: none; margin-top: 8px; font-size: 13.5px; padding: 7px 14px; } .mem-in:hover { transform: scale(1.03); } }
+
         .logo { 
             font-size: clamp(26px, 7vw, 42px); 
             font-weight: 900; 
@@ -1064,6 +1070,7 @@
     <!-- ==================== HEADER ==================== -->
     <header>
         <div class="logo">Top Dividend ETFs PRO 📈🏆 </div>
+        <!--old-only--><a class="mem-in" href="/login" onclick="try{gtag('event','member_login_cta')}catch(e){}"><b>PRO members:</b> set up your new login <span aria-hidden="true">&rarr;</span></a><!--/old-only-->
     </header>
 
     <!-- ==================== HERO (terminal welcome) ==================== -->
