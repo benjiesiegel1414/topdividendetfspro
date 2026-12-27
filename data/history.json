@@ -45404,5 +45404,12 @@
       "yield": 9.3,
       "totalReturn": 30
     }
+  ],
+  "PBP": [
+    {
+      "date": "2026-12-27",
+      "yield": 9.8,
+      "totalReturn": 164
+    }
   ]
 }
