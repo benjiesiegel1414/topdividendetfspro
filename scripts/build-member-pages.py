@@ -25,6 +25,7 @@ def out_name(f):
 pages = sorted(glob.glob('authorized2026*.html')) + ['trends.html']
 for f in pages:
     t = relink(open(f, encoding='utf-8').read())
+    t = re.sub(r'<!--old-only-->.*?<!--/old-only-->', '', t, flags=re.S)   # parts meant only for the old link page
     if 'id="proGate"' in t: sys.exit(f + ': already gated?')
     m = re.search(r'<head[^>]*>', t)
     if not m: sys.exit(f + ': no <head>')
