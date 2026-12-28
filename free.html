@@ -893,7 +893,8 @@
                 padding: 16px 20px;
             }
         }
-    </style>
+    .video-wrapper video{position:absolute;inset:0;width:100%;height:100%;display:block;background:#0f172a}
+</style>
 </head>
 <body>
 
@@ -954,7 +955,7 @@
         <!-- Right Video -->
         <div class="hero-video">
             <div class="video-wrapper">
-                <iframe src="https://www.youtube.com/embed/ks-ETDCl5vs?si=pOFSa7vDk90dr2v9" title="Top Dividend ETFs Pro Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <video controls playsinline preload="metadata" poster="/video/pro-demo-2027.jpg" title="Top Dividend ETFs PRO demo" onplay="try{gtag('event','demo_video_play')}catch(e){}"><source src="/video/pro-demo-2027.mp4" type="video/mp4">Your browser does not support video. <a href="/video/pro-demo-2027.mp4">Watch the demo here</a>.</video>
             </div>
             <div class="video-caption">See Inside TopDividendETFsPRO.com Here!</div>
         </div>
