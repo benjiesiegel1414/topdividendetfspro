@@ -36,6 +36,29 @@
     ]]
   ];
 
+  // One small line icon per menu item (keyed by its label). Items without one fall back to a dot.
+  var ICONS = {
+    "All ETFs": '<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>',
+    "No Price Decay": '<path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="M9 12l2.2 2.2L15.2 10"/>',
+    "Top Graded ETFs": '<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/>',
+    "$1B+ AUM": '<path d="M3 10l9-6 9 6"/><path d="M5.5 10v8M10 10v8M14 10v8M18.5 10v8M3 21h18"/>',
+    "Weekly Payers": '<rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M8 14h3"/>',
+    "Most Stable Payouts": '<path d="M4 20h16M6.5 20v-8M11 20v-8M15.5 20v-8M20 20"/><path d="M4 8h16"/>',
+    "\"Best\" ETFs": '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4"/>',
+    "My Watchlist": '<path d="M6.5 4h11v16.5l-5.5-4-5.5 4z"/>',
+    "Stability Score": '<path d="M4 17a8 8 0 0 1 16 0"/><path d="M12 17l4-5.5"/><circle cx="12" cy="17" r="1"/>',
+    "Yield & Return Trends": '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+    "ETFs beating $VOO": '<path d="M12 18V5M6.5 10.5L12 5l5.5 5.5M5 21h14"/>',
+    "Compare ETFs": '<path d="M7.5 20V4M4.5 7l3-3 3 3M16.5 4v16M13.5 17l3 3 3-3"/>',
+    "Income Planner": '<rect x="5.5" y="3" width="13" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/>',
+    "ETF Value Tool": '<path d="M12 4v16M8 20h8M5 7h14"/><path d="M6 7l-3 7h6zM18 7l-3 7h6z"/>',
+    "Upcoming Income ETFs": '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+    "Income Backtester": '<path d="M3.5 12a8.5 8.5 0 1 0 2.8-6.3"/><path d="M3.5 4v5h5M12 8v4l3 2"/>',
+    "Payout Calendar": '<rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>',
+    "Payout Alerts": '<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>'
+  };
+  function ico(name) { return ICONS[name] ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + "</svg>" : "<i></i>"; }
+
   var file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
   var params = new URLSearchParams(location.search);
   function isActive(href) {
@@ -62,6 +85,7 @@
     + ".pn-i{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;text-decoration:none!important;font-size:14px;font-weight:500;color:#1e293b!important;line-height:1.3}"
     + "a.pn-i:hover{background:#f1f5f9}"
     + ".pn-i i{width:6px;height:6px;border-radius:50%;background:#cbd5e1;flex:none}"
+    + ".pn-i svg{width:17px;height:17px;flex:none;color:#64748b}.pn-i.on svg{color:#0f766e}.pn-i.soon svg{color:#cbd5e1}a.pn-i:hover svg{color:#0f766e}"
     + ".pn-i.on{background:#e6f4f1;color:#0f5e57!important;font-weight:700}.pn-i.on i{background:#0f766e}"
     + ".pn-i.soon{color:#94a3b8!important;cursor:default}"
     + ".pn-i span{flex:1}"
@@ -91,8 +115,8 @@
       html += '<div class="pn-g"><div class="pn-h">' + esc(g[0]) + '</div>';
       g[1].forEach(function (it) {
         var badge = it[2] ? '<em class="pn-b' + (it[2] === "SOON" ? " s" : "") + '" style="font-style:normal">' + it[2] + "</em>" : "";
-        if (!it[1]) html += '<div class="pn-i soon" aria-disabled="true"><i></i><span>' + esc(it[0]) + "</span>" + badge + "</div>";
-        else html += '<a class="pn-i' + (isActive(it[1]) ? " on" : "") + '" href="' + it[1] + '"' + (isActive(it[1]) ? ' aria-current="page"' : "") + "><i></i><span>" + esc(it[0]) + "</span>" + badge + "</a>";
+        if (!it[1]) html += '<div class="pn-i soon" aria-disabled="true">' + ico(it[0]) + '<span>' + esc(it[0]) + "</span>" + badge + "</div>";
+        else html += '<a class="pn-i' + (isActive(it[1]) ? " on" : "") + '" href="' + it[1] + '"' + (isActive(it[1]) ? ' aria-current="page"' : "") + ">" + ico(it[0]) + "<span>" + esc(it[0]) + "</span>" + badge + "</a>";
       });
       html += "</div>";
     });
