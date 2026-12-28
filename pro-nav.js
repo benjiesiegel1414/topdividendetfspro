@@ -23,7 +23,8 @@
     ]],
     ["Tools", [
       ["Compare ETFs", "authorized2026-compare.html", "NEW"],
-      ["Income Planner", "authorized2026-planner.html", "NEW"]
+      ["Income Planner", "authorized2026-planner.html", "NEW"],
+      ["ETF Value Tool", "authorized2026-value.html", "NEW"]
     ]],
     ["Discover", [
       ["Upcoming Income ETFs", "authorized2026-upcoming.html", "NEW"]

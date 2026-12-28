@@ -23,7 +23,8 @@
     ]],
     ["Tools", [
       ["Compare ETFs", "terminal-compare", "NEW"],
-      ["Income Planner", "terminal-planner", "NEW"]
+      ["Income Planner", "terminal-planner", "NEW"],
+      ["ETF Value Tool", "terminal-value", "NEW"]
     ]],
     ["Discover", [
       ["Upcoming Income ETFs", "terminal-upcoming", "NEW"]
