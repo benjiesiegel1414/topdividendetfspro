@@ -157,6 +157,29 @@ tbody tr:last-child td{border-bottom:none}
 .il{max-height:640px;overflow-y:auto}
 @media (max-width:860px){.inbox.pick .il{display:block}.inbox.pick .ir{display:none}.bk{display:inline-block!important}}
 .bk{display:none;border:0;background:none;color:var(--teal);font:600 14px 'Inter Tight',sans-serif;cursor:pointer;padding:0 8px 0 0}
+
+.demo{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.demo-top{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid var(--line);background:#fcfdfd}
+.demo-top b{display:block;font-size:14.5px}.demo-top span{font-size:12px;color:var(--dim)}
+.demo-re{margin-left:auto;border:1px solid var(--line2);background:#fff;border-radius:99px;padding:6px 13px;font:600 12.5px 'Inter Tight',sans-serif;color:var(--muted);cursor:pointer}
+.demo-re:hover{border-color:var(--mint);color:var(--text)}
+.demo-msgs{height:430px;min-height:0;max-height:none;overflow-y:auto;scroll-behavior:smooth;padding:16px 14px 10px}
+.demo-msgs .who{font-size:11px;font-weight:600;color:var(--dim);margin:8px 8px 2px}.demo-msgs .who.r{align-self:flex-end}
+.demo-msgs .b{animation:popIn .28s cubic-bezier(.2,.9,.3,1.2) both;transform-origin:0 100%}
+.demo-msgs .b.me{transform-origin:100% 100%}
+@keyframes popIn{from{opacity:0;transform:scale(.86) translateY(8px)}to{opacity:1;transform:none}}
+.dots{align-self:flex-start;background:#eef1f4;border-radius:20px;border-bottom-left-radius:6px;padding:12px 14px;display:inline-flex;gap:4px;animation:popIn .2s both}
+.dots i{width:7px;height:7px;border-radius:50%;background:#94a3b8;animation:dotB 1.1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dotB{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.demo-in{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:10px 12px;background:#fff}
+.demo-in span{flex:1;min-height:40px;border:1px solid var(--line2);border-radius:20px;padding:9px 14px;font-size:14.5px;line-height:1.45;color:var(--text);white-space:pre-wrap}
+.demo-in span:empty::before{content:'Ask Benjie anything...';color:#94a3b8}
+.demo-in span.typing::after{content:'';display:inline-block;width:1.5px;height:1.05em;background:var(--teal);margin-left:1px;vertical-align:-2px;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.demo-in i{width:38px;height:38px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19V5M5.5 11.5L12 5l6.5 6.5'/%3E%3C/svg%3E") center/18px no-repeat;flex:none;opacity:.55;transition:opacity .2s,transform .15s}
+.demo-in i.go{opacity:1}.demo-in i.hit{transform:scale(.86)}
+@media (max-width:860px){.demo-msgs{height:380px}}
 </style>
 </head>
 <body>
@@ -182,19 +205,13 @@ tbody tr:last-child td{border-bottom:none}
       <div><b>Same business day</b><span>I reply right here in your chat the same business day.</span></div>
     </div></div>
     <div class="card blk"><h2>Things members ask about</h2><div class="topics"><span>How I pick income ETFs</span><span>Price decay and NAV erosion</span><span>Covered call funds</span><span>Weekly vs. monthly payers</span><span>Reinvesting dividends</span><span>Yield vs. total return</span><span>Reading the terminal data</span><span>How I reached financial freedom at 31</span><span>Running an online business</span><span>Anything else on your mind</span></div></div>
-    <div class="card blk"><h2>What a chat looks like</h2><p style="font-size:13.5px;margin-bottom:12px!important">A few examples of the kind of back and forth you can expect.</p>
-      <div class="msgs" style="min-height:0;max-height:none;border-radius:14px;border:1px solid var(--line)">
-        <div class="b me">What's your long-term goal when it comes to dividend investing?</div>
-        <div class="b him">I want to be able to provide for my family and take care of others with my monthly dividend income. Everything I do with my portfolio points back to that.</div>
-        <div class="b me">Is it normal for a covered call ETF's price to slowly drop even when the market is up?</div>
-        <div class="b him">It can be, and it is the first thing I check. When a fund pays out more than it earns, the share price drifts down over time. Open the fund in the terminal and compare its price return with its total return. If total return is solid, the payout is real. If both are sliding, that is price decay.</div>
-        <div class="b me">What do you look at first when you open a new income ETF?</div>
-        <div class="b him">Total return and price decay before the yield. A big yield is easy to advertise. What I care about is whether the share price has held up since launch and whether the payout has been steady. The Stability Score in the terminal is built for exactly that.</div>
-        <div class="b me">Weekly, monthly or quarterly payers. Does it matter?</div>
-        <div class="b him">For me it is mostly about how the income lines up with real life. Monthly and weekly payouts are easier to plan around, but how often a fund pays says nothing about how good it is. I look at the fund first and the schedule second.</div>
-        <div class="b me">Not an investing question, but how did you grow your X account?</div>
-        <div class="b him">Posting every single day for years and sharing real numbers. Happy to talk through what worked and what was a waste of time.</div>
-      </div></div>
+    <div class="card blk"><h2>What a chat looks like</h2><p style="font-size:13.5px;margin-bottom:12px!important">An example of the back and forth. Alex is a made-up member; the replies are how I answer.</p>
+      <div class="demo" id="demo" aria-label="Example chat between a member and Benjie">
+        <div class="demo-top"><div class="av sm"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.4" r="4.3"/><path d="M3.6 21.5c.5-5 4-7.9 8.4-7.9s7.9 2.9 8.4 7.9z"/></svg></div><div><b>Benjie</b><span id="demoStat">Replies the same business day</span></div><button type="button" class="demo-re" id="demoRe" hidden>Replay</button></div>
+        <div class="msgs demo-msgs" id="demoMsgs"></div>
+        <div class="demo-in"><span id="demoType"></span><i></i></div>
+      </div>
+      <script type="application/json" id="demoData">[["me", "What's your long-term goal when it comes to dividend investing?"], ["him", "I want to be able to provide for my family and take care of others with my monthly dividend income. Everything I do with my portfolio points back to that."], ["me", "Is it normal for a covered call ETF's price to slowly drop even when the market is up?"], ["him", "It can be, and it is the first thing I check. When a fund pays out more than it earns, the share price drifts down over time. Open the fund in the terminal and compare its price return with its total return. If total return is solid, the payout is real. If both are sliding, that is price decay."], ["me", "What do you look at first when you open a new income ETF?"], ["him", "Total return and price decay before the yield. A big yield is easy to advertise. What I care about is whether the share price has held up since launch and whether the payout has been steady. The Stability Score in the terminal is built for exactly that."], ["me", "Weekly, monthly or quarterly payers. Does it matter?"], ["him", "For me it is mostly about how the income lines up with real life. Monthly and weekly payouts are easier to plan around, but how often a fund pays says nothing about how good it is. I look at the fund first and the schedule second."], ["me", "Not an investing question, but how did you grow your X account?"], ["him", "Posting every single day for years and sharing real numbers. Happy to talk through what worked and what was a waste of time."]]</script></div>
     <div class="card warn blk legal"><h2>Please read: this is not financial advice</h2><p>Nothing here is financial, investment, tax or legal advice. Benjie is not a registered investment adviser or broker and does not know your full financial situation. Replies are his personal opinions and general education only, and are never a recommendation to buy, sell or hold any security. You are responsible for your own investment decisions.</p><p>I can talk through how I think about funds, strategies and the data in the terminal. I cannot tell you what to buy or sell, or review your personal portfolio and tell you what to do with it. For advice that fits your situation, talk to a licensed financial professional.</p><p>Ask Benjie is a one-time, non-refundable purchase. By unlocking it you agree that all sales are final.</p><p>Investing involves risk, including loss of principal. Past performance does not guarantee future results. Data may be delayed or inaccurate.</p></div>
   </div>
   <div class="card buy">
@@ -365,6 +382,44 @@ tbody tr:last-child td{border-bottom:none}
     });
     list(); setInterval(function () { if (!document.hidden) { list(); thread(); } }, 30000);
   }
+})();
+</script>
+
+<script>
+/* Example chat on the landing page: the member's message is typed into the box, sent, then Benjie "types" and replies. */
+(function () {
+  var box = document.getElementById("demoMsgs"); if (!box) return;
+  var D = JSON.parse(document.getElementById("demoData").textContent).map(function (r) { var d = document.createElement("div"); d.innerHTML = r[1]; return { me: r[0] === "me", text: d.textContent }; });
+  var type = document.getElementById("demoType"), send = document.querySelector(".demo-in i"), re = document.getElementById("demoRe"), stat = document.getElementById("demoStat");
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, run = 0, started = false;
+  function add(html) { var d = document.createElement("div"); d.innerHTML = html; var el = d.firstChild; box.appendChild(el); box.scrollTop = box.scrollHeight; return el; }
+  function esc(s) { return s.replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+  function bubble(m, i) { if (!i || D[i - 1].me !== m.me) add('<div class="who' + (m.me ? " r" : "") + '">' + (m.me ? "Alex, PRO member" : "Benjie") + "</div>"); add('<div class="b ' + (m.me ? "me" : "him") + '">' + esc(m.text) + "</div>"); }
+  function all() { box.innerHTML = ""; D.forEach(bubble); box.scrollTop = 0; re.hidden = false; }
+  var wait = function (ms, id) { return new Promise(function (ok) { setTimeout(function () { ok(id === run); }, ms); }); };
+  async function play() {
+    var id = ++run; box.innerHTML = ""; type.textContent = ""; re.hidden = true;
+    for (var i = 0; i < D.length; i++) {
+      var m = D[i];
+      if (m.me) {
+        type.classList.add("typing"); send.classList.add("go");
+        for (var c = 1; c <= m.text.length; c++) { type.textContent = m.text.slice(0, c); if (!(await wait(m.text[c - 1] === " " ? 34 : 22, id))) return; }
+        if (!(await wait(380, id))) return;
+        send.classList.add("hit"); type.textContent = ""; type.classList.remove("typing"); bubble(m, i);
+        if (!(await wait(160, id))) return; send.classList.remove("hit", "go");
+        if (!(await wait(650, id))) return;
+      } else {
+        stat.textContent = "Benjie is typing..."; var dots = add('<div class="dots"><i></i><i></i><i></i></div>');
+        if (!(await wait(Math.min(2600, 900 + m.text.length * 9), id))) return;
+        dots.remove(); stat.textContent = "Replies the same business day"; bubble(m, i);
+        if (!(await wait(1500, id))) return;
+      }
+    }
+    re.hidden = false;
+  }
+  re.addEventListener("click", play);
+  if (reduce || !("IntersectionObserver" in window)) { all(); return; }
+  new IntersectionObserver(function (es, io) { if (es[0].isIntersecting && !started) { started = true; io.disconnect(); play(); } }, { threshold: 0.35 }).observe(document.getElementById("demo"));
 })();
 </script>
 <script src="pro-search.js" defer></script>
