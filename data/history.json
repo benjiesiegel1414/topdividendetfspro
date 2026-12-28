@@ -45411,5 +45411,12 @@
       "yield": 9.8,
       "totalReturn": 164
     }
+  ],
+  "EFAV": [
+    {
+      "date": "2026-12-27",
+      "yield": 3.8,
+      "totalReturn": 188
+    }
   ]
 }
