@@ -894,6 +894,18 @@
             }
         }
     .video-wrapper video{position:absolute;inset:0;width:100%;height:100%;display:block;background:#0f172a}
+
+.vp{position:relative;background:#0f172a;line-height:0}
+.vp{position:absolute;inset:0}
+.vp video{width:100%;height:100%;display:block;background:#0f172a;cursor:pointer}
+.vp-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:104px;height:72px;border:0;border-radius:20px;background:#0f766e;color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 14px 40px rgba(15,23,42,.45),0 0 0 0 rgba(20,184,166,.55);animation:vpPulse 2.2s ease-out infinite;transition:transform .18s ease,background .18s ease;padding:0}
+.vp-btn svg{width:34px;height:34px;margin-left:5px}
+.vp:hover .vp-btn{transform:translate(-50%,-50%) scale(1.08);background:#0d9488}
+.vp-lbl{position:absolute;left:50%;top:calc(50% + 54px);transform:translateX(-50%);font:700 14px/1 'Lato',system-ui,sans-serif;color:#fff;background:rgba(15,23,42,.72);border-radius:99px;padding:8px 14px;white-space:nowrap;pointer-events:none}
+.vp.playing .vp-btn,.vp.playing .vp-lbl{display:none}
+@keyframes vpPulse{0%{box-shadow:0 14px 40px rgba(15,23,42,.45),0 0 0 0 rgba(20,184,166,.55)}70%{box-shadow:0 14px 40px rgba(15,23,42,.45),0 0 0 22px rgba(20,184,166,0)}100%{box-shadow:0 14px 40px rgba(15,23,42,.45),0 0 0 0 rgba(20,184,166,0)}}
+@media (max-width:640px){.vp-btn{width:76px;height:54px;border-radius:15px}.vp-btn svg{width:26px;height:26px}.vp-lbl{top:calc(50% + 42px);font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){.vp-btn{animation:none}}
 </style>
 </head>
 <body>
@@ -955,7 +967,7 @@
         <!-- Right Video -->
         <div class="hero-video">
             <div class="video-wrapper">
-                <video controls playsinline preload="metadata" poster="/video/pro-demo-2027.jpg" title="Top Dividend ETFs PRO demo" onplay="try{gtag('event','demo_video_play')}catch(e){}"><source src="/video/pro-demo-2027.mp4" type="video/mp4">Your browser does not support video. <a href="/video/pro-demo-2027.mp4">Watch the demo here</a>.</video>
+                <div class="vp"><video playsinline preload="metadata" poster="/video/pro-demo-2027.jpg" title="Top Dividend ETFs PRO demo"><source src="/video/pro-demo-2027.mp4" type="video/mp4">Your browser does not support video. <a href="/video/pro-demo-2027.mp4">Watch the demo here</a>.</video><button class="vp-btn" type="button" aria-label="Play the demo video"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.500 3.64A1 1 0 0 0 7 4.5z"/></svg></button><span class="vp-lbl">Watch the 90-second demo</span></div>
             </div>
             <div class="video-caption">See Inside TopDividendETFsPRO.com Here!</div>
         </div>
@@ -1191,5 +1203,12 @@
 </script>
 
 <script src="/lifetime-tiers.js" defer></script>
+<script>
+/* Demo video: big play button until the visitor starts it, then the normal controls */
+(function(){[].forEach.call(document.querySelectorAll('.vp'),function(w){var v=w.querySelector('video');if(!v)return;
+function go(){w.classList.add('playing');v.controls=true;var p=v.play();if(p&&p.catch)p.catch(function(){});try{gtag('event','demo_video_play')}catch(e){}}
+w.querySelector('.vp-btn').addEventListener('click',go);v.addEventListener('click',function(){if(!w.classList.contains('playing')){go();}});
+v.addEventListener('ended',function(){w.classList.remove('playing');v.controls=false;});});})();
+</script>
 </body>
 </html>
