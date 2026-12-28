@@ -85,6 +85,8 @@
     + "a.pn-i:hover{background:#f1f5f9}"
     + ".pn-i i{width:6px;height:6px;border-radius:50%;background:#cbd5e1;flex:none}"
     + ".pn-i svg{width:17px;height:17px;flex:none;color:#64748b}.pn-i.on svg{color:#0f766e}.pn-i.soon svg{color:#cbd5e1}a.pn-i:hover svg{color:#0f766e}"
+    + ".pn-i.glow{position:relative;background:linear-gradient(90deg,#ecfdf5,#f0fdfa);box-shadow:inset 0 0 0 1px #99f6e4;animation:pnGlow 2.6s ease-in-out infinite}.pn-i.glow svg{color:#0f766e}.pn-i.glow.on{animation:none}"
+    + "@keyframes pnGlow{0%,100%{box-shadow:inset 0 0 0 1px #99f6e4,0 0 0 0 rgba(20,184,166,0)}50%{box-shadow:inset 0 0 0 1px #2dd4bf,0 0 14px 2px rgba(20,184,166,.45)}}@media (prefers-reduced-motion:reduce){.pn-i.glow{animation:none}}"
     + ".pn-i.on{background:#e6f4f1;color:#0f5e57!important;font-weight:700}.pn-i.on i{background:#0f766e}"
     + ".pn-i.soon{color:#94a3b8!important;cursor:default}"
     + ".pn-i span{flex:1}"
@@ -115,7 +117,7 @@
       g[1].forEach(function (it) {
         var badge = it[2] ? '<em class="pn-b' + (it[2] === "SOON" ? " s" : "") + '" style="font-style:normal">' + it[2] + "</em>" : "";
         if (!it[1]) html += '<div class="pn-i soon" aria-disabled="true">' + ico(it[0]) + '<span>' + esc(it[0]) + "</span>" + badge + "</div>";
-        else html += '<a class="pn-i' + (isActive(it[1]) ? " on" : "") + '" href="' + it[1] + '"' + (isActive(it[1]) ? ' aria-current="page"' : "") + ">" + ico(it[0]) + "<span>" + esc(it[0]) + "</span>" + badge + "</a>";
+        else html += '<a class="pn-i' + (it[0] === "Ask Benjie" ? " glow" : "") + (isActive(it[1]) ? " on" : "") + '" href="' + it[1] + '"' + (isActive(it[1]) ? ' aria-current="page"' : "") + ">" + ico(it[0]) + "<span>" + esc(it[0]) + "</span>" + badge + "</a>";
       });
       html += "</div>";
     });
