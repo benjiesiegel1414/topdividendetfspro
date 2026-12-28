@@ -29,10 +29,8 @@
     ["Discover", [
       ["Upcoming Income ETFs", "authorized2026-upcoming.html", "NEW"]
     ]],
-    ["Coming soon", [
-      ["Income Backtester", null, "SOON"],
-      ["Payout Calendar", null, "SOON"],
-      ["Payout Alerts", null, "SOON"]
+    ["One on one", [
+      ["Ask Benjie", "authorized2026-ask.html", "NEW"]
     ]]
   ];
 
@@ -55,6 +53,7 @@
     "Upcoming Income ETFs": '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
     "Income Backtester": '<path d="M3.5 12a8.5 8.5 0 1 0 2.8-6.3"/><path d="M3.5 4v5h5M12 8v4l3 2"/>',
     "Payout Calendar": '<rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>',
+    "Ask Benjie": '<circle cx="12" cy="8.2" r="3.7"/><path d="M4.5 20.5c.6-4.2 3.6-6.6 7.5-6.6s6.9 2.4 7.5 6.6"/>',
     "Payout Alerts": '<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>'
   };
   function ico(name) { return ICONS[name] ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + "</svg>" : "<i></i>"; }
