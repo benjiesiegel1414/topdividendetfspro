@@ -394,6 +394,12 @@
                 draw(years == null || years >= 5 ? '5' : years >= 3 ? '3' : 'max');
             }
 
+            // Signed-in members: when the watchlist saved on the account arrives, update the button
+            window.addEventListener('tdep:watchlist', () => {
+                const b = document.getElementById('watchBtn'); if (!b) return;
+                let on = false; try { on = (JSON.parse(localStorage.getItem(WATCHLIST_KEY)) || []).includes(f.sym); } catch (e) {}
+                b.classList.toggle('on', on); b.textContent = on ? '\u2605 Watching' : '\u2606 Watch';
+            });
             document.getElementById('watchBtn').addEventListener('click', function () {
                 let list = [];
                 try { list = JSON.parse(localStorage.getItem(WATCHLIST_KEY)) || []; } catch (e) {}

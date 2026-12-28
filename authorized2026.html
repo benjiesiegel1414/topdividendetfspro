@@ -1358,6 +1358,19 @@
             document.getElementById('watchCount').textContent = watchlist.length;
         }
 
+        // Signed-in members: the watchlist is kept on their account. When the saved list arrives, redraw the stars.
+        window.addEventListener('tdep:watchlist', () => {
+            loadWatchlist();
+            document.querySelectorAll('.watch-btn[data-sym]').forEach(b => {
+                const on = isWatched(b.dataset.sym);
+                b.classList.toggle('watched', on);
+                b.textContent = on ? '\u2605' : '\u2606';
+                b.setAttribute('aria-label', (on ? 'Remove ' : 'Add ') + b.dataset.sym + (on ? ' from watchlist' : ' to watchlist'));
+            });
+            const wc = document.getElementById('watchCount'); if (wc) wc.textContent = watchlist.length;
+            if (watchlistOnly) applyFilters();
+        });
+
         document.addEventListener('DOMContentLoaded', () => {
             loadWatchlist();
             updateWatchCount();
@@ -1525,6 +1538,7 @@
                 const watchBtn = document.createElement('button');
                 watchBtn.className = 'watch-btn' + (isWatched(symbol) ? ' watched' : '');
                 watchBtn.type = 'button';
+                watchBtn.dataset.sym = symbol;
                 watchBtn.textContent = isWatched(symbol) ? '★' : '☆';
                 watchBtn.setAttribute('aria-label', (isWatched(symbol) ? 'Remove ' : 'Add ') + symbol + (isWatched(symbol) ? ' from watchlist' : ' to watchlist'));
                 watchBtn.title = 'Add/remove from watchlist';
@@ -1808,7 +1822,7 @@
                     const noRow = document.createElement('tr');
                     noRow.className = 'no-results-row';
                     if (watchlistOnly && watchlist.length === 0) {
-                        noRow.innerHTML = '<td colspan="16" class="empty-watchlist"><span class="big">⭐</span>Your watchlist is empty.<br>Tap the ☆ star on any ETF to add it — your list saves automatically on this device.</td>';
+                        noRow.innerHTML = '<td colspan="16" class="empty-watchlist"><span class="big">⭐</span>Your watchlist is empty.<br>Tap the ☆ star on any ETF to add it — your list saves automatically.</td>';
                     } else {
                         noRow.innerHTML = '<td colspan="16" class="no-results">No ETFs match your filters. Try widening the yield range or clearing a filter.</td>';
                     }
@@ -1902,7 +1916,7 @@ p.delete('session_id');var q=p.toString();history.replaceState(null,'',location.
     <div id="wlModal" role="dialog" aria-modal="true" aria-labelledby="wlTitle">
         <div class="wl-box">
             <h3 id="wlTitle">💾 Save Your Watchlist</h3>
-            <p>Your watchlist is saved in this browser automatically. Download a copy with today's yields, returns and ratings.</p>
+            <p>Your watchlist saves automatically. Download a copy with today's yields, returns and ratings.</p>
             <input id="wlName" type="text" maxlength="40" placeholder="Name it (optional), e.g. My Income Picks">
             <div class="wl-opts">
                 <button type="button" id="wlPng">🖼️ Download as Image (PNG)</button>

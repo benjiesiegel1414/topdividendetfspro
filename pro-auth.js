@@ -15,9 +15,39 @@
   function membership() {
     return client.from("members").select("email,plan,status,created_at").maybeSingle().then(function (q) { if (q.error) throw q.error; return q.data; });
   }
-  function signOut() { forget(); return client.auth.signOut().catch(function () {}).then(function () { location.replace("/login?state=signedout"); }); }
+  function signOut() { forget(); wlForget(); return client.auth.signOut().catch(function () {}).then(function () { location.replace("/login?state=signedout"); }); }
   function safeNext(n) { return typeof n === "string" && /^\/(terminal|account)[A-Za-z0-9\-]*(\?[^#]*)?(#.*)?$/.test(n) ? n : "/terminal"; }
 
+
+  /* ---- watchlist on the account ----
+     The terminal pages keep the watchlist in this browser under "tdep_watchlist". For a signed-in member the same list is
+     also kept in the "watchlists" table, so it follows them to any device. Every change in the browser is sent up; on each
+     page load the saved list comes down. The first time a browser meets an account, the two lists are joined so nothing is lost. */
+  var WL = "tdep_watchlist", WL_ACCT = "tdep_watchlist_acct", wlEmail = "", wlTimer = null, wlQuiet = false;
+  function wlRead() { try { var a = JSON.parse(localStorage.getItem(WL)); return Array.isArray(a) ? a.filter(function (s) { return typeof s === "string" && s.length < 16; }).slice(0, 500) : []; } catch (e) { return []; } }
+  function wlWrite(list) { wlQuiet = true; try { localStorage.setItem(WL, JSON.stringify(list)); } catch (e) {} wlQuiet = false; try { window.dispatchEvent(new CustomEvent("tdep:watchlist")); } catch (e) {} }
+  function wlPush() { if (!wlEmail) return; client.from("watchlists").upsert({ email: wlEmail, symbols: wlRead(), updated_at: new Date().toISOString() }).then(function () {}, function () {}); }
+  try {
+    var wlSet = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (k, v) {
+      wlSet.apply(this, arguments);
+      if (k === WL && !wlQuiet && wlEmail) { clearTimeout(wlTimer); wlTimer = setTimeout(wlPush, 400); }
+    };
+  } catch (e) {}
+  function wlSync(email) {
+    wlEmail = String(email || "").toLowerCase(); if (!wlEmail) return;
+    client.from("watchlists").select("symbols").maybeSingle().then(function (q) {
+      if (q.error) return;
+      var local = wlRead(), known = false; try { known = localStorage.getItem(WL_ACCT) === wlEmail; } catch (e) {}
+      var server = q.data && Array.isArray(q.data.symbols) ? q.data.symbols : null, next;
+      if (server && known) next = server;                                    // this browser already follows the account: the account wins
+      else next = (server || []).concat(local.filter(function (s) { return !server || server.indexOf(s) < 0; }));   // first meeting: join the two
+      try { localStorage.setItem(WL_ACCT, wlEmail); } catch (e) {}
+      if (JSON.stringify(next) !== JSON.stringify(local)) wlWrite(next);
+      if (!server || JSON.stringify(next) !== JSON.stringify(server)) wlPush();
+    }, function () {});
+  }
+  function wlForget() { wlEmail = ""; try { localStorage.removeItem(WL_ACCT); localStorage.removeItem(WL); } catch (e) {} }
   window.proAuth = { client: client, membership: membership, signOut: signOut, safeNext: safeNext, remember: remember, forget: forget };
 
   /* ---- the wall: only on pages that carry the gate ---- */
@@ -53,7 +83,7 @@
     var email = s.user.email, c = cached(email);
     if (c) { reveal(); account(email, c.plan); }
     return membership().then(function (m) {
-      if (m && m.status === "active") { remember(email, m); if (!c) { reveal(); account(email, m.plan); } }
+      if (m && m.status === "active") { remember(email, m); if (!c) { reveal(); account(email, m.plan); } wlSync(email); }
       else { forget(); toLogin("inactive"); }
     }, function () { if (!c) toLogin("error"); });
   }).catch(function () { toLogin("error"); });
