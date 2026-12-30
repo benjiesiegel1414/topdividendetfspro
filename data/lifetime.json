@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:16:17.159Z",
+ "updated": "2026-12-30T21:05:07.776Z",
  "tiers": [
   {
    "id": "t1",
@@ -13,8 +13,8 @@
   {
    "id": "t2",
    "price": "97",
-   "limit": 124,
-   "sold": 122,
+   "limit": 130,
+   "sold": 124,
    "active": true,
    "plink": "plink_1UO9eiJqR7lI8PK9TRAnQkq9",
    "link": "https://buy.stripe.com/14AeVe5wp7Gu6LZ7cI1Fe08"
