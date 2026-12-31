@@ -48393,6 +48393,11 @@
       "date": "2026-12-30",
       "yield": 9.3,
       "totalReturn": 30
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 9.3,
+      "totalReturn": 28
     }
   ],
   "PBP": [
@@ -48410,6 +48415,11 @@
       "date": "2026-12-30",
       "yield": 9.8,
       "totalReturn": 164
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 9.8,
+      "totalReturn": 162
     }
   ],
   "EFAV": [
@@ -48432,6 +48442,11 @@
       "date": "2026-12-30",
       "yield": 3,
       "totalReturn": 187
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 3.8,
+      "totalReturn": 185
     }
   ],
   "CRCO": [
@@ -48444,6 +48459,11 @@
       "date": "2026-12-30",
       "yield": 75.1,
       "totalReturn": -60
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 75.5,
+      "totalReturn": -61
     }
   ],
   "CVNY": [
@@ -48461,6 +48481,11 @@
       "date": "2026-12-30",
       "yield": 70.8,
       "totalReturn": 56
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 85.2,
+      "totalReturn": 51
     }
   ],
   "YSPC": [
@@ -48478,6 +48503,11 @@
       "date": "2026-12-30",
       "yield": 70,
       "totalReturn": 7
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 80.7,
+      "totalReturn": 3
     }
   ],
   "EFAA": [
@@ -48490,6 +48520,11 @@
       "date": "2026-12-30",
       "yield": 8.2,
       "totalReturn": 29
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 8.2,
+      "totalReturn": 28
     }
   ],
   "FYEE": [
@@ -48502,6 +48537,18 @@
       "date": "2026-12-30",
       "yield": 9.6,
       "totalReturn": 44
+    },
+    {
+      "date": "2026-12-31",
+      "yield": 9.7,
+      "totalReturn": 41
+    }
+  ],
+  "XSHP": [
+    {
+      "date": "2026-12-31",
+      "yield": 33.2,
+      "totalReturn": -12
     }
   ]
 }
