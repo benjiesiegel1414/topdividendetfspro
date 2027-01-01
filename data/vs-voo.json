@@ -1472,6 +1472,38 @@
    "voo": 11.8,
    "etfTotal": 121.9,
    "vooTotal": 86.5
+  },
+  "VGIT": {
+   "since": "2009-12-01",
+   "yrs": 17,
+   "etf": 2.1,
+   "voo": 13.9,
+   "etfTotal": 43.5,
+   "vooTotal": 715.4
+  },
+  "VCIT": {
+   "since": "2009-12-01",
+   "yrs": 17,
+   "etf": 4,
+   "voo": 13.9,
+   "etfTotal": 93.6,
+   "vooTotal": 715.4
+  },
+  "BNDS": {
+   "since": "2025-01-15",
+   "yrs": 1.96,
+   "etf": 3.1,
+   "voo": 11.5,
+   "etfTotal": 6.1,
+   "vooTotal": 23.1
+  },
+  "MUB": {
+   "since": "2007-10-01",
+   "yrs": 19.17,
+   "etf": 2.9,
+   "voo": 13.9,
+   "etfTotal": 72.8,
+   "vooTotal": 715.4
   }
  }
 }
