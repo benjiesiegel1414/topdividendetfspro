@@ -49314,5 +49314,33 @@
       "yield": 0.9,
       "totalReturn": 123
     }
+  ],
+  "VGIT": [
+    {
+      "date": "2027-01-01",
+      "yield": 4.1,
+      "totalReturn": 41
+    }
+  ],
+  "VCIT": [
+    {
+      "date": "2027-01-01",
+      "yield": 5.2,
+      "totalReturn": 94
+    }
+  ],
+  "BNDS": [
+    {
+      "date": "2027-01-01",
+      "yield": 9.3,
+      "totalReturn": 6
+    }
+  ],
+  "MUB": [
+    {
+      "date": "2027-01-01",
+      "yield": 3.4,
+      "totalReturn": 73
+    }
   ]
 }
