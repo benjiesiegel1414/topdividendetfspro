@@ -34,6 +34,37 @@
     });
     </script>
     <!-- End X conversion tracking base code -->
+    <!-- Buyers who come back from Stripe to this page: count the sale once, with its source (see /track.js) -->
+    <script>
+    (function () {
+      try {
+        var sid = new URLSearchParams(location.search).get('session_id');
+        if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(sid || '')) return;
+        var buy = null;
+        try {
+          if (localStorage.getItem('pro_done') === sid) return;
+          buy = JSON.parse(localStorage.getItem('pro_buy'));
+          if (buy && (buy.done || Date.now() - buy.t > 2 * 864e5)) buy = null;
+          localStorage.setItem('pro_done', sid);
+          if (buy) localStorage.setItem('pro_buy', JSON.stringify(Object.assign({}, buy, {done: 1})));
+        } catch (e) {}
+        var src = buy ? buy.src : 'unknown', plan = buy ? buy.plan : 'unknown', money = {currency: 'USD'};
+        if (buy) money.value = buy.value;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-M3NBS2SYR7', {ignore_referrer: 'true', page_location: location.origin + location.pathname});
+        var item = {item_id: 'pro-' + plan, item_name: 'PRO ' + plan, affiliation: src, quantity: 1};
+        if (buy) item.price = buy.value;
+        gtag('event', 'purchase', Object.assign({transaction_id: sid, affiliation: src, sale_source: src,
+          sale_first_source: buy ? buy.first : 'unknown', sale_page: buy ? buy.page : 'unknown', items: [item]}, money));
+        var g = document.createElement('script'); g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtag/js?id=G-M3NBS2SYR7'; document.head.appendChild(g);
+        if (buy && window.fbq) fbq('track', 'Purchase', money);
+        if (buy && window.twq) twq('event', 'tw-qqdnk-qqdnl', money);
+      } catch (e) {}
+    })();
+    </script>
 
 
     <meta charset="UTF-8">
