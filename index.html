@@ -224,7 +224,7 @@
         @keyframes tagPing { 0% { box-shadow: 0 0 0 0 rgba(252,211,77,.6); } 100% { box-shadow: 0 0 0 10px rgba(252,211,77,0); } }
         .deal-text { font-size: 16.5px; font-weight: 800; color: #fff; }
         .deal-text strong { color: var(--yellow); font-size: 18px; }
-        .deal-text .deal-was { color: rgba(255,255,255,.7); font-weight: 700; font-size: 14px; margin-left: 4px; }
+        .deal-text .deal-was { color: #fff; font-weight: 800; font-size: 17px; margin-left: 4px; }
         .deal-text .deal-was s { color: rgba(255,255,255,.85); }
         .deal-count { display: inline-flex; align-items: center; gap: 8px; background: var(--yellow); color: #111827; border-radius: 12px; padding: 4px 12px 4px 10px; font-weight: 900; line-height: 1; box-shadow: 0 6px 18px rgba(252,211,77,.35); }
         .deal-count .deal-num { font-size: 26px; letter-spacing: -1px; animation: numPop 1.6s ease-in-out infinite; display: inline-block; }
@@ -242,7 +242,7 @@
             .deal-banner-inner { gap: 8px 10px; padding: 8px 12px; }
             .deal-text { font-size: 13.5px; }
             .deal-text strong { font-size: 14.5px; }
-            .deal-text .deal-was { display: none; }
+            .deal-text .deal-was { display: block; margin-left: 0; font-size: 13px; }
             .deal-count .deal-num { font-size: 20px; }
             .deal-tag { font-size: 10px; padding: 4px 9px; }
         }
@@ -1582,9 +1582,9 @@
 <div class="deal-banner" onclick="goPricing()">
     <div class="deal-banner-inner">
         <span class="deal-tag">Limited Spots</span>
-        <span class="deal-text" data-lt-none="Lifetime spots are sold out for now. Monthly access is open.">Lifetime access <strong><span data-lt-price>$97</span> one-time</strong> <span class="deal-was">then it goes to <s data-lt-nextp>$297</s></span></span>
-        <span class="deal-count"><span class="deal-num" data-lt-num>7</span><span class="deal-lbl">spots<br>left</span></span>
-        <span class="deal-meter"><span data-lt-claimed>95% claimed</span><span class="deal-bar"><i data-lt-fill style="width:95%"></i></span></span>
+        <span class="deal-text" data-lt-none="Lifetime spots are sold out for now. Monthly access is open.">Lifetime access <strong><span data-lt-price>$97</span> one-time</strong> <span class="deal-was">then it goes to <b data-lt-nextp style="color:var(--yellow);font-size:1.15em">$197</b></span></span>
+        <span class="deal-count"><span class="deal-num" data-lt-num>60</span><span class="deal-lbl">spots<br>left</span></span>
+        <span class="deal-meter"><span data-lt-claimed>71% claimed</span><span class="deal-bar"><i data-lt-fill style="width:71%"></i></span></span>
         <span class="deal-link">Claim yours →</span>
     </div>
 </div>
@@ -1887,6 +1887,10 @@
 .pd-f .pd-num{font-size:96px;color:#FCD34D}
 .pd-p s{font-family:'Outfit','Lato',Arial,sans-serif;font-weight:500;font-size:30px;color:rgba(255,255,255,.45)}
 .pd-p small{font-size:15px;color:rgba(255,255,255,.7);font-weight:700}
+.pd-next{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding:16px 18px;border-radius:14px;border:2px solid #FCD34D;background:rgba(252,211,77,.1);text-align:center;font-family:'Outfit','Lato',Arial,sans-serif;font-weight:800;font-size:24px;line-height:1.25;color:#fff}
+.pd-next b{color:#FCD34D;font-size:34px;line-height:1}
+#lt2.lt-soldout .pd-next{display:none}
+@media(max-width:820px){.pd-next{font-size:19px;padding:14px 12px;gap:6px}.pd-next b{font-size:27px}}
 .pd-lad{display:flex;gap:10px;margin-top:18px}
 .pd-lad span{flex:1;text-align:center;font-weight:900;font-size:13px;padding:9px;border-radius:10px;background:rgba(255,255,255,.06);color:rgba(255,255,255,.5)}
 .pd-lad span.on{background:#FCD34D;color:#1f1600}
@@ -1965,11 +1969,12 @@
                     <div>
                         <h3>Lifetime Access</h3>
                         <div class="pd-d">Pay once. Never billed again.</div>
-                        <div class="pd-p"><s>$297</s><span class="pd-num">$97</span></div>
+                        <div class="pd-p"><s>$197</s><span class="pd-num">$97</span></div>
                     </div>
-                    <div class="pd-ring" id="pdRing"><div><b data-lt-num>7</b><span>SPOTS LEFT</span></div></div>
+                    <div class="pd-ring" id="pdRing"><div><b data-lt-num>60</b><span>SPOTS LEFT</span></div></div>
                 </div>
-                <div class="pd-lad"><span>$74.95 · sold out</span><span class="on">$97 · <em id="pdNow" style="font-style:normal">now</em></span><span>$297 · next</span></div>
+                <div class="pd-next"><span>Lifetime goes to</span><b data-lt-nextp>$197</b><span>once these <span data-lt-num>60</span> spots are gone</span></div>
+                <div class="pd-lad"><span>$74.95 · sold out</span><span class="on">$97 · <em id="pdNow" style="font-style:normal">now</em></span><span>$197 · next</span></div>
                 <ul class="pd-feat">
                     <li><i>✓</i>Everything in Monthly</li>
                     <li><i>✓</i>Future features free</li>
@@ -2051,7 +2056,7 @@
         <h2>Join Top Dividend ETFs PRO Today!</h2>
         <p>Get instant access to the complete dividend ETF database — updated daily.</p>
         <a href="https://buy.stripe.com/8x2cN69MF6Cqc6j40w1Fe03" data-lt-link data-lt-none="Start Monthly, $12.95/mo →" data-lt-none-href="https://buy.stripe.com/fZu14of6Z3qe4DReFa1Fe02" target="_blank" class="cta-btn">Get Lifetime Access, <span data-lt-price>$97</span> →</a>
-        <span class="cta-sub" style="display:block;margin-bottom:6px" data-lt-left>Only 7 Lifetime members left at this price!</span>
+        <span class="cta-sub" style="display:block;margin-bottom:6px" data-lt-left>Only 60 Lifetime members left at this price!</span>
         <span class="cta-sub">🔒 Or start monthly for just $12.95 · Secure Stripe checkout · Instant access</span>
     </div>
 </section>
