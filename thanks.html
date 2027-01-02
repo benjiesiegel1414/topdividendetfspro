@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Which plan was bought and where the buyer came from (saved by /track.js when they clicked buy) -->
+    <script>
+    var proBuy = null, proValue = 12.95;
+    try {
+      proBuy = JSON.parse(localStorage.getItem('pro_buy'));
+      if (proBuy && Date.now() - proBuy.t > 2 * 864e5) proBuy = null;
+      if (proBuy && proBuy.value > 0) proValue = proBuy.value;
+    } catch (e) { proBuy = null; }
+    </script>
     <!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -13,7 +22,7 @@
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '1856727122438516');
     fbq('track', 'PageView');
-    fbq('track', 'Purchase', {value: 12.95, currency: 'USD'});
+    fbq('track', 'Purchase', {value: proValue, currency: 'USD'});
     document.addEventListener('click', function(e) {
       var a = e.target.closest ? e.target.closest('a[href*="buy.stripe.com"]') : null;
       if (a) { fbq('track', 'InitiateCheckout'); }
@@ -29,7 +38,7 @@
     },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
     a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
     twq('config','qqdnk');
-    twq('event', 'tw-qqdnk-qqdnl', {value: 12.95, currency: 'USD'});
+    twq('event', 'tw-qqdnk-qqdnl', {value: proValue, currency: 'USD'});
     document.addEventListener('click', function(e) {
       var a = e.target.closest ? e.target.closest('a[href*="buy.stripe.com"]') : null;
       if (a && window.twq) { twq('event', 'tw-qqdnk-qqdno', {}); }
@@ -37,6 +46,31 @@
     </script>
     <!-- End X conversion tracking base code -->
 
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M3NBS2SYR7"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M3NBS2SYR7', {ignore_referrer: 'true', page_location: location.origin + location.pathname});
+    /* Count each sale once, with its source */
+    (function () {
+      try {
+        var sid = new URLSearchParams(location.search).get('session_id');
+        if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(sid || '')) sid = null;
+        var id = sid || (proBuy ? 'click-' + proBuy.t : null);
+        if (!id || localStorage.getItem('pro_done') === id || (proBuy && proBuy.done)) return;
+        var src = proBuy ? proBuy.src : 'unknown', plan = proBuy ? proBuy.plan : 'unknown';
+        var ev = {transaction_id: id, currency: 'USD', affiliation: src, sale_source: src, sale_first_source: proBuy ? proBuy.first : 'unknown', sale_page: proBuy ? proBuy.page : 'unknown',
+          items: [{item_id: 'pro-' + plan, item_name: 'PRO ' + plan, affiliation: src, quantity: 1}]};
+        if (proBuy) { ev.value = proValue; ev.items[0].price = proValue; }
+        gtag('event', 'purchase', ev);
+        localStorage.setItem('pro_done', id);
+        if (proBuy) { proBuy.done = 1; localStorage.setItem('pro_buy', JSON.stringify(proBuy)); }
+      } catch (e) {}
+    })();
+    </script>
 
     <meta name="robots" content="noindex, nofollow">
     <meta charset="UTF-8">
