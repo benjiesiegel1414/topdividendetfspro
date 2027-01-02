@@ -3,17 +3,23 @@
 
 Re-scores every ETF in the PRO sheet with the published methodology
 (https://topdividendetfs.com/how-we-grade-etfs.html) and prints the funds whose
-computed grade differs from the grade currently in the sheets.
+computed grade differs from the grade currently in the sheets. With --json it also
+writes the exact Rating column updates for each sheet (null = leave the cell alone),
+plus "ok": false when the data looks broken and nothing should be written.
 
 Usage: python3 grade-check.py [--json out.json]
 Needs internet access to Google Sheets (published CSVs) and Yahoo Finance chart data.
 """
-import csv, io, json, sys, time, urllib.request, statistics as st
+import csv, io, json, re, sys, time, urllib.request, statistics as st
 
 PRO_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTxCiod-Cwry7E6k9Un9dgrM_ANymC36_IO_wLyNj-YDo2KI7mp_1ZzyNBnBGZOxT48QPM8TCwtsmA4/pub?gid=0&single=true&output=csv"
 TDE_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRYVQtSlWkwIDCeeB-YaQEpelovyW9ofaItXrzXZ_ntodK4QasRTKhP-swVWISmXIDZTIvQlbvNZm_o/pub?output=csv"
 CASH = {"CSHI", "WEEK", "SGOV"}                      # benchmark: BIL
-BOND = {"BNDI", "SCHP", "OVB", "OVM", "OVT", "SPHY"}  # benchmark: AGG
+BOND = {"BNDI", "SCHP", "OVB", "OVM", "OVT", "SPHY", "VGIT", "VCIT", "BNDS", "MUB", "CLOZ", "JBBB", "PTY", "PDI", "JPIE"}  # benchmark: AGG
+# New tickers are also recognised by name, so the lists above only need the unclear ones
+CASH_NAME = re.compile(r"\bT-?Bills?\b|\b0-3 Month\b|\b1-3 Month\b|\bMoney Market\b", re.I)
+BOND_NAME = re.compile(r"\bBonds?\b|\bTreasury\b|\bMuni(cipal)?\b|\bCLO\b|\bTIPS\b|\b(Senior|Bank) Loans?\b|\bFixed Income\b|\bMortgage\b", re.I)
+PINNED = {"OVQ": "B+"}  # grades Benjie set by hand; never changed automatically
 GRADES = [(90,"A+"),(85,"A"),(80,"A-"),(75,"B+"),(70,"B"),(65,"B-"),(60,"C+"),(55,"C"),(50,"C-"),(45,"D+"),(40,"D"),(0,"F")]
 ORDER = [g for _, g in GRADES]
 YEAR = 31557600
@@ -26,8 +32,9 @@ def get(url):
 def chart(sym):
     for _ in range(3):
         try:
-            j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=max&interval=1d&events=div,split"))
+            j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?period1=0&period2={int(time.time())}&interval=1d&events=div,split"))
             r = j["chart"]["result"][0]
+            # explicit dates: range=max returns hourly prices for funds under about 3 months old
             q = r["indicators"]["quote"][0]["close"]; a = r["indicators"]["adjclose"][0]["adjclose"]
             pts = [(t, c, ad) for t, c, ad in zip(r["timestamp"], q, a) if c and ad]
             divs = sorted((int(k), v["amount"]) for k, v in r.get("events", {}).get("dividends", {}).items())
@@ -55,6 +62,7 @@ def score(sym, row, bench):
     if not data: return None
     pts, divs = data
     now = bench["SPY"][-1][0]
+    if now - pts[-1][0] > 10 * 86400: return None  # stale prices (closed or renamed fund)
     t0 = pts[0][0]; yrs = (pts[-1][0] - t0) / YEAR
     bm = bench["BIL"] if sym in CASH else bench["AGG"] if sym in BOND else bench["SPY"]
     ann = (pts[-1][2] / pts[0][2]) ** (1 / yrs) - 1 if yrs > 0.25 else None
@@ -92,9 +100,19 @@ def score(sym, row, bench):
                 excess=None if excess is None else round(excess, 1), income_paid_back=None if hc is None else round(hc, 1),
                 price_change=round(pchg, 1), payout_cv=None if cv is None else round(cv, 2), tax=tax)
 
+def column_updates(rows, by_sym):
+    """One entry per data row of the sheet (row 2 down): new grade, or None to leave it alone."""
+    out = []
+    for r in rows:
+        x = by_sym.get((r.get("Symbol") or "").strip())
+        old = (r.get("Rating") or "").strip().upper()
+        out.append(x["grade"] if x and x["sym"] not in PINNED and x["grade"] != old else None)
+    return out
+
 def main():
     pro = list(csv.DictReader(io.StringIO(get(PRO_CSV))))
-    tde = {r["Symbol"].strip(): r.get("Rating", "").strip().upper() for r in csv.DictReader(io.StringIO(get(TDE_CSV)))}
+    tde_rows = list(csv.DictReader(io.StringIO(get(TDE_CSV))))
+    tde = {(r["Symbol"] or "").strip(): (r.get("Rating") or "").strip().upper() for r in tde_rows}
     bench = {}
     for b in ("SPY", "AGG", "BIL"):
         d = chart(b); bench[b] = d[0]
@@ -102,6 +120,10 @@ def main():
     for r in pro:
         sym = (r.get("Symbol") or "").strip()
         if not sym: continue
+        name = r.get("Name") or ""
+        if sym not in CASH and sym not in BOND:
+            if CASH_NAME.search(name): CASH.add(sym)
+            elif BOND_NAME.search(name): BOND.add(sym)
         row = {"yield": r.get("Dividend Yield", ""), "tax": r.get("Tax Treatment Grade", "")}
         res = score(sym, row, bench)
         time.sleep(0.2)
@@ -109,12 +131,16 @@ def main():
         res["pro_grade"] = (r.get("Rating") or "").strip().upper()
         res["tde_grade"] = tde.get(sym, "")
         out.append(res)
-    changes = [x for x in out if x["grade"] != x["pro_grade"] or (x["tde_grade"] and x["grade"] != x["tde_grade"])]
+    changes = [x for x in out if x["sym"] not in PINNED and (x["grade"] != x["pro_grade"] or (x["tde_grade"] and x["grade"] != x["tde_grade"]))]
     print(f"Scored {len(out)} ETFs, {len(changes)} differ from the current grade. No price data: {', '.join(missing) or 'none'}")
     for x in sorted(changes, key=lambda x: x["sym"]):
         print(f"{x['sym']}: PRO {x['pro_grade'] or '-'} / TDE {x['tde_grade'] or '-'} -> {x['grade']} (score {x['score']})")
     if "--json" in sys.argv:
-        json.dump({"all": out, "changes": changes, "missing": missing}, open(sys.argv[sys.argv.index("--json") + 1], "w"), indent=1)
+        by_sym = {x["sym"]: x for x in out}
+        ok = bool(out) and len(out) >= 0.9 * (len(out) + len(missing)) and len(changes) <= 0.5 * len(out)
+        json.dump({"ok": ok, "all": out, "changes": changes, "missing": missing, "pinned": PINNED, "bond_funds": sorted(BOND), "cash_funds": sorted(CASH),
+                   "pro_symbols": [(r.get("Symbol") or "").strip() for r in pro], "pro_rating_L2_down": column_updates(pro, by_sym),
+                   "tde_symbols": [(r.get("Symbol") or "").strip() for r in tde_rows], "tde_rating_F2_down": column_updates(tde_rows, by_sym)}, open(sys.argv[sys.argv.index("--json") + 1], "w"), indent=1)
 
 if __name__ == "__main__":
     main()
